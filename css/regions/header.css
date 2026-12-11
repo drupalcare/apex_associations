@@ -1,4 +1,4 @@
-/* cspell:ignore unlayered */
+/* cspell:ignore unlayered useraccountmenu */
 /**
  * @file
  * APEX Associations: the header region, layout and type only.
@@ -6,10 +6,10 @@
  * Source: the approved mockup, mockups/view/associations/v001/home.html (.apex-header).
  * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
  * Verdicts (CSS-10): SUB, Associations' own look; APEX has no setting for the
- * logo size or the search box shape. The mockup's row of account links and
- * search above the logo needs an APEX header preset (BLOCKERS.md): the preset's
- * order rules are unlayered and stronger than CSS-88 allows here. The fonts and
- * the site name size are APEX settings, written by mockup-to-spec.py.
+ * logo size, the search box shape or a row of links above the logo; APEX's header
+ * presets only center the logo, so the two rows are laid out here as a grid
+ * (grid rows, not the presets' order rules). The fonts and the site name size are
+ * APEX settings, written by mockup-to-spec.py.
  */
 
 @layer apex.subtheme {
@@ -37,10 +37,57 @@
 
   .hx-sc-search :where(.form-actions) {
     position: absolute;
-    inline-size: 1px;
-    block-size: 1px;
+    inline-size: var(--pb-px1);
+    block-size: var(--pb-px1);
     overflow: hidden;
     clip-path: inset(50%);
     white-space: nowrap;
+  }
+
+  /* Two rows, as in the mockup: the account links and search above; the logo on the left and the menu button on the right below. */
+  .apex-header__inner:has(> .hx-sc-menu-block-useraccountmenu) {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    row-gap: var(--apex-px8);
+  }
+
+  .apex-header__inner > :where(.apex-skip-target) {
+    grid-area: 1 / 1;
+  }
+
+  .hx-sc-menu-block-useraccountmenu {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  .hx-sc-search {
+    grid-row: 1;
+    grid-column: 2;
+  }
+
+  .hx-sc-site-logo {
+    grid-row: 2;
+    grid-column: 1;
+  }
+
+  .apex-header__inner > :where(.apex-header__utilities) {
+    grid-row: 2;
+    grid-column: 2;
+    justify-self: end;
+  }
+
+  /* Help, Job Board and Contact on the left; Log in, Renew and Join on the right, in that order, as in the mockup. */
+  :where(.hx-sc-menu-block-useraccountmenu) .apex-menu__item:has(> [href="/user/login"]) {
+    order: 1;
+    margin-inline-start: auto;
+  }
+
+  :where(.hx-sc-menu-block-useraccountmenu) .apex-menu__item:has(> [href="/renew-your-membership"]) {
+    order: 2;
+  }
+
+  :where(.hx-sc-menu-block-useraccountmenu) .apex-menu__item:has(> [href="/why-join"]) {
+    order: 3;
   }
 }
