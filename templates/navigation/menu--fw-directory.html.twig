@@ -1,0 +1,63 @@
+{#
+/**
+ * @file
+ * APEX Associations: the header "Directory", a button that opens every section.
+ *
+ * A native disclosure (details and summary): the "Directory" button opens and
+ * closes the panel with a mouse, a keyboard or a screen reader, with no script.
+ * js/directory.js adds what the browser does not: Escape closes it and returns
+ * focus to the button, and a click or focus outside closes it. Each section is
+ * a box with its title and its pages, all open. Icons come from
+ * apex_menu_icon's preprocess (item.icon) and are decorative.
+ *
+ * Available variables:
+ * - menu_name: The machine name of the menu.
+ * - items: A nested list of menu items. Each item contains:
+ *   - attributes: HTML attributes for the menu item.
+ *   - below: The menu item child items.
+ *   - title: The menu link title.
+ *   - url: The menu link URL, instance of \Drupal\Core\Url.
+ *   - icon: Optional icon data (svg, width, height, color).
+ */
+#}
+{{ attach_library('apex_associations/directory') }}
+{% import _self as menus %}
+<details class="apex-associations-directory" data-apex-associations-directory>
+  <summary class="apex-associations-directory__toggle">
+    {{- 'Directory'|t -}}
+    <svg class="apex-associations-directory__chevron" aria-hidden="true" focusable="false" viewBox="6 8.59 12 7.41" width="12" height="8" fill="currentColor"><path d="M16.59 8.59 12 13.17 7.41 8.59 6 10l6 6 6-6z"/></svg>
+  </summary>
+  <div class="apex-associations-directory__panel">
+    {% if items %}
+      <ul{{ attributes.addClass('apex-associations-directory__boxes') }}>
+        {% for item in items %}
+          <li{{ item.attributes.addClass('apex-associations-directory__box') }}>
+            {{ link(menus.link_text(item), item.url, {class: ['apex-associations-directory__title']}) }}
+            {% if item.below %}
+              <ul class="apex-associations-directory__links">
+                {% for child in item.below %}
+                  <li{{ child.attributes.addClass('apex-associations-directory__page') }}>
+                    {{ link(menus.link_text(child), child.url, {class: ['apex-associations-directory__link']}) }}
+                  </li>
+                {% endfor %}
+              </ul>
+            {% endif %}
+          </li>
+        {% endfor %}
+      </ul>
+    {% endif %}
+  </div>
+</details>
+
+{% macro link_text(item) %}
+  {%- if item.icon -%}
+    {{ include('apex_menu_icon:icon', {
+      svg: item.icon.svg,
+      position: 'before',
+      width: item.icon.width,
+      height: item.icon.height,
+      color: item.icon.color,
+    }, false) }}
+  {%- endif -%}
+  <span>{{ item.title }}</span>
+{%- endmacro %}

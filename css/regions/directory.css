@@ -1,0 +1,100 @@
+/**
+ * @file
+ * APEX Associations: the header "Directory" button and its panel.
+ *
+ * Source: the approved mockup, mockups/view/associations/v001/home.html
+ * (.directory, .dir). Markup: templates/navigation/menu--fw-directory.html.twig.
+ * Layout and type only; colors are in css/scheme/apex_associations-scheme.css
+ * (CSS-87).
+ */
+
+@layer apex.subtheme {
+  /* The panel opens under the header, across its full width. */
+  .apex-header__inner:has(> .hx-sc-directory) {
+    position: relative;
+  }
+
+  /* "Directory": a 44px pill with a 2px ring and a chevron that turns when open. */
+  .apex-associations-directory__toggle {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--apex-px10);
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    padding-inline: var(--apex-px20);
+    list-style: none;
+    cursor: pointer;
+    border-width: var(--apex-px2);
+    border-style: solid;
+    border-radius: var(--apex-radius-full);
+    font-weight: var(--apex-font-bold);
+  }
+
+  .apex-associations-directory__toggle::-webkit-details-marker {
+    display: none;
+  }
+
+  .apex-associations-directory[open] .apex-associations-directory__chevron {
+    transform: rotate(180deg);
+  }
+
+  .apex-associations-directory__panel {
+    position: absolute;
+    inset-inline: 0;
+    inset-block-start: 100%;
+    z-index: var(--apex-z-dropdown);
+    max-block-size: 80vh;
+    overflow: auto;
+    padding: var(--apex-px24) var(--apex-container-gap);
+    border-block-width: var(--apex-px4);
+    border-block-style: solid;
+  }
+
+  /* One box per section: one column on a phone, up to four on a wide screen. */
+  .apex-associations-directory__boxes {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    gap: var(--apex-px20);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apex-associations-directory__box {
+    padding-block-start: var(--apex-px10);
+    border-block-start-width: var(--apex-px4);
+    border-block-start-style: solid;
+  }
+
+  .apex-associations-directory__title {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--apex-px8);
+    text-decoration: none;
+    font-family: var(--apex-font-heading, inherit);
+    font-size: var(--apex-text-lg);
+    font-weight: var(--apex-font-bold);
+    line-height: var(--apex-leading-tight);
+  }
+
+  /* A list down the box (the header's nav lists are rows). */
+  .apex-associations-directory__links {
+    display: block;
+    margin: var(--apex-px6) 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  .apex-associations-directory__link {
+    display: flex;
+    align-items: center;
+    min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+    text-decoration: none;
+    border-block-start-width: var(--apex-border-thin);
+    border-block-start-style: solid;
+  }
+
+  .apex-associations-directory__title:hover,
+  .apex-associations-directory__link:hover {
+    text-decoration: underline;
+  }
+}

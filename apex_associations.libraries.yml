@@ -5,6 +5,25 @@ global:
       css/regions/footer.css: {}
       css/regions/footer-menu.css: {}
       css/regions/nav-primary.css: {}
+      css/regions/directory.css: {}
       css/pb/highlight-alert.css: {}
   dependencies:
     - apex_theme/global
+
+# The header Directory's closing behavior (Escape, outside click, focus out);
+# attached by templates/navigation/menu--fw-directory.html.twig.
+directory:
+  js:
+    js/directory.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
+
+# Color declarations, kept apart from layout (website rule CSS-87); attached
+# after global in apex_associations.info.yml.
+scheme:
+  css:
+    theme:
+      css/scheme/apex_associations-scheme.css: {}
+  dependencies:
+    - apex_associations/global

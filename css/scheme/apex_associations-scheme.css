@@ -1,0 +1,48 @@
+/**
+ * @file
+ * APEX Associations: color declarations of the theme's own CSS (website rule CSS-87).
+ *
+ * Only the scheme's own variables are read here; no color value and no new
+ * color variable (CSS-98). Attached last, as the apex_associations/scheme
+ * library.
+ */
+
+/* "Directory": heading-colored ring and words; filled when open. */
+.apex-associations-directory__toggle {
+  color: var(--r-heading);
+  border-color: var(--r-heading);
+}
+
+.apex-associations-directory[open] .apex-associations-directory__toggle {
+  color: var(--r-button-text);
+  background-color: var(--r-heading);
+}
+
+/* The panel: the region's background, heading-colored rules, a soft shadow. */
+.apex-associations-directory__panel {
+  --apex-shadow-y: var(--apex-shadow-lg-y);
+  --apex-shadow-blur: var(--apex-shadow-lg-blur);
+  --apex-shadow-a-1: var(--apex-shadow-lg-a-1);
+  --apex-shadow-a-2: var(--apex-shadow-lg-a-2);
+
+  border-color: var(--r-heading);
+  background-color: var(--r-background);
+  box-shadow: var(--apex-shadow-no-top);
+}
+
+.apex-associations-directory__box {
+  border-color: var(--r-heading);
+}
+
+.apex-associations-directory__title {
+  color: var(--r-heading);
+}
+
+.apex-associations-directory__link {
+  color: var(--r-link);
+  border-color: var(--r-border);
+}
+
+.apex-associations-directory__link:hover {
+  color: var(--r-link-hover);
+}
