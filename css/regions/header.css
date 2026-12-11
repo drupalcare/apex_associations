@@ -1,0 +1,46 @@
+/* cspell:ignore unlayered */
+/**
+ * @file
+ * APEX Associations: the header region, layout and type only.
+ *
+ * Source: the approved mockup, mockups/view/associations/v001/home.html (.apex-header).
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * Verdicts (CSS-10): SUB, Associations' own look; APEX has no setting for the
+ * logo size or the search box shape. The mockup's row of account links and
+ * search above the logo needs an APEX header preset (BLOCKERS.md): the preset's
+ * order rules are unlayered and stronger than CSS-88 allows here. The fonts and
+ * the site name size are APEX settings, written by mockup-to-spec.py.
+ */
+
+@layer apex.subtheme {
+  /* Logo 64px high, as in the mockup. */
+  .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+    inline-size: auto;
+    block-size: calc(var(--apex-px48) + var(--apex-px16));
+  }
+
+  .hx-sc-site-logo .apex-branding__wrapper {
+    align-items: center;
+    gap: var(--apex-px12);
+  }
+
+  .hx-sc-site-logo .site-name {
+    margin: 0;
+  }
+
+  /* The search box: one rounded field, 300px wide; its button row (Drupal's form
+     actions wrapper, which the block has no class of its own for) is kept for screen readers only. */
+  .hx-sc-search .apex-search-box__input {
+    inline-size: calc(var(--apex-px48) * 6 + var(--apex-px12));
+    border-radius: var(--apex-radius-full);
+  }
+
+  .hx-sc-search :where(.form-actions) {
+    position: absolute;
+    inline-size: 1px;
+    block-size: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+  }
+}

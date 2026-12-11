@@ -1,0 +1,18 @@
+/**
+ * @file
+ * APEX Associations: the member tasks menu in the primary navigation bar, type
+ * and spacing only.
+ *
+ * Source: the approved mockup, mockups/view/associations/v001/home.html (.apex-nav-primary).
+ * Verdicts (CSS-10): SUB; the spacing uses the variable apex_menu reads (CSS-94);
+ * no APEX setting gives the label weight. The bar's colors are the scheme's
+ * nav_primary region; the menu's start alignment is the block setting
+ * menu__alignment, written by mockup_frame.py.
+ */
+
+@layer apex.subtheme {
+  /* Bold labels, as in the mockup. */
+  .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
+    font-weight: var(--apex-font-bold);
+  }
+}
