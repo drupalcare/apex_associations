@@ -46,3 +46,24 @@
 .apex-associations-directory__link:hover {
   color: var(--r-link-hover);
 }
+
+/* "Join" in the utility row: the region's button colors, as the mockup's pill. */
+.hx-sc-menu-block-useraccountmenu .hx-sc-menu-call {
+  color: var(--r-button-text);
+  background-color: var(--r-button-background);
+}
+
+.hx-sc-menu-block-useraccountmenu .hx-sc-menu-call:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+/* The footer logo chip: the region's form background, as in the mockup. */
+.hx-sc-footer-logo .apex-branding__logo-svg {
+  background-color: var(--r-form-background);
+}
+
+/* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
+.hx-sc-footer-logo .site-name-link {
+  color: var(--r-heading);
+}

@@ -90,4 +90,10 @@
   :where(.hx-sc-menu-block-useraccountmenu) .apex-menu__item:has(> [href="/why-join"]) {
     order: 3;
   }
+
+  /* "Join": a bold pill, as in the mockup (colors: css/scheme/apex_associations-scheme.css). */
+  .hx-sc-menu-block-useraccountmenu .hx-sc-menu-call {
+    border-radius: var(--apex-radius-full);
+    font-weight: var(--apex-font-bold);
+  }
 }
