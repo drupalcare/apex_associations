@@ -37,6 +37,17 @@
     line-height: var(--apex-leading-snug);
   }
 
+  /* "Search the whole site for ..." under the live line, shown only on no
+     match; colors from APEX's .apex-button rules, 44px tall. */
+  .apex-associations-directory__find-site {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px12));
+    overflow-wrap: anywhere;
+  }
+
+  .apex-associations-directory__find-site[hidden] {
+    display: none;
+  }
+
   /* Pages and sections hidden by the filter leave the layout and tab order. */
   .apex-associations-directory__box[hidden],
   .apex-associations-directory__page[hidden] {

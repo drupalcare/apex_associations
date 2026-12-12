@@ -13,6 +13,16 @@
  * keydown listener on the field clears it and stops the event there, so the
  * first Escape clears and the next one (field empty) closes, as before.
  *
+ * No match: when the page carries the site search form (form[role="search"]
+ * with a search field and a submit button; APEX's header search block), a
+ * "Search the whole site for ..." button appears under the live line. It puts
+ * the term into that form's own field and submits that form, so the results
+ * page and the query name stay owned by the form: it posts to "/" and
+ * redirects to the results view with the term (apex_search
+ * ApexSearchBlockForm::submitForm()). A plain link cannot be built from the
+ * markup, because the results path is not in it. Without that form, only
+ * "No pages match." shows.
+ *
  * @param {object} Drupal
  *   The Drupal global.
  * @param {Function} once
@@ -96,6 +106,41 @@
         status.setAttribute('aria-live', 'polite');
 
         wrapper.append(label, field, status);
+
+        // The site search form, if the page has one: its search field and
+        // submit button are what the no-match button uses.
+        const siteForm = document.querySelector('form[role="search"]');
+        const siteField = siteForm
+          ? siteForm.querySelector('input[type="search"]')
+          : null;
+        const siteSubmit = siteForm
+          ? siteForm.querySelector('[type="submit"]')
+          : null;
+        let siteButton = null;
+        if (siteField && siteSubmit) {
+          siteButton = document.createElement('button');
+          siteButton.type = 'button';
+          siteButton.className =
+            'button apex-button apex-associations-directory__find-site';
+          siteButton.hidden = true;
+          siteButton.addEventListener('click', () => {
+            let term = field.value.replace(/\s+/g, ' ').trim();
+            if (siteField.maxLength > 0) {
+              term = term.slice(0, siteField.maxLength);
+            }
+            if (term === '') {
+              return;
+            }
+            siteField.value = term;
+            if (typeof siteForm.requestSubmit === 'function') {
+              siteForm.requestSubmit(siteSubmit);
+            } else {
+              siteSubmit.click();
+            }
+          });
+          wrapper.append(siteButton);
+        }
+
         panel.prepend(wrapper);
 
         let timer = 0;
@@ -150,9 +195,32 @@
           }
         };
 
+        /**
+         * Shows the site-search button only when nothing matches.
+         *
+         * @param {string} query
+         *   The folded query.
+         * @param {number} shown
+         *   The number of pages shown.
+         */
+        const offerSiteSearch = (query, shown) => {
+          if (!siteButton) {
+            return;
+          }
+          const term = field.value.replace(/\s+/g, ' ').trim();
+          const offer = query !== '' && shown === 0 && term !== '';
+          // The button is filled with textContent, so the raw "!" placeholder
+          // is safe here; "@" would show escaped entities as text.
+          siteButton.textContent = offer
+            ? Drupal.t('Search the whole site for “!term”', { '!term': term })
+            : '';
+          siteButton.hidden = !offer;
+        };
+
         const update = () => {
           const query = fold(field.value);
           const shown = filter(query);
+          offerSiteSearch(query, shown);
           window.clearTimeout(timer);
           timer = window.setTimeout(
             () => announce(query, shown),
