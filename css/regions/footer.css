@@ -33,7 +33,7 @@
   /* Social links: small icons beside their names, side by side from the left, as in the mockup. */
   .hx-sc-social-links .apex-social__list {
     justify-content: flex-start;
-    gap: var(--apex-px24);
+    gap: var(--apex-px16);
     padding-inline: 0;
   }
 
@@ -75,5 +75,45 @@
 
   .hx-sc-footer-logo .site-name-link {
     text-decoration: none;
+  }
+  /*
+   * Desktop: the wide first column splits in two, as the mockup's four columns:
+   * brand, text and social links left; "Visit or call" and its lines right.
+   * The column gap is the APEX footer gap (24px).
+   */
+  @media (min-width: 62rem) {
+    .apex-region--footer-first:has(> .hx-sc-footer-block) {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      align-content: start;
+      column-gap: var(--apex-px24);
+    }
+
+    .apex-region--footer-first > .hx-sc-footer-block {
+      display: contents;
+    }
+
+    .apex-region--footer-first > .hx-sc-footer-logo {
+      grid-row: 1;
+      grid-column: 1;
+    }
+
+    .hx-sc-footer-block > .paragraphs-bundles:first-child {
+      grid-row: 2 / span 3;
+      grid-column: 1;
+    }
+
+    .hx-sc-footer-block > .paragraphs-bundles:not(:first-child) {
+      grid-column: 2;
+    }
+
+    .hx-sc-footer-block > .paragraphs-bundles:nth-child(2) {
+      grid-row: 1;
+    }
+
+    .apex-region--footer-first > .hx-sc-social-links {
+      grid-row: 5;
+      grid-column: 1;
+    }
   }
 }
