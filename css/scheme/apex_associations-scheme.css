@@ -67,3 +67,13 @@
 .hx-sc-footer-logo .site-name-link {
   color: var(--r-heading);
 }
+
+/* Directory quick-find label (css/regions/directory-find.css) in the box titles' color. */
+.apex-associations-directory__find-label {
+  color: var(--r-heading);
+}
+
+/* Current page bar in the Directory (css/regions/directory.css sets its width): the link color. */
+.apex-associations-directory__page--current > .apex-associations-directory__link {
+  border-inline-start-color: var(--r-link);
+}

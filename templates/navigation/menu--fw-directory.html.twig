@@ -17,10 +17,13 @@
  *   - below: The menu item child items.
  *   - title: The menu link title.
  *   - url: The menu link URL, instance of \Drupal\Core\Url.
+ *   - in_active_trail: TRUE when the item is the current page or holds it; adds
+ *     the --current modifier (the link itself gets aria-current="page" from core).
  *   - icon: Optional icon data (svg, width, height, color).
  */
 #}
 {{ attach_library('apex_associations/directory') }}
+{{ attach_library('apex_associations/directory_find') }}
 {% import _self as menus %}
 <details class="apex-associations-directory" data-apex-associations-directory>
   <summary class="apex-associations-directory__toggle">
@@ -31,12 +34,12 @@
     {% if items %}
       <ul{{ attributes.addClass('apex-associations-directory__boxes') }}>
         {% for item in items %}
-          <li{{ item.attributes.addClass('apex-associations-directory__box') }}>
+          <li{{ item.attributes.addClass('apex-associations-directory__box', item.in_active_trail ? 'apex-associations-directory__box--current') }}>
             {{ link(menus.link_text(item), item.url, {class: ['apex-associations-directory__title']}) }}
             {% if item.below %}
               <ul class="apex-associations-directory__links">
                 {% for child in item.below %}
-                  <li{{ child.attributes.addClass('apex-associations-directory__page') }}>
+                  <li{{ child.attributes.addClass('apex-associations-directory__page', child.in_active_trail ? 'apex-associations-directory__page--current') }}>
                     {{ link(menus.link_text(child), child.url, {class: ['apex-associations-directory__link']}) }}
                   </li>
                 {% endfor %}

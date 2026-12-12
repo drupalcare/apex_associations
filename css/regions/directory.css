@@ -97,4 +97,19 @@
   .apex-associations-directory__link:hover {
     text-decoration: underline;
   }
+
+  /* "You are here": the section holds the page (heavier, underlined title) and
+     the page itself has a bar and bold words. Not color alone. */
+  .apex-associations-directory__box--current > .apex-associations-directory__title {
+    text-decoration: underline;
+    text-decoration-thickness: var(--apex-px2);
+    text-underline-offset: var(--apex-px4);
+  }
+
+  .apex-associations-directory__page--current > .apex-associations-directory__link {
+    padding-inline-start: var(--apex-px8);
+    border-inline-start-width: var(--apex-px4);
+    border-inline-start-style: solid;
+    font-weight: var(--apex-font-bold);
+  }
 }

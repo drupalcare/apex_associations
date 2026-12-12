@@ -27,3 +27,14 @@ scheme:
       css/scheme/apex_associations-scheme.css: {}
   dependencies:
     - apex_associations/global
+
+# Directory quick-find (feature AS1), attached by menu--fw-directory.html.twig.
+directory_find:
+  css:
+    theme:
+      css/regions/directory-find.css: {}
+  js:
+    js/directory-find.js: {}
+  dependencies:
+    - core/drupal
+    - core/once
