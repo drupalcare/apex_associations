@@ -8,22 +8,59 @@
  * (website rule CSS-88); every selector names the footer block class.
  */
 
-/* Brand name from the first line of the first paragraph: 26px bold heading font, line 1.15 (mockup .brand__name). */
-.apex-footer .hx-sc-footer-block > .paragraphs-bundles:first-child p:first-child {
+/* The logo on its chip: 57x48 with 8px all round, 8px corners, the footer's light form ground (mockup .chip). It shares
+ * the first row with the brand name, which is set in 12px past the chip (mockup .brand gap 12px). */
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image {
+  grid-row: 1;
+  grid-column: 1;
+  align-self: start;
   margin: 0;
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image .pb-image__inner {
+  justify-content: flex-start;
+  margin: 0;
+  padding: 0;
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image .pb-svg--art {
+  inline-size: 73px;
+  padding: 8px;
+  border-radius: 8px;
+  background: var(--r-form-background);
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image svg {
+  display: block;
+  inline-size: 57px;
+  block-size: 48px;
+}
+
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles :is(.pb-simple__inner, .pb-content__full) {
+  margin: 0;
+  padding: 0;
+}
+
+/* Brand name from the first line of the brand paragraph: 26px bold heading font, line 1.15, centered on the 64px chip
+ * (mockup .brand__name). */
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles p:first-child {
+  display: flex;
+  align-items: center;
+  min-block-size: 64px;
+  margin: 0 0 0 85px;
   font-family: var(--apex-font-heading, inherit);
   font-size: 1.625rem;
   font-weight: 700;
   line-height: 1.15;
 }
 
-.apex-footer .hx-sc-footer-block > .paragraphs-bundles:first-child p:first-child a {
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles p:first-child a {
   text-decoration: none;
   color: var(--r-heading);
 }
 
 /* Text under the name: 14px below it, 34 characters wide (mockup .foot__brand p). */
-.apex-footer .hx-sc-footer-block > .paragraphs-bundles:first-child p:not(:first-child) {
+.apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles p:not(:first-child) {
   margin: 14px 0 0;
   max-inline-size: 34ch;
 }
@@ -123,7 +160,7 @@
   margin-inline-end: 0.4781rem;
 }
 
-/* Desktop: the wide first column splits in two, brand and text left with the social links under them, "Visit or call" and its lines right (mockup .foot__brand two columns, 24px apart). */
+/* Desktop: the wide first column splits in two, logo, brand and text left with the social links under them, "Visit or call" and its lines right (mockup .foot__brand two columns, 24px apart). */
 @media (min-width: 62rem) {
   .apex-region--footer-first:has(> .hx-sc-footer-block) {
     display: grid;
@@ -136,16 +173,27 @@
     display: contents;
   }
 
-  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:first-child {
+  /* The logo lies over the brand name's first row, out of the grid, so it does not make the "Visit or call" row taller. */
+  .apex-region--footer-first:has(> .hx-sc-footer-block) {
+    position: relative;
+  }
+
+  .apex-footer .hx-sc-footer-block > .hx-sc-band-image {
+    position: absolute;
+    inset-block-start: 0;
+    inset-inline-start: 0;
+  }
+
+  .apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles {
     grid-row: 1 / span 5;
     grid-column: 1;
   }
 
-  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:not(:first-child) {
+  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:nth-child(n + 3) {
     grid-column: 2;
   }
 
-  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:nth-child(2) {
+  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:nth-child(3) {
     grid-row: 1;
   }
 
@@ -157,7 +205,16 @@
 
 /* Phone: the two parts of the brand block stack 24px apart (mockup .foot__brand gap). */
 @media (max-width: 61.99rem) {
-  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:nth-child(2) {
+  .apex-footer .hx-sc-footer-block {
+    display: grid;
+  }
+
+  .apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles {
+    grid-row: 1;
+    grid-column: 1;
+  }
+
+  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:nth-child(3) {
     margin-block-start: 24px;
   }
 }
