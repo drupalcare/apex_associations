@@ -3,7 +3,7 @@
  * APEX Associations: the "Find a page" field at the top of the header Directory.
  *
  * Markup: added by js/directory-find.js inside .apex-associations-directory__panel
- * (templates/navigation/menu--fw-directory.html.twig). Layout and type only; the
+ * (templates/navigation/menu--main.html.twig). Layout and type only; the
  * field's colors, border and focus ring come from APEX's form rules, and any
  * color of the theme's own is in css/scheme/apex_associations-scheme.css (CSS-87).
  */

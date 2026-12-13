@@ -16,7 +16,7 @@ global:
     - apex_theme/global
 
 # The header Directory's closing behavior (Escape, outside click, focus out);
-# attached by templates/navigation/menu--fw-directory.html.twig.
+# attached by templates/navigation/menu--main.html.twig.
 directory:
   js:
     js/directory.js: {}
@@ -33,7 +33,7 @@ scheme:
   dependencies:
     - apex_associations/global
 
-# Directory quick-find (feature AS1), attached by menu--fw-directory.html.twig.
+# Directory quick-find (feature AS1), attached by menu--main.html.twig.
 directory_find:
   css:
     theme:

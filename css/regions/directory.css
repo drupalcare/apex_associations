@@ -3,7 +3,7 @@
  * APEX Associations: the header "Directory" button and its panel.
  *
  * Source: the approved mockup, mockups/view/associations/v001/home.html
- * (.directory, .dir). Markup: templates/navigation/menu--fw-directory.html.twig.
+ * (.directory, .dir). Markup: templates/navigation/menu--main.html.twig.
  * Layout and type only; colors are in css/scheme/apex_associations-scheme.css
  * (CSS-87).
  */
@@ -41,18 +41,21 @@
     position: absolute;
     inset-inline: 0;
     inset-block-start: 100%;
-    z-index: var(--apex-z-dropdown);
+
+    /* Above the sticky member-tasks band under the header (APEX nav-primary layer, 310). */
+    z-index: var(--apex-z-offcanvas);
     max-block-size: 80vh;
     overflow: auto;
-    padding: var(--apex-px24) var(--apex-container-gap);
+    padding-block: var(--apex-px24);
+    padding-inline: var(--apex-px16);
     border-block-width: var(--apex-px4);
     border-block-style: solid;
   }
 
-  /* One box per section: one column on a phone, up to four on a wide screen. */
+  /* One box per section: one column on a phone, two from 48rem, four from 75rem, as in the mockup (.dir). */
   .apex-associations-directory__boxes {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+    grid-template-columns: minmax(0, 1fr);
     gap: var(--apex-px20);
     margin: 0;
     padding: 0;
@@ -71,7 +74,9 @@
     gap: var(--apex-px8);
     text-decoration: none;
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+
+    /* 20px section titles and 17px pages at every width, as in the mockup (.dir h3, .dir a); APEX's fluid sizes drop to 16px and 14px on phones. */
+    font-size: 1.25rem;
     font-weight: var(--apex-font-bold);
     line-height: var(--apex-leading-tight);
   }
@@ -91,6 +96,7 @@
     text-decoration: none;
     border-block-start-width: var(--apex-border-thin);
     border-block-start-style: solid;
+    font-size: 1.0625rem;
   }
 
   .apex-associations-directory__title:hover,
@@ -111,5 +117,26 @@
     border-inline-start-width: var(--apex-px4);
     border-inline-start-style: solid;
     font-weight: var(--apex-font-bold);
+  }
+
+  /* The panel's sides follow the header's: 16px, 24px from 48rem, 32px from 75rem, as in the mockup (.wrap). */
+  @media (min-width: 48rem) {
+    .apex-associations-directory__panel {
+      padding-inline: var(--apex-px24);
+    }
+
+    .apex-associations-directory__boxes {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (min-width: 75rem) {
+    .apex-associations-directory__panel {
+      padding-inline: var(--apex-px32);
+    }
+
+    .apex-associations-directory__boxes {
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+    }
   }
 }
