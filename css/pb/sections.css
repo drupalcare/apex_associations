@@ -166,7 +166,15 @@
    is set on the section (mockup .panel__head h2, 1.625rem). */
 .hx-pg-home .hx-sc-prose-simple,
 .hx-pg-home .hx-sc-features-two-columns-layout {
-  --apex-h2-font-size: 1.625rem;
+  --apex-h2-font-size: 26px;
+}
+
+/* Round 4: the heading size inside a .pb-sl section is the nested rule apex_patterns
+   css/pb-sl-base.css:146-149 (`font-size: var(--apex-text-2xl)`). The mockup's value is 31px at 1440 and
+   23px at 390 (px ends: the theme root shrinks on phones); the line below hits both. The prose-simple
+   value above is px for the same reason (rem gave 27 and 20 on the last heading). */
+.hx-pg-home .pb-sl {
+  --apex-text-2xl: clamp(23px, 20.03px + 0.762vw, 31px);
 }
 
 /* Heading color: paragraphs_bundles css/paragraphs-bundles-custom.css:119-121
@@ -234,4 +242,14 @@
   .paragraphs-bundles.pb-sl-grid--figures.hx-sc-features-grid-figures .pb-grid__wrapper .pb-simple__inner .field--name-pb-content-body p:first-child {
     font-size: 2.625rem;
   }
+}
+
+/*
+ * Panel heads in the two-column panels ("In this issue", "Get the Weekly", "Partners") are a fixed
+ * 1.625rem (26px) in the mockup (.panel__head h2, home.html:140), measured by the lead 2026-12-13 at 1440 and 390.
+ * pb-sl-base.css:139-149 (nested) reads --apex-text-xl and --apex-text-2xl, so the panel sets both.
+ */
+.hx-pg-home .pb-sl.hx-sc-features-two-columns-layout {
+  --apex-text-xl: 26px;
+  --apex-text-2xl: 26px;
 }
