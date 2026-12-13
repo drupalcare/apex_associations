@@ -49,7 +49,39 @@
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
     align-items: center;
-    row-gap: var(--apex-px8);
+    gap: var(--apex-px12) 0;
+    padding-block: 0 var(--apex-px12);
+  }
+
+  /* The utility row: at least 50px high with a 1px line under it in the border role, the search 24px after the links, as in the mockup (.util, .util__row). */
+  .hx-sc-menu-block-useraccountmenu,
+  .hx-sc-search {
+    display: flex;
+    align-items: center;
+    align-self: stretch;
+    min-block-size: calc(var(--apex-px48) + var(--apex-px2));
+    border-block-end: var(--apex-border-thin) solid var(--r-border);
+  }
+
+  .hx-sc-search {
+    padding-inline-start: var(--apex-px24);
+  }
+
+  /* The search form keeps no margins of its own, so the row stays 50px. */
+  .hx-sc-search :where(form, .form-item) {
+    margin: 0;
+  }
+
+  /* 22px between the utility links, as in the mockup (.util ul). */
+  .hx-sc-menu-block-useraccountmenu .apex-menu__menubar {
+    flex: 1 1 auto;
+    gap: calc(var(--apex-px20) + var(--apex-px2));
+  }
+
+  /* The menu fills the row so Log in, Renew and Join can sit at its end. */
+  .hx-sc-menu-block-useraccountmenu .apex-menu__inner {
+    display: flex;
+    flex: 1 1 auto;
   }
 
   .apex-header__inner > :where(.apex-skip-target) {
@@ -92,13 +124,13 @@
   }
 
   /* "Join": a bold pill, as in the mockup (colors: css/scheme/apex_associations-scheme.css). */
-  .hx-sc-menu-block-useraccountmenu .hx-sc-menu-call {
+  .hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]) {
     border-radius: var(--apex-radius-full);
     font-weight: var(--apex-font-bold);
   }
 
   /* The utility links: 16px, no padding, 32px high, 22px apart, as in the mockup (.util). The variables are the APEX menu's own (apex_menu/css/base/apex-menu-variables.css:46-49,122), set on the menu. */
-  .hx-sc-menu-block-useraccountmenu .apex-menu {
+  .hx-sc-menu-block-useraccountmenu.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
     --apex-menu-gap: calc(var(--apex-px20) + var(--apex-px2));
@@ -110,7 +142,7 @@
   }
 
   /* "Join": 4px by 16px inside, as the mockup's pill. */
-  .hx-sc-menu-block-useraccountmenu .hx-sc-menu-call {
+  .hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]) {
     padding-block: var(--apex-px4);
     padding-inline: var(--apex-px16);
   }
@@ -132,6 +164,23 @@
     .hx-sc-site-logo,
     .hx-sc-directory {
       grid-row: 1;
+    }
+  }
+
+  /* Phone: a 72px row, the logo 44px high (52px wide), the row 14px above and below it, as in the mockup (.crest min-height 72px; .crest .brand img 52px). */
+  @media (max-width: 47.99rem) {
+    .apex-header__inner:has(> .hx-sc-menu-block-useraccountmenu) {
+      min-block-size: calc(var(--apex-px48) + var(--apex-px24));
+      padding-block: 0;
+    }
+
+    .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
+      block-size: calc(var(--apex-px32) + var(--apex-px12));
+    }
+
+    /* The slogan is left out on a phone, as in the mockup (.brand .brand__slogan: display none). */
+    .hx-sc-site-logo .site-slogan {
+      display: none;
     }
   }
 }

@@ -13,8 +13,8 @@
  * apex_patterns/css sets the same property, the selector below is made of that
  * rule's own PB classes plus the section's class, one class stronger, and cites it.
  *
- * Not written here, needs a Paragraphs Bundles setting or content: the hero's
- * 7fr/5fr column ratio (the paragraph is 6/6), the panel head's heading-and-link
+ * The hero's 7fr/5fr ratio is set in the package page (pb_display_two_columns l8_l4, the nearest
+ * allowed value). Not written here, needs content: the panel head's heading-and-link
  * row, and the panels around the quote, issue and form columns (still open).
  */
 
@@ -90,6 +90,28 @@
 .hx-it-content-home-hero-campaign-i1 .field--name-pb-content-link,
 .hx-it-content-home-hero-campaign-i1 .field--name-pb-content-link-secondary {
   margin-block-start: 0;
+}
+
+/* Callout (.renew) at 75rem: one row of text, text, button, spread across the panel
+   (mockup home.html:176 `.renew{grid-template-columns:auto auto auto;justify-content:space-between;
+   align-items:center;gap:32px}`, `.renew__t{max-width:15rem}`). The body field's two paragraphs and the
+   link field become the three grid items. Needs checking: the lead's measurement of the markup. */
+@media (min-width: 75rem) {
+  .paragraphs-bundles.pb-sl-alert.hx-sc-callout-alert-standing .hx-it-content-home-callout-renewals-i1 .pb-simple__inner > .pb-content__full {
+    display: grid;
+    grid-template-columns: auto auto auto;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--apex-px32, 32px);
+  }
+
+  .paragraphs-bundles.pb-sl-alert.hx-sc-callout-alert-standing .hx-it-content-home-callout-renewals-i1 .pb-simple__inner > .pb-content__full > .field--name-pb-content-body {
+    display: contents;
+  }
+
+  .paragraphs-bundles.pb-sl-alert.hx-sc-callout-alert-standing .hx-it-content-home-callout-renewals-i1 .pb-simple__inner > .pb-content__full > .field--name-pb-content-body > p:first-child {
+    max-inline-size: 15rem;
+  }
 }
 
 /* Buttons (.btn, .btn--line): the hero's two and the callout's one. */

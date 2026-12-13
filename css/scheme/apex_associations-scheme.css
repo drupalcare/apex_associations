@@ -47,25 +47,15 @@
   color: var(--r-link-hover);
 }
 
-/* "Join" in the utility row: the region's button colors, as the mockup's pill. */
-.hx-sc-menu-block-useraccountmenu .hx-sc-menu-call {
+/* "Join" in the utility row: the region's button colors, as the mockup's pill (the menu link has no class of its own, so its path names it). */
+.hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]) {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
 }
 
-.hx-sc-menu-block-useraccountmenu .hx-sc-menu-call:hover {
+.hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]):hover {
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
-}
-
-/* The footer logo chip: the region's form background, as in the mockup. */
-.hx-sc-footer-logo .apex-branding__logo-svg {
-  background-color: var(--r-form-background);
-}
-
-/* Footer brand name (css/regions/footer.css sets its size): the footer's heading color, as in the mockup. */
-.hx-sc-footer-logo .site-name-link {
-  color: var(--r-heading);
 }
 
 /* Directory quick-find label (css/regions/directory-find.css) in the box titles' color. */
@@ -113,6 +103,12 @@
 
 .hx-sc-features-grid-figures .pb-grid__wrapper > * {
   border-inline-start-color: var(--r-border);
+}
+
+/* Listing row rules in the three-column panels: the content region's border role (mockup --r-border),
+   not the pattern's own line (a 14% mix of the text role, apex_patterns css/pb-sl-base.css:22). */
+.hx-sc-features-three-columns-layout .paragraphs-bundles.pb-sl-listing--latest {
+  --pb-sl-line: var(--r-border);
 }
 
 /* Hero primary and callout buttons: filled; the hero's second link: outlined (.btn--line). */

@@ -12,12 +12,30 @@
  */
 
 @layer apex.subtheme {
-  /* Column headings: the heading font at the APEX lg text size (20px at desktop) bold (mockup 19px), 8px above the lines, as in the mockup. */
+  /* Footer spacing as the mockup: 40px above and 28px below the columns, 32px between them; APEX's own 24px slot padding goes. */
+  .apex-footer .apex-footer__slot-inner {
+    padding-block: 0;
+  }
+
+  .apex-footer .apex-footer__inner {
+    padding-block: calc(var(--apex-px32) + var(--apex-px8)) calc(var(--apex-px24) + var(--apex-px4));
+    gap: var(--apex-px32);
+  }
+
+  /* Footer text a fixed 17px at every width (mockup body 1.0625rem), not APEX's fluid size. */
+  :where(.apex-footer, .apex-nav-footer) {
+    --apex-text-base: 1.0625rem;
+
+    font-size: 1.0625rem;
+  }
+
+  /* Column headings: heading font 19px bold, line 1.55, 8px above the lines (mockup .foot h2). */
   :where(.hx-sc-footer-block, .hx-sc-menu-block-nav-association, .hx-sc-menu-block-nav-read) h2 {
     margin: 0 0 var(--apex-px8);
     font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-lg);
+    font-size: 1.1875rem;
     font-weight: var(--apex-font-bold);
+    line-height: 1.55;
   }
   /* The footer menus: one link per line, 36px lines, the icon right before its words, as in the mockup. */
   :where(.hx-sc-menu-block-nav-association, .hx-sc-menu-block-nav-read) .apex-menu__menubar {
@@ -26,7 +44,8 @@
     gap: 0;
   }
 
-  :where(.hx-sc-menu-block-nav-association, .hx-sc-menu-block-nav-read) .apex-menu {
+  .hx-sc-menu-block-nav-association.apex-menu,
+  .hx-sc-menu-block-nav-read.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
   }
@@ -48,78 +67,43 @@
     block-size: var(--apex-px16);
   }
 
-  /* Footer logo: 48px high on a light chip with 8px around it and 8px corners, as in the mockup (chip color: css/scheme/apex_associations-scheme.css). */
-  .hx-sc-footer-logo .apex-branding__logo-svg {
-    display: inline-flex;
-    padding: var(--apex-px8);
-    border-radius: var(--apex-px8);
+  /* The copyright line: 16px text (its links and spans inherit), 16px above and below, as in the mockup (.copy). */
+  .hx-sc-copyright .apex-copyright-block {
+    font-size: var(--apex-px16);
   }
 
-  .hx-sc-footer-logo .apex-branding__logo-svg > :where(svg) {
-    inline-size: auto;
-    block-size: var(--apex-px48);
+  .apex-copyright :where(a, span) {
+    font-size: inherit;
   }
 
-  /* Footer brand: the logo and the site name in one row, the name 26px bold heading font, 12px after the logo, 12px above the text below, as in the mockup (name color: the scheme file). */
-  .hx-sc-footer-logo {
-    margin-block-end: var(--apex-px12);
+  .apex-copyright .apex-container__inner {
+    padding-block: var(--apex-px16);
   }
 
-  .hx-sc-footer-logo .apex-branding__wrapper {
-    display: flex;
-    align-items: center;
-    gap: var(--apex-px12);
-  }
-
-  .hx-sc-footer-logo .site-name {
-    margin: 0;
-    font-family: var(--apex-font-heading, inherit);
-    font-size: var(--apex-text-xl);
-    font-weight: var(--apex-font-bold);
-    line-height: var(--apex-leading-display);
-  }
-
-  .hx-sc-footer-logo .site-name-link {
-    text-decoration: none;
-  }
-  /*
-   * Desktop: the wide first column splits in two, as the mockup's four columns:
-   * brand, text and social links left; "Visit or call" and its lines right.
-   * The column gap is the APEX footer gap (24px).
-   */
+  /* From APEX's 992px footer breakpoint the columns are 2.1fr, 1fr and 1fr, as in the mockup. */
   @media (min-width: 62rem) {
-    .apex-region--footer-first:has(> .hx-sc-footer-block) {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      align-content: start;
-      column-gap: var(--apex-px24);
+    .apex-footer .apex-footer__inner.apex-grid {
+      grid-template-columns: minmax(0, 2.1fr) minmax(0, 1fr) minmax(0, 1fr);
+    }
+  }
+
+  /* Phone: the copyright line from the left, then the designer credit on one line at the right, 8px under it, as in the mockup (its copyright row wraps; the second part is right-aligned). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-copyright .apex-copyright-block {
+      text-align: start;
     }
 
-    .apex-region--footer-first > .hx-sc-footer-block {
-      display: contents;
+    .hx-sc-copyright .apex-copyright-block__primary {
+      gap: var(--apex-px8);
     }
 
-    .apex-region--footer-first > .hx-sc-footer-logo {
-      grid-row: 1;
-      grid-column: 1;
+    .hx-sc-copyright .apex-copyright-block__primary-right {
+      display: block;
+      text-align: end;
     }
 
-    .hx-sc-footer-block > .paragraphs-bundles:first-child {
-      grid-row: 2 / span 3;
-      grid-column: 1;
-    }
-
-    .hx-sc-footer-block > .paragraphs-bundles:not(:first-child) {
-      grid-column: 2;
-    }
-
-    .hx-sc-footer-block > .paragraphs-bundles:nth-child(2) {
-      grid-row: 1;
-    }
-
-    .apex-region--footer-first > .hx-sc-social-links {
-      grid-row: 5;
-      grid-column: 1;
+    .hx-sc-copyright .apex-copyright-block__primary-right > span {
+      display: inline;
     }
   }
 }

@@ -1,0 +1,163 @@
+/**
+ * @file
+ * APEX Associations: the footer's Paragraphs Bundles content, social links and footer menus.
+ *
+ * Source: the approved mockup, mockups/view/associations/v001/home.html (.foot, .base).
+ * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
+ * In css/pb/ because Paragraphs Bundles sizes its icons and links outside any layer
+ * (website rule CSS-88); every selector names the footer block class.
+ */
+
+/* Brand name from the first line of the first paragraph: 26px bold heading font, line 1.15 (mockup .brand__name). */
+.apex-footer .hx-sc-footer-block > .paragraphs-bundles:first-child p:first-child {
+  margin: 0;
+  font-family: var(--apex-font-heading, inherit);
+  font-size: 1.625rem;
+  font-weight: 700;
+  line-height: 1.15;
+}
+
+.apex-footer .hx-sc-footer-block > .paragraphs-bundles:first-child p:first-child a {
+  text-decoration: none;
+  color: var(--r-heading);
+}
+
+/* Text under the name: 14px below it, 34 characters wide (mockup .foot__brand p). */
+.apex-footer .hx-sc-footer-block > .paragraphs-bundles:first-child p:not(:first-child) {
+  margin: 14px 0 0;
+  max-inline-size: 34ch;
+}
+
+/* Heading paragraph and contact lines carry no extra space (mockup .foot h2 has 8px below, set in footer.css). */
+.apex-footer .hx-sc-footer-block .pb-simple__inner,
+.apex-footer .hx-sc-footer-block .pb-icon__inner {
+  margin: 0;
+  padding: 0;
+}
+
+.apex-footer .hx-sc-footer-block .pb-content__full p {
+  margin: 0;
+}
+
+/* Contact lines start at the column's edge (Paragraphs Bundles centers icon paragraphs). */
+.apex-footer .hx-sc-footer-block .pb-icon .pb-icon__inner {
+  justify-content: flex-start;
+}
+
+/* Contact line: icon then words in one 36px row, 7.65px between (mockup .foot li a, [data-icon]::before 1.125em, .45em). */
+.apex-footer .hx-sc-footer-block .pb-icon .pb-content__full {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.4781rem;
+  inline-size: 100%;
+  min-block-size: 36px;
+}
+
+.apex-footer .hx-sc-footer-block .pb-icon__header,
+.apex-footer .hx-sc-footer-block .pb-icon .icon-wrapper {
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+/* Icon 19px (mockup 1.125em of 17px) in both the contact lines and the menus. */
+.apex-footer .hx-sc-footer-block .pb-icon .icon-wrapper span,
+.apex-footer .hx-sc-footer-block .pb-icon .pb-svg,
+.apex-footer .hx-sc-footer-block .pb-icon .pb-svg svg,
+.apex-footer .apex-menu__icon,
+.apex-footer .apex-menu__icon svg {
+  inline-size: 1.1953rem;
+  block-size: 1.1953rem;
+  font-size: 1.1953rem;
+}
+
+.apex-footer .apex-menu__icon {
+  margin-inline-end: 0.4781rem;
+}
+
+/* Social links: plain icon beside its name, no ring, 36px rows, 24px apart (mockup .social ul, .foot li a). */
+.apex-footer .hx-sc-social-links {
+  margin-block-start: 14px;
+}
+
+.apex-footer .hx-sc-social-links .apex-social__list {
+  gap: 0 24px;
+  padding: 0;
+}
+
+.apex-footer .hx-sc-social-links .apex-social__link {
+  gap: 0.4781rem;
+  min-block-size: 36px;
+  padding: 0;
+}
+
+.apex-footer .hx-sc-social-links .apex-social__icon {
+  inline-size: 1.1953rem;
+  block-size: 1.1953rem;
+  padding: 0;
+  color: inherit;
+  border: 0;
+  border-radius: 0;
+  background: none;
+  box-shadow: none;
+}
+
+.apex-footer .hx-sc-social-links .apex-social__icon svg {
+  inline-size: 100%;
+  block-size: 100%;
+}
+
+.apex-footer .hx-sc-social-links .apex-social__label {
+  font-size: inherit;
+}
+
+/* Footer menu row icons: 19px, 7.65px before the words (mockup .base a). */
+.apex-nav-footer .apex-menu__icon,
+.apex-nav-footer .apex-menu__icon svg {
+  inline-size: 1.1953rem;
+  block-size: 1.1953rem;
+}
+
+.apex-nav-footer .apex-menu__icon {
+  margin-inline-end: 0.4781rem;
+}
+
+/* Desktop: the wide first column splits in two, brand and text left with the social links under them, "Visit or call" and its lines right (mockup .foot__brand two columns, 24px apart). */
+@media (min-width: 62rem) {
+  .apex-region--footer-first:has(> .hx-sc-footer-block) {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-content: start;
+    column-gap: 24px;
+  }
+
+  .apex-region--footer-first > .hx-sc-footer-block {
+    display: contents;
+  }
+
+  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:first-child {
+    grid-row: 1 / span 5;
+    grid-column: 1;
+  }
+
+  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:not(:first-child) {
+    grid-column: 2;
+  }
+
+  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:nth-child(2) {
+    grid-row: 1;
+  }
+
+  .apex-region--footer-first > .hx-sc-social-links {
+    grid-row: 6;
+    grid-column: 1 / -1;
+  }
+}
+
+/* Phone: the two parts of the brand block stack 24px apart (mockup .foot__brand gap). */
+@media (max-width: 61.99rem) {
+  .apex-footer .hx-sc-footer-block > .paragraphs-bundles:nth-child(2) {
+    margin-block-start: 24px;
+  }
+}

@@ -14,7 +14,7 @@
   }
 
   /* Links: regular weight, no padding, 36px high, as in the mockup (.base a); the variables are the APEX menu's own (apex_menu/css/base/apex-menu-variables.css:46-47). */
-  .hx-sc-menu-block-footer-menu .apex-menu {
+  .hx-sc-menu-block-footer-menu.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
   }
@@ -22,5 +22,15 @@
   .hx-sc-menu-block-footer-menu .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
     font-weight: var(--apex-font-normal);
+  }
+
+  /* The row: 12px above and below the links, a 1px line on top in the border role, no other region padding, as in the mockup (.base ul). */
+  .apex-nav-footer .apex-container__inner {
+    padding-block: 0;
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__menubar {
+    padding-block: var(--apex-px12);
+    border-block-start: var(--apex-border-thin) solid var(--r-border);
   }
 }

@@ -17,7 +17,7 @@
   }
 
   /* Task bar links: no padding, 48px high, 32px apart, as in the mockup (.tasks); the variables are the APEX menu's own (apex_menu/css/base/apex-menu-variables.css:46-49). */
-  .hx-sc-menu-block-nav-member-tasks .apex-menu {
+  .hx-sc-menu-block-nav-member-tasks.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
     --apex-menu-gap: var(--apex-px32);
@@ -25,5 +25,55 @@
 
   .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
     min-block-size: var(--apex-px48);
+  }
+
+  /* 16px labels on a 1.2 line at every width, 32px between links, the row from the left, as in the mockup (.tasks a, .tasks ul). */
+  .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
+    font-size: 1rem;
+    line-height: 1.2;
+  }
+
+  .hx-sc-menu-block-nav-member-tasks .apex-menu__link > span {
+    font-size: inherit;
+  }
+
+  .hx-sc-menu-block-nav-member-tasks .apex-menu__menubar {
+    justify-content: flex-start;
+    gap: 0 var(--apex-px32);
+  }
+
+  /* Phone: two columns 12px apart with 6px above and below, a last odd link across both, as in the mockup (max-width 47.99rem). */
+  @media (max-width: 47.99rem) {
+    .hx-sc-menu-block-nav-member-tasks .apex-menu__menubar {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 0 var(--apex-px12);
+      padding-block: var(--apex-px6);
+    }
+
+    .hx-sc-menu-block-nav-member-tasks .apex-menu__item:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
+
+    .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
+      white-space: normal;
+    }
+  }
+
+  /* Tablet: six tracks, three links on the first row and two wider ones on the second, 16px apart, as in the mockup (48rem to 74.99rem). */
+  @media (min-width: 48rem) and (max-width: 74.99rem) {
+    .hx-sc-menu-block-nav-member-tasks .apex-menu__menubar {
+      display: grid;
+      grid-template-columns: repeat(6, minmax(0, 1fr));
+      gap: 0 var(--apex-px16);
+    }
+
+    .hx-sc-menu-block-nav-member-tasks .apex-menu__item {
+      grid-column: span 2;
+    }
+
+    .hx-sc-menu-block-nav-member-tasks .apex-menu__item:nth-child(n + 4) {
+      grid-column: span 3;
+    }
   }
 }
