@@ -96,4 +96,42 @@
     border-radius: var(--apex-radius-full);
     font-weight: var(--apex-font-bold);
   }
+
+  /* The utility links: 16px, no padding, 32px high, 22px apart, as in the mockup (.util). The variables are the APEX menu's own (apex_menu/css/base/apex-menu-variables.css:46-49,122), set on the menu. */
+  .hx-sc-menu-block-useraccountmenu .apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+    --apex-menu-gap: calc(var(--apex-px20) + var(--apex-px2));
+    --apex-menu-font-size: 1rem;
+  }
+
+  .hx-sc-menu-block-useraccountmenu .apex-menu__link {
+    min-block-size: var(--apex-px32);
+  }
+
+  /* "Join": 4px by 16px inside, as the mockup's pill. */
+  .hx-sc-menu-block-useraccountmenu .hx-sc-menu-call {
+    padding-block: var(--apex-px4);
+    padding-inline: var(--apex-px16);
+  }
+
+  /* The search field: 38px high, 16px inside, as in the mockup (.search input). */
+  .hx-sc-search .apex-search-box__input {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px4) + var(--apex-px2));
+    padding-block: 0;
+    padding-inline: var(--apex-px16);
+  }
+
+  /* Below 75rem the mockup shows only the logo and the Directory button: the utility links and the search are hidden (.util is display:none until 75rem). */
+  @media (max-width: 74.99rem) {
+    .hx-sc-menu-block-useraccountmenu,
+    .hx-sc-search {
+      display: none;
+    }
+
+    .hx-sc-site-logo,
+    .hx-sc-directory {
+      grid-row: 1;
+    }
+  }
 }

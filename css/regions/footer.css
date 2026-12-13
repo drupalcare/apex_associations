@@ -26,8 +26,14 @@
     gap: 0;
   }
 
+  :where(.hx-sc-menu-block-nav-association, .hx-sc-menu-block-nav-read) .apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
   :where(.hx-sc-menu-block-nav-association, .hx-sc-menu-block-nav-read) .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+    font-weight: var(--apex-font-normal);
   }
 
   /* Social links: small icons beside their names, side by side from the left, as in the mockup. */

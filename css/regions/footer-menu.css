@@ -12,4 +12,15 @@
     justify-content: flex-start;
     gap: 0 var(--apex-px24);
   }
+
+  /* Links: regular weight, no padding, 36px high, as in the mockup (.base a); the variables are the APEX menu's own (apex_menu/css/base/apex-menu-variables.css:46-47). */
+  .hx-sc-menu-block-footer-menu .apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+  }
+
+  .hx-sc-menu-block-footer-menu .apex-menu__link {
+    min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+    font-weight: var(--apex-font-normal);
+  }
 }

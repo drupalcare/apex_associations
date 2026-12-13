@@ -15,4 +15,15 @@
   .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
     font-weight: var(--apex-font-bold);
   }
+
+  /* Task bar links: no padding, 48px high, 32px apart, as in the mockup (.tasks); the variables are the APEX menu's own (apex_menu/css/base/apex-menu-variables.css:46-49). */
+  .hx-sc-menu-block-nav-member-tasks .apex-menu {
+    --apex-menu-padding-block: 0;
+    --apex-menu-padding-inline: 0;
+    --apex-menu-gap: var(--apex-px32);
+  }
+
+  .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
+    min-block-size: var(--apex-px48);
+  }
 }
