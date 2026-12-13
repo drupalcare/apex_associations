@@ -77,3 +77,71 @@
 .apex-associations-directory__page--current > .apex-associations-directory__link {
   border-inline-start-color: var(--r-link);
 }
+
+/* Content sections (css/pb/sections.css): panel rules, accent and type in the content region's roles. */
+.hx-sc-callout-alert-standing,
+.hx-sc-features-two-columns-media-row-reverse,
+.hx-sc-features-grid-figures,
+.hx-sc-features-three-columns-layout .pb-layout-col__content {
+  border-color: var(--r-border);
+  background-color: var(--r-background);
+}
+
+/* The callout's border colors are read by css/pb/sections.css (the pattern's own border rule is stronger). */
+.hx-sc-callout-alert-standing {
+  --hx-edge: var(--r-border);
+  --hx-accent: var(--r-button-background);
+}
+
+.hx-sc-callout-alert-standing strong {
+  color: var(--r-heading);
+}
+
+/* The pattern colors these paragraphs with var(--r-text) at a stronger selector; on the paragraph itself
+   --r-text is set to the heading role, which that rule then reads. */
+.hx-it-content-home-hero-campaign-i1 :where(p):first-of-type,
+.hx-sc-features-grid-figures :where(p):first-child {
+  --r-text: var(--r-heading);
+}
+
+/* Paragraphs Bundles sets `color: inherit` on headings at the same weight (paragraphs-bundles-custom.css:119),
+   so these tie and win by loading later. */
+.hx-sc-features-two-columns-media-row-reverse .pb-ui-inner :where(h1),
+.hx-sc-features-three-columns-layout .pb-ui-inner :where(h2) {
+  color: var(--r-heading);
+}
+
+.hx-sc-features-grid-figures .pb-grid__wrapper > * {
+  border-inline-start-color: var(--r-border);
+}
+
+/* Hero primary and callout buttons: filled; the hero's second link: outlined (.btn--line). */
+.hx-it-content-home-hero-campaign-i1 [href],
+.hx-it-content-home-callout-renewals-i1 [href] {
+  color: var(--r-button-text);
+  border-color: var(--r-button-background);
+  background-color: var(--r-button-background);
+}
+
+.hx-it-content-home-hero-campaign-i1 [href]:hover,
+.hx-it-content-home-callout-renewals-i1 [href]:hover {
+  color: var(--r-button-text-hover);
+  background-color: var(--r-button-background-hover);
+}
+
+.hx-it-content-home-hero-campaign-i1 :where(.field--name-pb-content-link-secondary) [href],
+.hx-it-content-home-callout-renewals-i1 [href] {
+  --r-link: var(--r-heading);
+
+  color: var(--r-heading);
+  border-color: var(--r-heading);
+  background-color: transparent;
+}
+
+.hx-it-content-home-hero-campaign-i1 :where(.field--name-pb-content-link-secondary) [href]:hover,
+.hx-it-content-home-callout-renewals-i1 [href]:hover {
+  --r-link: var(--r-button-text);
+
+  color: var(--r-button-text);
+  background-color: var(--r-heading);
+}
