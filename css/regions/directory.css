@@ -10,7 +10,7 @@
 
 @layer apex.subtheme {
   /* The panel opens under the header, across its full width. */
-  .apex-header__inner:has(> .hx-sc-directory) {
+  .apex-header__inner:has(> .hx-sc-menu-directory) {
     position: relative;
   }
 

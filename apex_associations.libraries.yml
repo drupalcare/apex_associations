@@ -10,6 +10,7 @@ global:
       css/regions/footer-menu.css: {}
       css/regions/nav-primary.css: {}
       css/regions/directory.css: {}
+      css/regions/search-page.css: {}
       css/pb/highlight-alert.css: {}
       css/pb/footer.css: {}
       css/pb/sections.css: {}
