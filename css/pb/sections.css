@@ -4169,3 +4169,120 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
 }
 
 /* End of log in. */
+
+/* Round 38, pages by their mockups */
+@media (min-width: 62rem) {
+  /* home: renewal alert, copy cells carry no extra margins */
+  .apex-page .apex-main .hx-pg-home .hx-sc-callout-alert-standing.hx-sc-callout-alert-standing .pb-simple__inner > .pb-content__full > .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  /* home: campaign slideshow, equal columns and the mockup's 48px frame */
+  .apex-page .apex-main .hx-pg-home .hx-sc-gallery-slideshow-index.hx-sc-gallery-slideshow-index {
+    padding: 48px;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-gallery-slideshow-index.hx-sc-gallery-slideshow-index .pb-slideshow__slide .pb-two-columns.pb-two-columns--l4-l8 {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  /* home: divisions band, lede sits tight under the title */
+  .apex-page .apex-main .hx-pg-home .hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-content__lede,
+  .apex-page .apex-main .hx-pg-home .hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-content__lede .field,
+  .apex-page .apex-main .hx-pg-home .hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-content__lede p {
+    margin-block-start: 0;
+    padding-block-start: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail .pb-content__lede p {
+    margin-block-end: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  /* home: stats band, cells without extra block padding, number at 42px */
+  .apex-page .apex-main .hx-pg-home .hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper .pb-simple__inner {
+    padding-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper .pb-simple__inner .field--name-pb-content-body p:first-child {
+    font-size: 2.625rem;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+}
+
+@media (min-width: 62rem) {
+  /* home: news and resource rows, title carries no extra bottom margin */
+  .apex-page .apex-main .hx-pg-home .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .views-row .views-field-title h3 {
+    margin-block-end: 0;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  /* home: phone, the same trimmed cells and margins as the wide layout */
+  .apex-page .apex-main .hx-pg-home .hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper .pb-simple__inner {
+    padding-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__inner > .pb-content__full > div {
+    row-gap: var(--apex-px16, 16px);
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-callout-alert-standing.hx-sc-callout-alert-standing .pb-simple__inner > .pb-content__full > .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-home .hx-sc-features-three-columns-layout.hx-sc-features-three-columns-layout .views-row .views-field-title h3 {
+    margin-block-end: 0;
+  }
+}
+
+/* Round 38b: faq, question rows as tall as in the mockup */
+.apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-accordion__heading {
+  margin-block-end: 0;
+}
+
+.apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-accordion__button.pb-accordion__button {
+  font-size: 1.25rem;
+  padding-block: 1.5rem;
+}
+
+/* Round 38b: find-planner, card pictures cropped wide, names the mockup size */
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 313 / 195;
+}
+
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg {
+  block-size: 100%;
+  display: block;
+}
+
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper svg {
+  block-size: auto;
+  inline-size: 100%;
+  inset-block-start: 50%;
+  max-inline-size: none;
+  position: absolute;
+  translate: 0 -50%;
+}
+
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc h3,
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc h3 a {
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+@media (max-width: 61.99rem) {
+  /* faq phone: the three facts stack with a gap and no extra paragraph margin */
+  .apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-right > .pb-layout-col__content {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-right .apex-field--text-format > p {
+    margin-block: 0;
+  }
+}
