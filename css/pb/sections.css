@@ -4876,3 +4876,38 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
     margin-block: 0;
   }
 }
+
+/* Round 46, campaign page */
+.apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .pb-col-left .field--name-pb-content-body > ul a[href] {
+  text-decoration-line: none;
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-cards-card-pair .pb-card-text-section__inner.pb-card-text-section__inner {
+    gap: 9.75px;
+    padding: 24px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-cards-card-pair .field--name-pb-content-body > p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-cards-card-pair .field--name-pb-content-body > h3 {
+    margin-block: 24px 6px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .pb-col-left .field--name-pb-content-body > p {
+    margin-block: 0;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .pb-col-left .field--name-pb-content-body > ul > li {
+    padding-block: 10px;
+    font-size: 16px;
+    line-height: 1.35;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .pb-col-left .field--name-pb-content-body > ul > li > a {
+    font-size: 17px;
+  }
+}

@@ -539,3 +539,8 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles .vvj-pattern.v
   border-color: var(--r-heading);
   background: var(--r-heading);
 }
+
+/* Round 46, campaign page: the Take action list links are dark. */
+.apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .pb-col-left .field--name-pb-content-body > ul a[href] {
+  color: var(--r-heading);
+}
