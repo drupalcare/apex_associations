@@ -4666,3 +4666,213 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
     margin-block-start: 8px;
   }
 }
+
+/* Round 45, pages by their mockups. Resource detail: the heading of the chapters panel is one row,
+   title left and note right, under a heavy rule (mockup .panel__head). */
+@media (min-width: 62rem) {
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-faq-accordion-timeline) .pb-content__full {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding-block-start: 12px;
+    border-block-start: 4px solid var(--r-heading);
+  }
+
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-faq-accordion-timeline) :is(h2, .field--name-pb-content-body) {
+    inline-size: auto;
+    margin: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-faq-accordion-timeline) .pb-content__full {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
+    padding-block-start: 12px;
+    border-block-start: 4px solid var(--r-heading);
+  }
+
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-faq-accordion-timeline) :is(h2, .field--name-pb-content-body) {
+    inline-size: auto;
+    margin: 0;
+  }
+
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+}
+
+/* Phone: heading, chapters and picture read as one tile; the gap moves to a top margin so the other panels keep their space. */
+@media (max-width: 47.9375rem) {
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections.apex-ct-sections {
+    row-gap: 0;
+  }
+
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections.apex-ct-sections > .paragraphs-bundles + .paragraphs-bundles {
+    margin-block-start: 20px;
+  }
+
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-faq-accordion-timeline) {
+    padding-block-end: 0;
+    border-block-end-color: transparent;
+    border-end-start-radius: 0;
+    border-end-end-radius: 0;
+  }
+
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections.apex-ct-sections > .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline,
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections.apex-ct-sections > .paragraphs-bundles.hx-sc-faq-accordion-timeline + .paragraphs-bundles.hx-sc-band-image.hx-sc-band-image.hx-sc-band-image {
+    margin-block-start: 0;
+    padding-block-start: 12px;
+    border-block-start-color: transparent;
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
+  }
+
+  .hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections.apex-ct-sections > .paragraphs-bundles.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline.hx-sc-faq-accordion-timeline {
+    border-end-start-radius: 0;
+    border-end-end-radius: 0;
+    border-block-end-color: transparent;
+  }
+}
+
+.hx-pg-page-resource .apex-page .apex-main article.apex-ct-sections > .paragraphs-bundles.hx-sc-links-link-quick-links.hx-sc-links-link-quick-links .pb-link-section .field--name-pb-content-link-section-url a {
+  text-decoration: none;
+}
+
+/* Round 45b, campaign page by its mockup */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-hero-fixed-background .pb-image-background__inner.pb-image-background__inner {
+    min-block-size: 538px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-hero-fixed-background .pb-simple__inner.pb-simple__inner {
+    padding-block: 32px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-hero-fixed-background .pb-content__title.pb-content__title {
+    margin-block-end: 12px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-hero-fixed-background .field--name-pb-content-body > p:first-child {
+    margin-block-start: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-hero-fixed-background .field--name-pb-content-body > p:last-child {
+    margin-block: 20px 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-band-slideshow-ledger.hx-sc-band-slideshow-ledger {
+    padding-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-band-slideshow-ledger .pb-slideshow__wrap-inner.pb-slideshow__wrap-inner {
+    padding-block: 68px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-band-slideshow-ledger .pb-content__title.pb-content__title {
+    margin-block-end: 20px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 .pb-content__title {
+    margin-block-end: 12px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: end;
+    margin-block-start: 16px;
+    column-gap: 12px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form .form-type-email {
+    grid-row: 1;
+    grid-column: 1;
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form .form-actions {
+    grid-row: 1;
+    grid-column: 2;
+    padding-block-start: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form .form-type-webform-markup {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    margin-block: 12px 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form .form-type-webform-markup p {
+    margin-block: 0;
+  }
+}
+
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-prose-simple .pb-content__full:has(h2) {
+    min-block-size: 53px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-prose-simple .pb-content__full h2 {
+    margin-block-end: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-hero-fixed-background .pb-image-background__inner.pb-image-background__inner {
+    min-block-size: 538px;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+    margin: 0;
+    padding-block-end: 13px;
+    padding-inline-start: 13px;
+    border-inline-start: 2px dashed var(--r-border);
+    line-height: 1.55;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+    margin-block: 3px 0;
+    font-weight: 400;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form {
+    display: grid;
+    justify-items: start;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form .form-type-email {
+    grid-row: 1;
+    inline-size: 100%;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form .form-actions {
+    grid-row: 2;
+    padding-block-start: 0;
+    border-block-start: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form .form-type-webform-markup {
+    grid-row: 3;
+    margin-block: 12px 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .hx-it-content-landing-campaign-form-action-i3 form .form-type-webform-markup p {
+    margin-block: 0;
+  }
+}
