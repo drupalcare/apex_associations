@@ -4286,3 +4286,238 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
     margin-block: 0;
   }
 }
+
+/* Round 39, pages by their mockups */
+@media (min-width: 62rem) {
+  /* join: panel headings keep the mockup gap, voices band and faq rows tighten */
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > h2 {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__title {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__lede p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-image__desc {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-image__desc p {
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .pb-two-columns .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .pb-two-columns .pb-accordion__button {
+    font-size: 1.25rem;
+    line-height: 1.55;
+  }
+}
+
+@media (min-width: 62rem) {
+  /* event: panel headings, time list gaps, and the register block beside the picture */
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > h2 {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > p:first-child {
+    margin-block: 0 1rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol + p {
+    margin-block: 1rem 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-prose-simple:nth-child(5) {
+    grid-row: 5;
+    grid-column: 1;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-form-panel.hx-sc-form-panel {
+    grid-row: 6;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-band-image.hx-sc-band-image {
+    grid-row: 5 / span 2;
+    grid-column: 2;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-item {
+    margin-block-end: 0.5625rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-actions {
+    order: 1;
+    margin-block: 0 0.5rem;
+    padding-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-no-label {
+    order: 2;
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-no-label p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-prose-simple:nth-child(5).hx-sc-prose-simple {
+    margin-inline-end: calc(-1 * var(--apex-px24) - 1px);
+    border-block-end-color: transparent;
+    border-end-end-radius: 0;
+    border-end-start-radius: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-form-panel.hx-sc-form-panel {
+    border-block-start-color: transparent;
+    border-start-end-radius: 0;
+    border-start-start-radius: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-band-image.hx-sc-band-image .pb-ui-inner,
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-band-image.hx-sc-band-image .pb-image__wrapper,
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-band-image.hx-sc-band-image .pb-svg {
+    block-size: 100%;
+  }
+}
+
+/* Round 39b, phone */
+@media (max-width: 47.9375rem) {
+  /* event: panel padding, fact card gaps, time tiles in two columns, button above the note */
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text,
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-intro-simple-brief.hx-sc-intro-simple-brief {
+    padding: 1.25rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-form-panel.hx-sc-form-panel {
+    padding-inline: 1.25rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-right > .pb-layout-col__content {
+    gap: 1rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > ol {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.4375rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel form {
+    display: flex;
+    flex-direction: column;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-actions {
+    order: 1;
+    margin-block: 0 0.5rem;
+    padding-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-no-label {
+    order: 2;
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-no-label p {
+    margin-block: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  /* event: fact card text without extra paragraph margins, tighter time tiles, cropped hero picture */
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-right .pb-simple__inner p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+    padding: 0.6rem 0.4rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-left .pb-svg--art {
+    position: relative;
+    overflow: hidden;
+    block-size: 16.25rem;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-left .pb-svg--art svg {
+    position: absolute;
+    inset-block: 0;
+    inset-inline-start: 50%;
+    translate: -50% 0;
+    inline-size: auto;
+    max-inline-size: none;
+    block-size: 100%;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  /* event: register block reads as one panel, button keeps its own width */
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-prose-simple:nth-child(5).hx-sc-prose-simple,
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-form-panel.hx-sc-form-panel {
+    border-block-end-color: transparent;
+    border-end-end-radius: 0;
+    border-end-start-radius: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-form-panel.hx-sc-form-panel,
+  .apex-page .apex-main .hx-pg-page-event.node > .hx-sc-band-image.hx-sc-band-image {
+    border-block-start-color: transparent;
+    border-start-end-radius: 0;
+    border-start-start-radius: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-actions {
+    align-self: flex-start;
+  }
+
+  .apex-page .apex-main .hx-pg-page-event .hx-sc-form-panel.hx-sc-form-panel .form-actions .button {
+    inline-size: auto;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  /* join: voices band captions, lede and title, panel headings, faq rows */
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-prose-simple.hx-sc-prose-simple .pb-content__full > .field--name-pb-content-body > h2 {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__title {
+    margin-block-end: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-content__lede p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-image__desc,
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-image__desc p {
+    font-size: 1rem;
+    line-height: 1.5;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .hx-sc-band-carousel-switchboard.hx-sc-band-carousel-switchboard .pb-image__desc p {
+    margin-block: 0;
+  }
+
+  .apex-page .apex-main .hx-pg-landing-join .pb-two-columns .pb-accordion__heading {
+    margin-block-end: 0;
+  }
+}
