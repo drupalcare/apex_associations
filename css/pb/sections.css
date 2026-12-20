@@ -4927,3 +4927,28 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
     padding-block: 0;
   }
 }
+
+/* Round 65, pages by their mockups */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-listing-announcements .hx-sc-rows-views-plain .views-row {
+    line-height: 1.55;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-announcements .hx-sc-rows-views-plain .views-row > :is(.views-field-apex-published-date, .views-field-apex-announcement-type) {
+    min-block-size: 31.5px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-announcements .hx-sc-rows-views-plain .exposed-form {
+    align-items: flex-end;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-announcements .hx-sc-rows-views-plain .exposed-form .form-item {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-announcements .hx-sc-rows-views-plain .exposed-form .form-item-words {
+    flex: 1 1 auto;
+  }
+}
