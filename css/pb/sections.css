@@ -4916,3 +4916,14 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
 .apex-page .apex-main .hx-pg-listing-faq .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-col-left .apex-field > p:first-child {
   margin-block-start: 0;
 }
+
+/* Round 63, pages by their mockups */
+.apex-page .apex-main .hx-pg-about .hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row .pb-image__desc p {
+  margin-block: 0;
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-about .hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper .pb-simple__inner {
+    padding-block: 0;
+  }
+}
