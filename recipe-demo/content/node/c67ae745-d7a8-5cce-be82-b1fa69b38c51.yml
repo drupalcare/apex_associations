@@ -1,0 +1,228 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c67ae745-d7a8-5cce-be82-b1fa69b38c51
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Job Board'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-job-board
+  path:
+    -
+      alias: /job-board
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Planning jobs in our region, newest first. Search by place or kind of work. A demo list: no job here is real."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 20aa1446-2db1-5ffc-bb45-b391fe9f9e11
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0a1c75e6-81ae-575c-94f3-a6a1dfcb1afc
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Careers</p><h1>Job Board</h1><p>Planning jobs near you, newest first. This is a demo list: no employer, job or closing date here is real.</p>'
+                      format: fw_full
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-job-board-lede-i1 pb-sl-text pb-sl-text--intro'
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 02ca1add-c5f8-5f9c-9096-c35459ca3f90
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-benefit-career-c4e682'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-job-board-lede-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5a363855-327a-5791-ab35-050547b0a4b4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>4 entries</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6154f079-b549-5e15-90c3-05fae6c792ce
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_the_list_job_board
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--plain hx-sc-rows-views-plain'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

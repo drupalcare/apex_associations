@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6f67c0e0-33b5-5bf5-bd6c-3cda6e7068c7
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-committee-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-committee-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14945
+  status:
+    -
+      value: true

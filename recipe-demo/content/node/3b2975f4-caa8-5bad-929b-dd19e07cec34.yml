@@ -1,0 +1,799 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3b2975f4-caa8-5bad-929b-dd19e07cec34
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    1f0053fa-7ec8-5bc2-9247-7845a0a2fa9d: node
+    681eb194-e45f-51b0-b36a-f69d62c6ca3b: node
+    29fbc154-2c56-52a0-aa56-f14e6aafb46b: node
+    2ea637d9-65c4-5220-a07f-8d7dbffe4dec: node
+    932f0932-c12e-55cb-8bd7-52054ef96df2: node
+    313b01d2-995e-50ba-8c44-fed3dbeb2f9f: node
+    2b7d2e2f-2b82-5842-b4c0-6101b8afb804: node
+    94eb9e79-0abd-515e-9bc0-97b779978279: node
+    e6ec2562-c100-5af6-be1a-11c39810b698: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Find a Planner'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-planners
+  path:
+    -
+      alias: /member-directory-find-an-expert
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Find a planner who knows housing, streets, water or small towns."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a5a9f666-c32d-5d8c-8105-b74acb1ac77d
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 50779acd-e5ae-5973-88d4-7be16dbe8e14
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Membership</p><h1>Find a Planner</h1>'
+                      format: fw_full
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-search-planner-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e99a855-323a-5a12-ac2c-d0ccb9918ecb
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Looking for someone who knows flood plains, parking or a town of four thousand people? Each entry says where a planner works and what they know best.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-search-planner-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-two-columns
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 281271a2-d52c-5018-877e-e038b886ebb7
+          bundle: wg_search_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--search hx-sc-facts-widget-search'
+          wg_content_search_action:
+            -
+              uri: 'internal:/search'
+              title: null
+              options: {  }
+          wg_content_search_button:
+            -
+              value: Search
+          wg_content_search_keyword_label:
+            -
+              value: 'Search this site'
+          wg_content_search_keyword_param:
+            -
+              value: keys
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c26afb82-3ca6-561d-aa88-674e71df2473
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>12 sample members</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Planners, A to Z by last name'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e93ba7c2-5f35-5466-a87f-83090f00c076
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 35771fb3-1fb3-5523-855a-8348a272c8c8
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/priya-anand">Priya Anand</a> Sample</h3><p>Planning Consultant</p><p><strong>Housing</strong>: feasibility studies and small-site applications.</p><p>Northgate Chapter</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 1f0053fa-7ec8-5bc2-9247-7845a0a2fa9d
+                      uri: 'internal:/voices/priya-anand'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-priya-744286'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cfd6676c-07dd-5c3b-88d4-3ca22eeef5fd
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/walter-boyd">Walter Boyd</a> Sample</h3><p>Retired, formerly City of Northgate</p><p><strong>Housing</strong>: expert evidence and mentoring.</p><p>Northgate Chapter</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 681eb194-e45f-51b0-b36a-f69d62c6ca3b
+                      uri: 'internal:/voices/walter-boyd'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-walter-8dafb6'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cd18f508-2316-5cc6-809e-fa34d55560c4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Landscape Planner</p><p><strong>Parks and Open Space</strong>: trails, ponds and parks that hold stormwater.</p><p>Riverbend Chapter</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-hannah-43a37f'
+                  pb_content_title:
+                    -
+                      value: 'Hannah Cole Sample'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 773c5cd3-ca7c-5e4e-a9d4-0450eacd9c70
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/ines-ferreira">Ines Ferreira</a> Sample</h3><p>Urban Designer</p><p><strong>Urban Design</strong>: street design and design review panels.</p><p>Working abroad</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 29fbc154-2c56-52a0-aa56-f14e6aafb46b
+                      uri: 'internal:/voices/ines-ferreira'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-ines-2ddd76'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b67a9a21-9aaa-5952-a406-05c2a41f74c5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/leah-grant">Leah Grant</a> Sample</h3><p>Northgate School of Planning</p><p><strong>Transportation</strong>: travel surveys and transit research.</p><p>Northgate Chapter</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 2ea637d9-65c4-5220-a07f-8d7dbffe4dec
+                      uri: 'internal:/voices/leah-grant'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-leah-eb08bb'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7f15b6b5-e732-5ac3-96f9-c30fb552d02e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Town Planner</p><p><strong>Small Towns</strong>: main streets and rural housing.</p><p>Riverbend Chapter</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-noor-e7f899'
+                  pb_content_title:
+                    -
+                      value: 'Noor Haddawi Sample'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7f4f0f59-c1eb-5cad-85f7-a7efc9c5d533
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/andre-lambert">Andre Lambert</a> Sample</h3><p>Senior Planner, City of Portside</p><p><strong>Transportation</strong>: parking reform and street design.</p><p>Harbor Cities Chapter</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 932f0932-c12e-55cb-8bd7-52054ef96df2
+                      uri: 'internal:/voices/andre-lambert'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-andre-778b1b'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d83cbf31-dcc6-5ca9-a700-fb8ea279a5cc
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/daniel-mwangi">Daniel Mwangi</a> Sample</h3><p>Planning Officer, Highland Valley</p><p><strong>Small Towns</strong>: whole-town plans with a very small team.</p><p>Riverbend Chapter</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 313b01d2-995e-50ba-8c44-fed3dbeb2f9f
+                      uri: 'internal:/voices/daniel-mwangi'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-daniel-ce07c4'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2f7e61c8-55bc-5234-835f-be6807e7640f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/rebecca-osei">Rebecca Osei</a> Sample</h3><p>Principal Planner, City of Prairie Gateway</p><p><strong>Housing</strong>: staff reports and difficult decisions.</p><p>Riverbend Chapter</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 2b7d2e2f-2b82-5842-b4c0-6101b8afb804
+                      uri: 'internal:/voices/rebecca-osei'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-rebecca-6bcdae'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 499fb398-41a3-5ac4-9d6c-c9b73b87b60b
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Coastal Planner</p><p><strong>Water and Coasts</strong>: seawalls, wetlands and managed retreat.</p><p>Harbor Cities Chapter</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-joel-a6434d'
+                  pb_content_title:
+                    -
+                      value: 'Joel Petersen Sample'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0db98936-a37f-5bcb-ad4b-f59d3aafe877
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/sofia-reyes">Sofia Reyes</a> Sample</h3><p>Principal Planner, Coastal Plains</p><p><strong>Water and Coasts</strong>: flood standards and refusals on flood plains.</p><p>Harbor Cities Chapter</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 94eb9e79-0abd-515e-9bc0-97b779978279
+                      uri: 'internal:/voices/sofia-reyes'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-sofia-7c08b3'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i11
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 59e8f690-c8ae-592c-ad4f-5054d5bcf4e7
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/voices/mei-tanaka">Mei Tanaka</a> Sample</h3><p>Development Manager, City of Lakeridge</p><p><strong>Urban Design</strong>: large sites and public squares.</p><p>Northgate Chapter</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: e6ec2562-c100-5af6-be1a-11c39810b698
+                      uri: 'internal:/voices/mei-tanaka'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-mei-485fcf'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-planners-rows-planners-2-i12
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8670b5f1-d14c-584e-a22c-57ee7a6746fb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><strong>Not listed?</strong></p><p>Full members can add their name, place and specialty to this page from their account. <a href="/join">Join the association</a>, or <a href="/contact">write to us</a> if your entry needs a correction.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--inset hx-sc-intro-simple-inset'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

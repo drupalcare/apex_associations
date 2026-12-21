@@ -1,0 +1,240 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2ea637d9-65c4-5220-a07f-8d7dbffe4dec
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    11f86cc0-57e9-550f-85ba-886388484742: node
+    152be255-c935-5f81-a2c6-d90b2a816926: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Leah Grant (Sample)'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-leah-grant
+  path:
+    -
+      alias: /voices/leah-grant
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Leah Grant, a Student member and board member, on how one chapter evening put her dissertation in front of people who could use it."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 32e929ef-27b2-509a-8cd5-a4a18fa9bba2
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h1>A dissertation nobody was supposed to read</h1>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 80b83669-adae-5ce4-be34-719a21da3955
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>My dissertation was meant for a shelf. One chapter evening put it in front of the people who could use it.</p></blockquote><p><strong>Leah Grant</strong> Sample<br>Student, Northgate School of Planning<br>Student member, Northgate Chapter. On our board, 2026 to 2027</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6e5a11cb-6d0b-5a75-bb7e-333d5cf5a886
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-member-leah-eb08bb'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8b4be0a9-11c3-5fbd-aeaf-121093a8a484
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: "<p>I joined at the Student grade, $35 a year, for the library. I did not expect to be asked to speak. A chapter evening had a slot free and the chair asked whether I would give ten minutes on my findings.</p><p>Three planners stayed afterwards. One of them took my method back to her own city. That was the first time I saw something I wrote used by someone I had never met.</p><p>Now I sit on the board for the students' seat. I would tell any student to go to one evening. Nobody asks for a qualification at the door.</p>"
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'A dissertation nobody was supposed to read'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1a796a83-9368-58d4-940c-c69aaa345a36
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More voices</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All nine'
+              options: {  }
+              target_uuid: 11f86cc0-57e9-550f-85ba-886388484742
+              uri: 'internal:/apex-testimonials'
+          pb_content_link_secondary:
+            -
+              title: 'Why join'
+              options: {  }
+              target_uuid: 152be255-c935-5f81-a2c6-d90b2a816926
+              uri: 'internal:/why-join'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0c5edd8e-490e-5f1f-ac00-560df1554528
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_more_voices_voices_leah_grant
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

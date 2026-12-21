@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f45f7285-7bfb-584e-ae76-47f168459cad
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-cover-survey-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-cover-survey-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 29177
+  status:
+    -
+      value: true

@@ -1,0 +1,411 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: eb502e68-f735-5417-9083-6d66106cff97
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    ed1fa109-557b-53ec-90a4-560e09724baa: node
+    dc71b4f5-7c37-57a2-ba84-4ef981efa29d: taxonomy_term
+    c7d0d2eb-7f2b-5121-b9ee-8378efd7f72d: file
+    45201dec-cf9c-53ff-97f0-4af6efd8e9b9: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nominations open for three seats on the board'
+  created:
+    -
+      value: 1796043600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-board-open
+  path:
+    -
+      alias: /news/board-nominations-open
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_author:
+    -
+      entity: ed1fa109-557b-53ec-90a4-560e09724baa
+  apex_body:
+    -
+      value: '<p>Three seats come free this spring. Here is what the job involves and who can stand.</p><h2>What the job involves</h2><p>The board agrees the budget, sets our positions on state law and hires the chief executive.</p><h2>Who can stand</h2><p>Full members in good standing can put their names forward now. The Nominations Committee also looks for people willing to stand, and will talk to you first if you are not sure.</p><h2>How the vote works</h2><p>Members vote. The nominations notice sent with the ballot gives the dates.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: dc71b4f5-7c37-57a2-ba84-4ef981efa29d
+  apex_featured_image:
+    -
+      alt: 'Six board members around a long table'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: c7d0d2eb-7f2b-5121-b9ee-8378efd7f72d
+  apex_published_date:
+    -
+      value: '2026-11-30T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5639c568-80ae-5b4a-8a01-943f66ecdcb4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Three seats come free this spring. Here is what the job involves and who can stand.</p><p><strong>Governance</strong></p><p>November 30, 2026</p><p>By Sarah Lindqvist, Director of Membership</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Nominations open for three seats on the board'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 853789cb-d840-5008-8644-0c0237920f8e
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-boardroom-937b6e'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e6086be6-e2ef-591b-9eb2-df5c1fe87edb
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2eca2ca0-6855-5b0d-9ae1-5c2b3728063b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Seats open: three</li><li>Who can stand: Full members in good standing</li><li>Term: three years</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The seats in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-board-open-story-share-and-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8d2cea0a-b514-5b5e-a28f-ad6889403179
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Nominations%20open%20for%20three%20seats%20on%20the%20board">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-board-open-story-share-and-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 85ee9333-1994-56ad-9616-a2a915aeb0a0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/leadership-and-governance">Leadership and Governance</a></li><li><a href="/apex-testimonials">Member voices</a></li><li><a href="/get-involved-volunteer">Get involved</a></li></ul><p><a href="/newsroom">More news</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-board-open-story-share-and-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 566ef0ac-2acb-575f-9e57-0fe6319850c5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>How the board works</h2><p>See who sits on the board now, and what each committee does.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Leadership and Governance'
+                      options: {  }
+                      target_uuid: 45201dec-cf9c-53ff-97f0-4af6efd8e9b9
+                      uri: 'internal:/leadership-and-governance'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-board-open-story-share-and-related-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 014d6f68-2aed-5d35-b38d-baa234eeabe0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-bylaws-4b8ffb'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-board-open-story-share-and-related-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f7363b5f-c86a-5192-bef1-ab6d1e7d8636
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>What the job involves</h2><p>The board agrees the budget, sets our positions on state law and hires the chief executive.</p><h2>Who can stand</h2><p>Full members in good standing can put their names forward now. The Nominations Committee also looks for people willing to stand, and will talk to you first if you are not sure.</p><h2>How the vote works</h2><p>Members vote. The nominations notice sent with the ballot gives the dates.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-board-open-story-share-and-related-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'Three seats come free this spring. See what the job involves and who can stand.'
+  field_meta_tags:
+    -
+      value: '{"description":"Three seats on the board come free this spring. Read what the job involves, who can stand and when members vote."}'

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4377bb82-656a-5d0d-87eb-93607b1c632c
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c8edb133-58ef-56af-8bbf-647ea8fd647a: node
+    f64ca3c8-8361-5b03-89a8-c378a4e27c8f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Estuary flood defense site walk'
+  created:
+    -
+      value: 1796011200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-estuary-flood-defense-site-walk-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Estuary flood defense site walk'
+      options: {  }
+      target_uuid: c8edb133-58ef-56af-8bbf-647ea8fd647a
+      uri: 'internal:/events/site-walks'
+  fw_row_kicker:
+    -
+      value: 'January 13, 2027, 10am, the harbor steps'
+  fw_row_list:
+    -
+      entity: f64ca3c8-8361-5b03-89a8-c378a4e27c8f

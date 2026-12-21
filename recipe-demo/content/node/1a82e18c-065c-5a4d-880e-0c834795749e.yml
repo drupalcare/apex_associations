@@ -1,0 +1,846 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1a82e18c-065c-5a4d-880e-0c834795749e
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    f80e19f0-f6cd-5aa3-8a98-b67397bbd919: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Newsroom
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-newsroom
+  path:
+    -
+      alias: /newsroom
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"News from APEX Associations: the bills we follow, what our chapters are doing, new research and the latest issue of Plan Review."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: abecb373-2617-5947-a30d-24f5367ff721
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Newsroom
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_content_views:
+            -
+              target_id: fw_cards_news
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--gazette hx-sc-rows-views-gazette'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 03b0d8c6-e47d-5e33-b9a1-83d5348c0771
+          bundle: tabs_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_tab_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 38e28db7-ca24-5911-b21a-1745643ff8e0
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 188a4717-02cb-5dd5-bfcb-90aa7ed1a2cd
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 50db19d0-f6c9-57dc-bb79-ec795b24743e
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_associations:associations-megaphone-75c45a'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-newsroom-tabs-kinds-i1-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: a155e97e-5d45-5804-9894-4c7b4062ed2a
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Short notices from the hall in Northgate, posted on the day they are agreed.</p><ul><li><a href="/news/board-nominations-open">Nominations open for three seats on the board</a> Governance, November 30, 2026</li><li><a href="/news/advice-line-hours">Practice advice line now answers until 6pm on weekdays</a> Member services, November 9, 2026</li><li><a href="/news/harbor-cities-chapter-of-the-year">Harbor Cities Chapter named Chapter of the Year</a> Chapters, October 14, 2026</li></ul><p><a href="/apex-announcements">All announcements</a></p>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'What we decided, won or changed'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-newsroom-tabs-kinds-i1-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-newsroom-tabs-kinds-i1-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: Announcements
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3af0169c-7a72-512e-b702-02dfb96f2830
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 8f684698-ac7c-52e6-8a10-c117b0995d70
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 75bf419d-1ff4-5ee3-b165-92df1e93ba09
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_associations:associations-ordinance-draft-70e3f9'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-newsroom-tabs-kinds-i2-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 7a4409b0-93d0-58c0-b91d-fa0505d0cfc1
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>One planner, one problem and what they tried. Most take about five minutes to read.</p><ul><li><a href="/apex-articles">The levy cap that broke three growing cities</a> Infrastructure</li><li><a href="/apex-articles">A field guide to design review panels</a> Urban Design</li><li><a href="/case-studies/flood-standard">The 500-year flood standard</a> Water and Coasts</li></ul><p><a href="/apex-articles">All articles</a></p>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'Longer reads by working planners'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-newsroom-tabs-kinds-i2-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-newsroom-tabs-kinds-i2-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: Articles
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ebf30113-3b50-5c59-9e6f-69e59e8ccdb7
+                  bundle: tab_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_tab_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 04e1f9ff-0141-5e49-8ee6-fdd25989f280
+                          bundle: two_columns_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_left_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: 286599cb-06d8-5f16-8b5c-f8dc57d63ba9
+                                  bundle: image_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_svg_image:
+                                    -
+                                      value: 'apex_associations:associations-growing-town-786667'
+                                  pb_content_title_position:
+                                    -
+                                      value: above
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-newsroom-tabs-kinds-i3-i1-i1
+                          pb_content_right_column:
+                            -
+                              entity:
+                                _meta:
+                                  version: '1.0'
+                                  entity_type: paragraph
+                                  uuid: b776a611-da33-5deb-b43d-d3750856ae60
+                                  bundle: simple_bundle
+                                  default_langcode: en
+                                default:
+                                  status:
+                                    -
+                                      value: true
+                                  behavior_settings:
+                                    -
+                                      value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
+                                  pb_content_body:
+                                    -
+                                      value: '<p>Volume 78 Issue 3 is out now. Towns are growing faster than the pipes under them, and our cover story asks who should pay.</p><ul><li><a href="/plan-review/who-pays-for-infrastructure">Who Pays for Infrastructure?</a> Cover story</li><li><a href="/magazine-newsletter-archive">14 pages of member notices</a> In the same issue</li><li><a href="/magazine-newsletter-archive">Back issues to read online</a> Archive</li></ul><p><a href="/magazine-newsletter-archive">The Plan Review archive</a></p>'
+                                      format: fw_basic
+                                  pb_content_title:
+                                    -
+                                      value: 'The magazine, since 1949'
+                                  pb_content_title_alignment:
+                                    -
+                                      value: left
+                                  pb_content_title_tag:
+                                    -
+                                      value: h3
+                                  pb_display_bg_opacity:
+                                    -
+                                      value: 100
+                                  pb_display_css_classes:
+                                    -
+                                      value: hx-it-content-listing-newsroom-tabs-kinds-i3-i1-i2
+                          pb_display_2c_anim:
+                            -
+                              value: slide
+                          pb_display_2c_anim_ms:
+                            -
+                              value: 300
+                          pb_display_2c_expand:
+                            -
+                              value: true
+                          pb_display_2c_icn:
+                            -
+                              value: chevron
+                          pb_display_2c_icn_pos:
+                            -
+                              value: edge
+                          pb_display_2c_l_def:
+                            -
+                              value: open
+                          pb_display_2c_l_stk:
+                            -
+                              value: false
+                          pb_display_2c_l_tgl:
+                            -
+                              value: false
+                          pb_display_2c_r_def:
+                            -
+                              value: open
+                          pb_display_2c_r_stk:
+                            -
+                              value: false
+                          pb_display_2c_r_tgl:
+                            -
+                              value: false
+                          pb_display_2c_stk_top:
+                            -
+                              value: 0
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-newsroom-tabs-kinds-i3-i1
+                          pb_display_layout_breakpoints:
+                            -
+                              value: pb__992
+                          pb_display_two_columns:
+                            -
+                              value: l6_l6
+                  pb_content_tab_name:
+                    -
+                      value: 'Plan Review'
+                  pb_content_tab_name_icon:
+                    -
+                      value: false
+          pb_content_title:
+            -
+              value: 'Read by kind'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-tabs pb-sl-tabs--index hx-sc-tabs-index'
+          pb_display_tabs_breakpoints:
+            -
+              value: pb__992
+          pb_display_tab_animated_tabs:
+            -
+              value: pb__animate_bottom
+          pb_display_tab_stack_narrow:
+            -
+              value: false
+          pb_display_tab_vertical_tabs:
+            -
+              value: false
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3a0bb39f-f2e7-5369-8f71-7a147554076d
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 13d0d1ef-6885-5352-b830-3080c4dcc7d1
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Awards and Honors</p><h2>Good planning deserves applause</h2><p>Every year members nominate the plans, people and chapters that changed a place for the better. Peel back the corner of the card to see who holds our chapter award, then read about everyone honored.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'See the awards'
+                      options: {  }
+                      target_uuid: f80e19f0-f6cd-5aa3-8a98-b67397bbd919
+                      uri: 'internal:/awards-and-honors'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-newsroom-callout-awards-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 655cf64b-1fc8-555e-aad7-f48e3a808c6f
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d1416a87-4bec-5baa-9c84-95bb7f958850
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Our first chapter, and this year’s winner.</p><ul><li>Walked the whole seawall with the public</li><li>Helped to draft HB 412</li><li>Found a mentor for every new member</li></ul><p><a href="/news/harbor-cities-chapter-of-the-year">Read the story</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Harbor Cities Chapter'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-newsroom-callout-awards-i2-i3
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 285ddf0e-2a77-5158-b1cd-68b6e4b87d3f
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_associations:associations-laurel-cf876a'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-newsroom-callout-awards-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 20e68ec4-54cb-5e37-8b34-c58e13cfd1cf
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>One chapter holds it. Peel the corner to see which.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Chapter of the Year 2026'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-listing-newsroom-callout-awards-i2-i2
+                  pb_display_3d_height:
+                    -
+                      value: 470
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-listing-newsroom-callout-awards-i2 pb-pattern pb-pattern--3d-flip-box-peel'
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--layout hx-sc-features-two-columns-layout'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

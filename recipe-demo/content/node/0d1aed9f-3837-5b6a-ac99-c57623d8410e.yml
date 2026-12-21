@@ -1,0 +1,1389 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 0d1aed9f-3837-5b6a-ac99-c57623d8410e
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    1a82e18c-065c-5a4d-880e-0c834795749e: node
+    05dcb67f-826f-5874-bc4d-d4532d7c754c: node
+    51cd9175-c82e-5c54-9bb8-f3fea0279154: node
+    315dd7a1-4ff1-5b6e-8f46-785669a32cfa: node
+    ed1fa109-557b-53ec-90a4-560e09724baa: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: About
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-about
+  path:
+    -
+      alias: /about-the-association
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"APEX Associations is the professional body for urban and regional planners: who we are, how we began in 1948 and the people who run it."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f68e0054-203b-501c-b4b0-06e151153e55
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: db833f26-cf7c-5476-8f26-9780788cba75
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Since 1948</p><h3>One front door, 22 chapters</h3><p>41,200 planners belong to us. The door is on Founders Street in Northgate.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-pagehead-about-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 16eef2fc-dfcb-5f6b-b1a3-9b1e322eb8a5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-founders-hall-6a350b'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-pagehead-about-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: afd7e9ac-8ca9-5963-a5c9-c5931d0017ca
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>118 Founders Street</strong> Our hall in Northgate. The three arches became our logo.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-pagehead-about-i3
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b0f8706b-990a-585e-83b8-5624d8e5ad87
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A planner’s job is to think about a place for longer than anyone else in the room. Where the water will go in forty years. Which corner the school bus has to turn. Who will live in the homes that nobody has drawn yet. It is careful work, and it is often done alone, late, by the one person in the building who has read the whole code. This association began because a few of those people wanted to compare notes. It still works that way. Most of what we know, one member learned the hard way and told the rest of us.</p><h3>What we do all day</h3><p>We answer the phone. When a planner is asked to change a report they believe is right, our advice line gives them someone to talk to who has been in the same chair. We teach: 340 courses, written by people who still practice. We publish model ordinances and practice notes so that a town with one planner can start from the same page as a city with fifty. And we turn up at the statehouse when a bill would change how places are built, with the text already drafted and the members who will have to use it.</p><h3>Who runs the place</h3><p>Members do. A board they elect sets the direction, and three of its seats are open to nominations now. Twenty-two chapters decide what their own region needs, whether that is a seawall walk or a quiet evening for people new to the job. Six divisions look after the specialties, from small towns to open water. A staff in Northgate keeps it all moving and answers to the board. Our accounts are published every year, and our code of ethics applies to the people who wrote it.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-pagehead-about-i4
+          pb_content_title:
+            -
+              value: 'Planners, looking after planners'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 96
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--broadsheet hx-sc-features-two-columns-broadsheet'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e5312445-0ed6-5aa9-88c3-b8811834d814
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: aa6f55c7-34c0-5a43-bee1-1c5f89b6455c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>41,200</p><p>members</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-association-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 640cabf6-c530-5597-a3dd-e81cd772efd4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>22</p><p>regional chapters</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-association-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7844ee3f-157b-51de-be58-70916cc9567c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>6</p><p>special-interest divisions</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-association-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5fd4122a-980f-586a-bd5a-ba62747903a5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>11,600</p><p>certified members</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-association-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 38cfc043-4ef8-5435-ad28-726a85dd7435
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>31</p><p>countries</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-association-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9ca0c8ac-a0f9-53be-b7b4-f69936931a16
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>1948</p><p>founded</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-stats-association-i6
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 48c2758d-18cc-532e-b91b-e4576ef834fe
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>How we got here</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: Newsroom
+              options: {  }
+              target_uuid: 1a82e18c-065c-5a4d-880e-0c834795749e
+              uri: 'internal:/newsroom'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b7dc1f65-de80-54b9-9664-f0b7b62008f1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>1948<p>Forty-one planners rent two rooms on Founders Street and agree to read one another’s reports before they are filed.</p></li><li>1949<p>The first issue of Plan Review goes out by mail. It has eight pages and one map.</p></li><li>1963<p>Harbor Cities becomes our first regional chapter, after a storm takes out its seafront.</p></li><li>1988<p>The planner certification opens, with a written exam and a review by working planners.</p></li><li>2006<p>The practice advice line takes its first call.</p></li><li>2026<p>HB 412, the Housing Abundance Act we drafted with the Harbor Cities Chapter, clears committee.</p><p>In progress</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9ad06304-e7e4-5b8b-9ebc-17712d7933f1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>People who answer the phone</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All staff'
+              options: {  }
+              target_uuid: 05dcb67f-826f-5874-bc4d-d4532d7c754c
+              uri: 'internal:/apex-people'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ce4f7821-b224-5cbb-a54f-a5275c160bc3
+          bundle: carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_carousel_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7c807323-7cb1-58fb-8a5a-4c18f07d4fe0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Chief Executive</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 51cd9175-c82e-5c54-9bb8-f3fea0279154
+                      uri: 'internal:/people/amara-diallo'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-staff-amara-4e985d'
+                  pb_content_title:
+                    -
+                      value: 'Amara Diallo'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-cards-staff-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e64d6f3d-2ff2-589f-9b05-4b07224ee0e0
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Director of Advocacy</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 315dd7a1-4ff1-5b6e-8f46-785669a32cfa
+                      uri: 'internal:/people/daniel-achebe'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-staff-achebe-f26801'
+                  pb_content_title:
+                    -
+                      value: 'Daniel Achebe'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-cards-staff-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df7daf93-fd71-5a33-9505-b03b954b2d24
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Director of Membership</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: ed1fa109-557b-53ec-90a4-560e09724baa
+                      uri: 'internal:/people/sarah-lindqvist'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-staff-sarah-2b497b'
+                  pb_content_title:
+                    -
+                      value: 'Sarah Lindqvist'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-cards-staff-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 03ef53db-d165-56f9-8a4d-8fe4e734c62a
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Head of Learning</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 05dcb67f-826f-5874-bc4d-d4532d7c754c
+                      uri: 'internal:/apex-people'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-staff-tomas-7e3cd1'
+                  pb_content_title:
+                    -
+                      value: 'Tomas Varga'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-cards-staff-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1a767de1-2b93-5b7e-92d3-6d7f7a885802
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Editor, Plan Review</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 05dcb67f-826f-5874-bc4d-d4532d7c754c
+                      uri: 'internal:/apex-people'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-staff-leila-db54a0'
+                  pb_content_title:
+                    -
+                      value: 'Leila Nasser'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-cards-staff-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a088214e-78c8-55c5-a700-43e08187b51d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Practice Advice Manager</p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 05dcb67f-826f-5874-bc4d-d4532d7c754c
+                      uri: 'internal:/apex-people'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-staff-imran-8436c0'
+                  pb_content_title:
+                    -
+                      value: 'Imran Sheikh'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-cards-staff-2-i6
+          pb_display_activate_looping:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_big_screen:
+            -
+              value: 3
+          pb_display_carousel_arrows_over:
+            -
+              value: false
+          pb_display_carousel_breakpoints:
+            -
+              value: pb__992
+          pb_display_carousel_play_stop:
+            -
+              value: 0
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel pb-sl-carousel--image hx-sc-gallery-carousel-image-row'
+          pb_display_custom_slide_width:
+            -
+              value: 0
+          pb_display_navigation:
+            -
+              value: both
+          pb_display_slide_gap:
+            -
+              value: 24
+          pb_display_small_screen:
+            -
+              value: 2
+          pb_display_vertical_carousel:
+            -
+              value: horizontal
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 24aca4ac-0f12-581b-bc3a-b84ece241f40
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Turn a card to see what is inside.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Look closer'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b68fd9cc-34eb-5849-8c81-453a67f42acd
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bc6fcadd-ff10-5929-b8e9-5d9cd5184351
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e8010e06-d64f-5eb7-8e98-25b517a5aeab
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Meet the board members elect, read how decisions are made and see which seats are open.</p><p><a href="/leadership-and-governance">Leadership and Governance</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: Leadership
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-links-explore-2-i1-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 517ee739-8afa-57f0-a979-a88eabfd4fa9
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_associations:associations-public-meeting-dac558'
+                          pb_content_title:
+                            -
+                              value: Leadership
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-links-explore-2-i1-i1
+                  pb_display_3d_height:
+                    -
+                      value: 360
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-links-explore-2-i1
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2b573c06-6861-55da-95e5-bb766d06e3f3
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: fa0cb355-e53b-53cb-8a09-63c564136422
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>What came in, what went out and what the year changed, in plain figures.</p><p><a href="/annual-report-and-financials">Annual Report and Financials</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Annual Report'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-links-explore-2-i2-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 07878bcc-4b28-51f8-92ac-e0772109661c
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_associations:associations-four-parts-4c2f60'
+                          pb_content_title:
+                            -
+                              value: 'Annual Report'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-links-explore-2-i2-i1
+                  pb_display_3d_height:
+                    -
+                      value: 360
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-links-explore-2-i2
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fa6c8d62-1707-5f8a-b98f-045b937a997e
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 1dd632bc-72c9-503c-aa6d-858f2578208c
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>The rules our members agree to, and how to raise a concern about one of us.</p><p><a href="/code-of-ethics-and-professional">Code of Ethics</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Code of Ethics'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-links-explore-2-i3-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2070a581-ac00-5394-ac3c-d6d52852523a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_associations:associations-ordinance-draft-70e3f9'
+                          pb_content_title:
+                            -
+                              value: 'Code of Ethics'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-links-explore-2-i3-i1
+                  pb_display_3d_height:
+                    -
+                      value: 360
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-links-explore-2-i3
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 29a2c3f4-340f-56ab-a831-3c2d7f0bda6b
+                  bundle: 3d_flip_box_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_3d_box_back:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 03307ee3-5575-5b9f-83f4-20d975441150
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Open jobs at the hall in Northgate, and what it is like to work here.</p><p><a href="/careers-at-the-association">Careers at the Association</a></p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: Careers
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-links-explore-2-i4-i2
+                  pb_content_3d_box_front:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 6e037b39-c8a5-5e18-8a7d-33ad0cc7b92b
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_associations:associations-empty-desks-81df61'
+                          pb_content_title:
+                            -
+                              value: Careers
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_position:
+                            -
+                              value: below
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-about-links-explore-2-i4-i1
+                  pb_display_3d_height:
+                    -
+                      value: 360
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-about-links-explore-2-i4
+                  pb_display_flip_xy:
+                    -
+                      value: flip_y
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--flip hx-sc-features-grid-flip-boxes'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 24
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

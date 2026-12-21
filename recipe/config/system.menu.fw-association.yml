@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: fw-association
+label: 'The association'
+description: null
+locked: false

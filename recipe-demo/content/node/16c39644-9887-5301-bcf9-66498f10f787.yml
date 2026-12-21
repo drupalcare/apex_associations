@@ -1,0 +1,438 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 16c39644-9887-5301-bcf9-66498f10f787
+  bundle: apex_case_study
+  default_langcode: en
+  depends:
+    4ace000a-3f24-53e0-8c77-bd296660cf4b: file
+    862052b4-7877-52cc-a593-70f0e15c471b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'HB 412 and homes near transit'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-project-case-study
+  path:
+    -
+      alias: /case-studies/hb-412-transit
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Two riders wait as a bus passes a street of mid-rise homes'
+      title: ''
+      width: 1600
+      height: 600
+      entity: 4ace000a-3f24-53e0-8c77-bd296660cf4b
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4f7d3330-c96e-59ad-9faa-9dffbafc8634
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>How one chapter wrote a housing bill, and kept the sentence that makes it work</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_associations:associations-transit-line-11e753'
+          pb_content_title:
+            -
+              value: 'HB 412 and homes near transit'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--caption hx-sc-hero-caption'
+          pb_display_hero:
+            -
+              value: pb__ds_bottom_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6f7860b4-a254-5be1-bf41-ba531eb5c5df
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e3e50466-6740-5857-b649-aac9b3035a90
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>9 to 4</p><p>the vote that sent the bill out of committee</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-stats-case-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 64b4c679-4e0f-5717-ab46-d83974c2918f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>15 minutes</p><p>the longest wait that still counts as frequent service</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-stats-case-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c401c611-7044-5f6c-bd4a-9eaefbe8d74c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Half a mile</p><p>how far from a stop the new homes may go</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-stats-case-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e94468ec-a8e2-5107-9cff-ee35141233fc
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 67975bc5-0ae6-5d4a-ab39-bf320d78ced7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Housing</p><h3>A bill that depends on one word</h3><p>Harbor Cities Chapter, with our advocacy staff. Heard in committee on August 3, 2026.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-prose-case-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5dabf769-991c-5170-8b39-6c8c923f4069
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-committee-e81f7b'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-prose-case-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d08d20d3-4874-5ec5-a43f-6e44fccc7422
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>At the hearing</strong> Six members gave evidence, and one brought a map.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-prose-case-i3
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a081b7d7-41b5-5039-a705-a9c71487067f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>HB 412 would let builders put up mid-rise homes within half a mile of frequent transit, anywhere in the state. This is how it was written, how it was nearly emptied out and where it stands today.</p><h3>The problem</h3><p>In most of the state, the land around a busy bus stop allows one house on one lot. Planners had watched it for years: a city pays for frequent service, then forbids the homes that would fill the seats. Members in the Harbor Cities Chapter saw it most clearly. Nurses at a local clinic could not find a home near the line that stopped at its door. Each city could have changed its own code. Few did, because nobody wanted to go first, and the ones who tried met the same crowded hearing every time. The rule needed changing once, for everyone.</p><h3>What we did</h3><p>We wrote the bill. The chapter drafted HB 412, the Housing Abundance Act, and our staff turned it into text a lawmaker could file. It allows mid-rise homes within half a mile of frequent transit. Then an early rewrite took out the meaning of frequent and left it to each city, which could have called nothing frequent and changed nothing. So we wrote an amendment that puts the number back: a stop counts when a bus or train comes every fifteen minutes or better through most of the day. Six members gave evidence. One brought a map of her own city with the half-mile circles drawn on it, and the committee passed it along the bench.</p><h3>What changed</h3><p>The bill left committee by nine votes to four, with our clause still in it, word for word. It now goes to the floor. It is not law yet, and no code changes until it passes both chambers and is signed. The argument has already moved, though. Cities used to ask whether homes belong near transit. Now they ask which lots fall inside the half mile. HB 412 spends nothing on transit itself. What it does is put riders beside the service a city already pays for, and a full bus is easier to fund than an empty one.</p><p><a href="/news/hb-412-clears-committee">Read the news story</a>, or see how the same idea reads as local law in the <a href="/resources/model-upzoning-ordinance">Model Upzoning Ordinance</a>.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-case-study-prose-case-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 96
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--broadsheet hx-sc-features-two-columns-broadsheet'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c461f4b6-6b95-57b6-a84f-98f286612651
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/case-studies/flood-standard">The 500-year flood standard</a> and <a href="/case-studies/parking-minimums">Parking minimums in 14 cities</a>.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All case studies'
+              options: {  }
+              target_uuid: 862052b4-7877-52cc-a593-70f0e15c471b
+              uri: 'internal:/apex-case-studies'
+          pb_content_title:
+            -
+              value: 'Two more like this'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'How one chapter wrote a housing bill, and kept the sentence that makes it work'
+  field_meta_tags:
+    -
+      value: '{"description":"How a chapter and its members wrote a housing bill, kept their amendment through committee and tied new homes to frequent transit."}'

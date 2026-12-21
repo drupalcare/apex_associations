@@ -1,0 +1,381 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 38171bd2-627b-5d81-901d-5b342e9c01ad
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    7b3ab3e5-2ba5-502b-b60f-ed396c374b29: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Sponsors and Partners'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-advertising
+  path:
+    -
+      alias: /sponsors-partners-and-advertising
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"The organizations that work with the association. Each is a demo entry: none is a real company."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 84cc8021-fe83-5525-889b-b7fa8564a804
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>About</p><h1>Sponsors and Partners</h1><p>Organizations that work with the association, in a demo list. None of these is a real company.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ee8287c3-c04c-56a7-b743-9c82a0bee04d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>6 partners</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 03bf2673-9e9a-574d-add7-a1fb462ffbdf
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 593d6828-786f-5e14-93ad-8dfef877e0cc
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sponsors-partners-and-advertising">Northgate School of Planning</a></h3><p>A listed partner of the association.</p><p>Education</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-founders-hall-d228aa'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advertising-cards-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1d9e54c5-ff03-54da-a710-992f57555e3d
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sponsors-partners-and-advertising">Founders Street Liability Insurance</a></h3><p>A listed partner of the association.</p><p>Insurance</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-coverage-012938'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advertising-cards-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b1cf0881-9bd7-5e3c-a231-0a5e896bd2db
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sponsors-partners-and-advertising">Northgate Map Room</a></h3><p>A listed partner of the association.</p><p>Maps</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-region-map-a14c28'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advertising-cards-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ed28eeb1-8c78-561a-997d-fd71e587d793
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sponsors-partners-and-advertising">Harbor Cities Land Use Law Clinic</a></h3><p>A listed partner of the association.</p><p>Law</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-legal-helpline-f10e5d'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advertising-cards-2-i3-4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e4cd2d1e-0d08-592e-a994-63cb83547f4c
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sponsors-partners-and-advertising">Prairie Gateway Public Meeting Software</a></h3><p>A listed partner of the association.</p><p>Software</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-public-meeting-685ba8'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advertising-cards-2-i3-5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 54d80742-13b5-58f3-ab59-6280d8b57ea4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/sponsors-partners-and-advertising">Harbor Cities Regional Council</a></h3><p>A listed partner of the association.</p><p>Government</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-harbor-cities-733faf'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-advertising-cards-2-i3-6
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 24
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1c4353c1-156a-5ea0-a5a1-dab1895ad6d1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Ask how a partnership would work. Nothing on this page is an offer.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 7b3ab3e5-2ba5-502b-b60f-ed396c374b29
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Work with us'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

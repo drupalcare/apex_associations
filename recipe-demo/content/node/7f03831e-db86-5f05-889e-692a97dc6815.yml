@@ -1,0 +1,60 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7f03831e-db86-5f05-889e-692a97dc6815
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f087a9b8-cd76-52e8-a023-dd7a25f2d9bb: node
+    a8d9f598-f83b-5e4d-9c26-6b130e8fdbb4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Counting the half mile'
+  created:
+    -
+      value: 1796047200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-counting-the-half-mile
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Counting the half mile'
+      options: {  }
+      target_uuid: f087a9b8-cd76-52e8-a023-dd7a25f2d9bb
+      uri: 'internal:/news/hb-412-clears-committee'
+  fw_row_facet:
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'July 8, 2026'
+  fw_row_label:
+    -
+      value: Housing
+  fw_row_list:
+    -
+      entity: a8d9f598-f83b-5e4d-9c26-6b130e8fdbb4
+  fw_row_text:
+    -
+      value: '<p>How to map the lots near frequent transit before your state decides.</p>'
+      format: fw_basic

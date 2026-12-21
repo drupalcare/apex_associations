@@ -1,0 +1,261 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e6ec2562-c100-5af6-be1a-11c39810b698
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    11f86cc0-57e9-550f-85ba-886388484742: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Mei Tanaka (Sample)'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-voice
+  path:
+    -
+      alias: /voices/mei-tanaka
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Mei Tanaka, a Full member in the Riverbend Chapter, on what dues bought her. A sample story, invented for this demo."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3984c103-5ec3-529c-b865-99e43d3bfb71
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Member voice</p><h1>Forty people who do my job</h1>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 80086daa-a4d7-5bc8-8d37-91579cca4d5d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>Once a month I sit in a room with forty people who do my job. I no longer think the hard weeks are my fault.</p></blockquote><p><strong>Mei Tanaka</strong> Sample<br>Development Manager, City of Lakeridge. Full member, Riverbend Chapter.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: dc13e4f5-3c1c-55e6-955d-d1f4b50d2589
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-member-mei-d742ab'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bcbcb15a-63a8-5077-a4dd-4fc7954707f9
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>I run development review for the City of Lakeridge. There are three of us. When a hard application lands, the other two are usually busy with one of their own, so for years there was nobody to ask. I would finish a report at nine at night, read it back and wonder whether any other planner in the state would have written the same thing.</p><p>My chapter meets once a month. I went the first time because a friend had a spare seat in her car. There were forty people in the room, and every one of them did my job. The woman beside me had refused the same kind of drive-through the week before. We traded reports, and hers was better than mine. I took two of her paragraphs home. She took my drainage condition.</p><p>I still write alone. But I know who to send a draft to now, and three or four of them send theirs to me. When our council asked why we wanted a wider sidewalk, I could name four towns that had built one and the planners who did it.</p><p>If you work in a department of thirty, you may have all this down the hall. If you do not, go to one evening before you decide. Bring a report you are not sure about.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The spare seat in the car'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2665f8c0-a449-5053-ae4a-c12ef080af54
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More voices</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All nine'
+              options: {  }
+              target_uuid: 11f86cc0-57e9-550f-85ba-886388484742
+              uri: 'internal:/apex-testimonials'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f844f9cc-361b-5b6a-a970-b30f5c067e74
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_voices
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 72b85829-163e-564d-9c86-cb0d4d14f782
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p><a href="/why-join">Why join</a></p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

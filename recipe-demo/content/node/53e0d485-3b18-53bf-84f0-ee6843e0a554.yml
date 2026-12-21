@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 53e0d485-3b18-53bf-84f0-ee6843e0a554
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2b45e65c-b7a0-594f-9e4a-6546c5160324: node
+    23f990bd-e94c-5c5d-ad8e-028d7ced366d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Harbor Cities Chapter named Chapter of the Year'
+  created:
+    -
+      value: 1795960800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-harbor-cities-chapter-named-chapter-of-the-year-2
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Harbor Cities Chapter named Chapter of the Year"}'
+  fw_row_address:
+    -
+      title: 'Harbor Cities Chapter named Chapter of the Year'
+      options: {  }
+      target_uuid: 2b45e65c-b7a0-594f-9e4a-6546c5160324
+      uri: 'internal:/news/harbor-cities-chapter-of-the-year'
+  fw_row_kicker:
+    -
+      value: Chapters
+  fw_row_list:
+    -
+      entity: 23f990bd-e94c-5c5d-ad8e-028d7ced366d

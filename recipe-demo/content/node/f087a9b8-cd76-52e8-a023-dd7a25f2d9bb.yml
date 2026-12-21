@@ -1,0 +1,435 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f087a9b8-cd76-52e8-a023-dd7a25f2d9bb
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    15ffae7d-af62-5f8a-b964-7fc14641ea9f: taxonomy_term
+    6f67c0e0-33b5-5bf5-bd6c-3cda6e7068c7: file
+    37966b61-442f-5675-8a29-262b26a57acf: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'HB 412 clears committee with our amendment intact'
+  created:
+    -
+      value: 1796029200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-hb-412
+  path:
+    -
+      alias: /news/hb-412-clears-committee
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>The Housing Abundance Act has passed its first real test. It left committee on Monday with the transit clause our members wrote still in it, word for word.</p><p>Advocacy. August 3, 2026. By Daniel Achebe, Director of Advocacy.</p><h2>The bill in brief</h2><p>Bill: HB 412, the Housing Abundance Act</p><p>Our clause: a stop counts as frequent when service comes every 15 minutes or better</p><p>Next: a vote of the whole house</p><h2>Before the floor vote</h2><p>Every house member will vote on this one.</p><p>HB 412 would let builders put up mid-rise homes within half a mile of frequent transit, anywhere in the state. Today most of that land allows one house on one lot, so the bus goes past a great many lawns. We drafted the bill with our Harbor Cities Chapter, and nine members of the committee voted for it on Monday. Four voted against.</p><h2>The clause that nearly went</h2><p>The argument was over one word: frequent. An early rewrite took the definition out and left each city to decide what counted. That sounds harmless. In practice it would have let a city call nothing frequent, and change nothing.</p><p>Our amendment puts the number back. A stop counts when a bus or train comes every fifteen minutes or better through most of the day. A rural stop with two buses does not count, so a small town is not asked to plan for a service it has never had.</p><p>“Planners told us they could live with almost any number, as long as there was one,” said Daniel Achebe, our Director of Advocacy. “You can draw a line on a map with a number. You cannot draw one with an adjective.”</p><h2>What planners said at the hearing</h2><p>Six members gave evidence. One brought a map of her own city with the half-mile circles drawn on it, and the committee passed it along the bench. Another described a clinic that could not hire nurses, because nobody on a nurse’s pay could find a home near the line that stopped at its door.</p><p>Opponents asked about water pipes and school places. Those are fair questions. The bill leaves both where they are now, with the city, which can still refuse a building its pipes cannot serve.</p><h2>What happens next</h2><p>The bill goes to the floor for a vote of the whole house. Nothing changes in your code until it passes there, passes the senate and is signed. If you work near a transit line, it is worth finding out now which of your lots fall inside the half mile.</p><p>If you would like to help, the Action Center has a short letter you can send in your own words. The Model Upzoning Ordinance shows how the same idea reads as local law, and it is free to everyone.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 15ffae7d-af62-5f8a-b964-7fc14641ea9f
+  apex_featured_image:
+    -
+      alt: 'A planner speaks to five lawmakers at a committee hearing'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 6f67c0e0-33b5-5bf5-bd6c-3cda6e7068c7
+  apex_published_date:
+    -
+      value: '2026-08-03T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bca19f8e-02da-5572-8f92-1eb79ef6af25
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The Housing Abundance Act has passed its first real test. It left committee on Monday with the transit clause our members wrote still in it, word for word.</p><p><strong>Advocacy.</strong> August 3, 2026. By Daniel Achebe, Director of Advocacy.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'HB 412 clears committee with our amendment intact'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2cfe5253-0a5a-5775-8caf-d9ce454111d0
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-committee-e81f7b'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6958cc5b-6f7e-5ba5-8e02-339c788ad138
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 87558842-3f77-5b20-abdf-9a60fecd9575
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><strong>Bill:</strong> HB 412, the Housing Abundance Act</p><p><strong>Vote:</strong> 9 for, 4 against</p><p><strong>Our clause:</strong> a stop counts as frequent when service comes every 15 minutes or better</p><p><strong>Next:</strong> a vote of the whole house</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The bill in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hb-412-prose-article-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: db9f51fe-916a-5b79-a7a0-a1e203f092f8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=HB%20412%20clears%20committee">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hb-412-prose-article-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8ef78197-1ff7-56d5-98a9-e33d2cd3a3f2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<ul><li><a href=\"/news/harbor-cities-chapter-of-the-year\">Harbor Cities Chapter named Chapter of the Year</a></li><li><a href=\"/campaigns/parking-minimums\">Parking minimums are gone in 14 cities</a></li><li><a href=\"/case-studies/hb-412-transit\">HB 412 and homes near transit</a></li></ul><p><a href=\"/apex-announcements\">All announcements</a> \_ <a href=\"/newsroom\">More news</a></p>"
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hb-412-prose-article-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2beab27c-a1a1-5db6-b88e-0b79006cd221
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Before the floor vote</h2>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hb-412-prose-article-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bd006d14-a90b-5fdb-b12c-2eac59b9be05
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-statehouse-9d0396'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hb-412-prose-article-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fc5a7b79-f771-5ed7-9ec1-ce127ef16c59
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Every house member will vote on this one.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Write to your lawmaker'
+                      options: {  }
+                      target_uuid: 37966b61-442f-5675-8a29-262b26a57acf
+                      uri: 'internal:/take-action-action-center'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hb-412-prose-article-i6
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8aedc5c8-16d4-5f42-b03d-1589bbf3dfc6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>HB 412 would let builders put up mid-rise homes within half a mile of frequent transit, anywhere in the state. Today most of that land allows one house on one lot, so the bus goes past a great many lawns. We drafted the bill with our Harbor Cities Chapter, and nine members of the committee voted for it on Monday. Four voted against.</p><h2>The clause that nearly went</h2><p>The argument was over one word: frequent. An early rewrite took the definition out and left each city to decide what counted. That sounds harmless. In practice it would have let a city call nothing frequent, and change nothing.</p><p>Our amendment puts the number back. A stop counts when a bus or train comes every fifteen minutes or better through most of the day. A rural stop with two buses does not count, so a small town is not asked to plan for a service it has never had.</p><blockquote><p>“Planners told us they could live with almost any number, as long as there was one,” said Daniel Achebe, our Director of Advocacy. “You can draw a line on a map with a number. You cannot draw one with an adjective.”</p></blockquote><h2>What planners said at the hearing</h2><p>Six members gave evidence. One brought a map of her own city with the half-mile circles drawn on it, and the committee passed it along the bench. Another described a clinic that could not hire nurses, because nobody on a nurse’s pay could find a home near the line that stopped at its door.</p><p>Opponents asked about water pipes and school places. Those are fair questions. The bill leaves both where they are now, with the city, which can still refuse a building its pipes cannot serve.</p><h2>What happens next</h2><p>The bill goes to the floor for a vote of the whole house. Nothing changes in your code until it passes there, passes the senate and is signed. If you work near a transit line, it is worth finding out now which of your lots fall inside the half mile.</p><p>If you would like to help, the <a href="/take-action-action-center">Action Center</a> has a short letter you can send in your own words. The <a href="/resources/model-upzoning-ordinance">Model Upzoning Ordinance</a> shows how the same idea reads as local law, and it is free to everyone.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-hb-412-prose-article-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'The Housing Abundance Act leaves committee with the transit clause our members wrote. A vote of the whole house comes next.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Housing Abundance Act leaves committee with the transit clause our members wrote. A vote of the whole house is next.","title":"HB 412 clears committee with our amendment intact"}'

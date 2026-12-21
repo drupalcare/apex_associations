@@ -1,0 +1,71 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7772e738-0d6d-5137-92cc-c4345e99f997
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    681eb194-e45f-51b0-b36a-f69d62c6ca3b: node
+    bbe619da-af65-5c1a-8d7a-8974c823f732: taxonomy_term
+    165792a4-3b23-591b-87d1-36700a723d30: taxonomy_term
+    d26328b6-f76d-521e-9b25-d1e9e13fef8f: taxonomy_term
+    c1bdcc00-e01f-5a98-b72b-4e706b2cc36d: taxonomy_term
+    32f130a5-02ad-5bb4-b5b5-a022002485fc: taxonomy_term
+    86a836ff-a26f-56a9-88df-75b83e4bcbe7: taxonomy_term
+    11fc9359-cfa8-5f8b-bb29-d041ee1d41d7: taxonomy_term
+    3a1cf8ea-7cf5-59a1-ba49-3d5eabf4c72c: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Retired, and still on the phone every week'
+  created:
+    -
+      value: 1795820400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-retired-and-still-on-the-phone-every-week
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Retired, and still on the phone every week'
+      options: {  }
+      target_uuid: 681eb194-e45f-51b0-b36a-f69d62c6ca3b
+      uri: 'internal:/voices/walter-boyd'
+  fw_row_kicker:
+    -
+      value: 'Walter Boyd Sample'
+  fw_row_list:
+    -
+      entity: bbe619da-af65-5c1a-8d7a-8974c823f732
+    -
+      entity: 165792a4-3b23-591b-87d1-36700a723d30
+    -
+      entity: d26328b6-f76d-521e-9b25-d1e9e13fef8f
+    -
+      entity: c1bdcc00-e01f-5a98-b72b-4e706b2cc36d
+    -
+      entity: 32f130a5-02ad-5bb4-b5b5-a022002485fc
+    -
+      entity: 86a836ff-a26f-56a9-88df-75b83e4bcbe7
+    -
+      entity: 11fc9359-cfa8-5f8b-bb29-d041ee1d41d7
+    -
+      entity: 3a1cf8ea-7cf5-59a1-ba49-3d5eabf4c72c

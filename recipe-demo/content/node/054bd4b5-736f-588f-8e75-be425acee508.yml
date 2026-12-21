@@ -1,0 +1,407 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 054bd4b5-736f-588f-8e75-be425acee508
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    de8b288b-5fc6-52be-b1c7-5644e5a6ad57: taxonomy_term
+    a8da653d-1192-571b-b91b-e847570bc7f5: file
+    600574aa-8730-5199-b475-f3315bf1ddf0: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Practice advice line now answers until 6pm on weekdays'
+  created:
+    -
+      value: 1796040000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-advice-line-hours
+  path:
+    -
+      alias: /news/advice-line-hours
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>A call about a report, a hearing or a hard conversation now reaches a planner until 6pm on weekdays.</p><h2>What changed</h2><p>The line used to close earlier. Members told us the hard calls came after a late hearing, when the person who could talk it through had gone home. Now the line stays open until 6pm.</p><h2>What you can ask</h2><p>Anything about the work: a report you are being asked to change, a hearing you are dreading or a code you cannot read. The planner who answers has been in the same chair.</p><h2>If you cannot call</h2><p>The next online clinic is on February 10, and it is free to every member.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: de8b288b-5fc6-52be-b1c7-5644e5a6ad57
+  apex_featured_image:
+    -
+      alt: 'A planner on the telephone to the advice line'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: a8da653d-1192-571b-b91b-e847570bc7f5
+  apex_published_date:
+    -
+      value: '2026-11-09T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d4c9d7e7-bd24-5fb3-8be2-cd28e2394888
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>A call about a report, a hearing or a hard conversation now reaches a planner until 6pm on weekdays.</p><p><strong>Member services</strong></p><p>November 9, 2026</p><p>By Imran Sheikh, Practice Advice Manager</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Practice advice line now answers until 6pm on weekdays'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 374bbc25-93ab-5587-ab2e-60dc915026a4
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-advice-line-f385b8'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5e8b970c-fe9b-523e-a400-ed2561112571
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b44d6508-2d1d-54b9-86ff-983c3958862b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Hours: weekdays until 6pm</li><li>Answered by working planners</li><li>Open to every member</li><li>Started in 2006</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The line in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-advice-line-hours-story-share-and-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 10e06dfc-d688-5ab3-a0ba-81f5ca78975b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Practice%20advice%20line%20now%20answers%20until%206pm%20on%20weekdays">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-advice-line-hours-story-share-and-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9463a532-1b67-5038-ad7b-d682d2dfe559
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/help-and-support">Help and Support</a></li><li><a href="/events/practice-advice-clinic">Practice Advice Clinic</a></li><li><a href="/code-of-ethics-and-professional">Code of Ethics</a></li></ul><p><a href="/newsroom">More news</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-advice-line-hours-story-share-and-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bcfe3420-4459-5fc1-8b71-1db47ae3e3f5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>More ways to get help</h2><p>Dues, courses, chapters and certification, in one place.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Help and Support'
+                      options: {  }
+                      target_uuid: 600574aa-8730-5199-b475-f3315bf1ddf0
+                      uri: 'internal:/help-and-support'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-advice-line-hours-story-share-and-related-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1f4e597d-7d06-5522-8c29-1453e084af75
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-help-desk-2b5b3f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-advice-line-hours-story-share-and-related-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b11f74d3-cc0b-55fc-8ee3-30f5423ddc75
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>What changed</h2><p>The line used to close earlier. Members told us the hard calls came after a late hearing, when the person who could talk it through had gone home. Now the line stays open until 6pm.</p><h2>What you can ask</h2><p>Anything about the work: a report you are being asked to change, a hearing you are dreading or a code you cannot read. The planner who answers has been in the same chair.</p><h2>If you cannot call</h2><p>The next online clinic is on February 10, and it is free to every member.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-advice-line-hours-story-share-and-related-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'A call about a report, a hearing or a hard conversation now reaches a planner until 6pm.'
+  field_meta_tags:
+    -
+      value: '{"description":"A call about a report, a hearing or a hard conversation now reaches a planner until the end of the working day, Monday to Friday.","title":"Practice advice line now answers until 6pm on weekdays"}'

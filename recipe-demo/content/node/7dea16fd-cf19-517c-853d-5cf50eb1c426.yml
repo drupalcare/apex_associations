@@ -1,0 +1,322 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 7dea16fd-cf19-517c-853d-5cf50eb1c426
+  bundle: pb_content
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Renew Your Membership'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-renew-your-membership
+  path:
+    -
+      alias: /renew-your-membership
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Renew in about three minutes. Keep your grade, move to another, or switch to the $45 hardship rate if dues are hard to pay this year."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9cfbfac7-17a5-505a-9929-e638fd215bd8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Membership</p><h1>Renew Your Membership</h1><p>Renewing takes about three minutes. Your year runs twelve months from the day you joined, so there is nothing to do early. Not sure you want to renew? Read what membership includes first.</p><ul><li><a href="/why-join">What membership includes</a></li></ul>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 13305b5b-2aa4-504f-8bb8-693037c63890
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 008a71e6-9b43-5d74-ac40-c438c2c5225d
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Three steps</h2>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-renew-your-membership-steps-beside-form-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 29a05354-a5c0-5688-897b-7100d166138d
+                  bundle: wg_steps_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-renew-your-membership-steps-beside-form-i2 pb-sl-widget pb-sl-widget--steps'
+                  wg_content_steps_items:
+                    -
+                      label: 'Check your grade'
+                      uri: ''
+                      note: 'Most members renew at the grade they hold. If you have retired or moved abroad, choose Retired at $60 or International at $140 now, and we credit what you have not used.'
+                      tone: ''
+                    -
+                      label: 'Confirm your details'
+                      uri: ''
+                      note: 'Your name as it appears on the member register, and the email address we should use for your receipt. Change your employer or chapter in your account afterwards.'
+                      tone: ''
+                    -
+                      label: 'Pay and carry on'
+                      uri: ''
+                      note: 'Pay by card, or give a purchase order number and we bill your employer. Full, Fellow and International members can pay in four parts.'
+                      tone: ''
+                  wg_content_steps_layout:
+                    -
+                      value: connected
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 41e73d81-db28-5da3-8ec2-d01bcf2dc707
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/membership-types-and-dues">Compare all seven grades</a> Who each one is for, and what it costs.</li><li><a href="/faq/cannot-afford-dues">Ask about the hardship rate</a> $45 for twelve months, when dues are hard to pay.</li><li><a href="/join">Join instead</a> If you have not been a member before.</li></ul>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-renew-your-membership-steps-beside-form-i3
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f37c9f02-ec22-52cc-aa07-3a9582206ee7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Start your renewal</h2>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-renew-your-membership-steps-beside-form-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 354fce34-210a-52e8-b59c-76e83d7d0bb4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-dues-steps-4c5fb8'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-renew-your-membership-steps-beside-form-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7c2d895a-3259-5b93-888f-72ea6ae11157
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_webform:
+                    -
+                      target_id: fw_renew_your_membership
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-page-renew-your-membership-steps-beside-form-i6 pb-sl-form pb-sl-form--panel'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

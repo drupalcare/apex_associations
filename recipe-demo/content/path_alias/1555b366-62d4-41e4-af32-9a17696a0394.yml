@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 1555b366-62d4-41e4-af32-9a17696a0394
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_renew_your_membership/drafts
+  alias:
+    -
+      value: /form/fw-renew-your-membership/drafts
+  status:
+    -
+      value: true

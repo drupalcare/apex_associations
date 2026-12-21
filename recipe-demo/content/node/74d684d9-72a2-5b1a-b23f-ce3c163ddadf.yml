@@ -1,0 +1,307 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 74d684d9-72a2-5b1a-b23f-ce3c163ddadf
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    6b237eb0-ea21-561c-adac-441c25d24287: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'All Chapters'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-apex-locations
+  path:
+    -
+      alias: /apex-locations
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Twenty-two chapters in four regions: the Coast, the Capital, the River Valley and the Prairie. Find the one nearest you."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b0319651-b8b7-5dbc-8ebe-f7cb25dfc073
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Chapters</p><h1>All Chapters</h1><p>Planning is local, and so are we. Our 22 chapters sit in four regions. Open one to see where it meets and who to write to.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a9ec332d-a09c-5777-af9b-a38f6253f56d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>22 chapters</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: babea5b0-7685-56f9-9b25-dd758cef9569
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9b7a1a55-412d-5e3c-b30d-3e08eecd59df
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/chapters/harbor-cities">Harbor Cities Chapter</a></h3><p>Our first chapter, and the 2026 Chapter of the Year. Seawalls, harbors and site walks.</p><p>The Coast</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-region-coast-91d551'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-locations-cards-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5ec9c793-f4bb-543b-9c77-67d07eff86e4
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/chapters/northgate">Northgate Chapter</a></h3><p>The chapter beside our hall. Tall buildings, transit lines and the lawmakers we talk to most.</p><p>The Capital</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-region-capital-85efe3'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-locations-cards-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8adcbcc6-33e9-556c-9aa5-21630f9f79e5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/chapters/riverbend">Riverbend Chapter</a></h3><p>Mill towns and orchards along the river, with an evening meeting for newcomers.</p><p>The River Valley</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-region-river-2156f6'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-locations-cards-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6eb12605-460f-563e-b6b0-3c56d573133e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/chapters-and-regions">High Plains Chapter</a></h3><p>Small towns, long roads and planners who do every job themselves.</p><p>The Prairie</p>'
+                      format: fw_basic
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-region-prairie-22f7d1'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-apex-locations-cards-2-i3-4
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 4
+          pb_display_grid_gap:
+            -
+              value: 24
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fd17a54f-f1ea-56b0-a706-79f9789aa1ca
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Not sure which chapter is yours?</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Find my chapter'
+              options: {  }
+              target_uuid: 6b237eb0-ea21-561c-adac-441c25d24287
+              uri: 'internal:/chapters-and-regions'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

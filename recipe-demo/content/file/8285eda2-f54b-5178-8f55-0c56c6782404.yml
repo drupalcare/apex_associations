@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 8285eda2-f54b-5178-8f55-0c56c6782404
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-public-meeting-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-public-meeting-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 22478
+  status:
+    -
+      value: true

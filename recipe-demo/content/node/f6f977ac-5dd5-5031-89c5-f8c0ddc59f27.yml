@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f6f977ac-5dd5-5031-89c5-f8c0ddc59f27
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    16c39644-9887-5301-bcf9-66498f10f787: node
+    8a0a416d-4658-56c5-9b2e-ee78462839b6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'HB 412 and homes near transit'
+  created:
+    -
+      value: 1796090400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-hb-412-and-homes-near-transit
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'HB 412 and homes near transit'
+      options: {  }
+      target_uuid: 16c39644-9887-5301-bcf9-66498f10f787
+      uri: 'internal:/case-studies/hb-412-transit'
+  fw_row_facet:
+    -
+      value: housing
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'August 3, 2026'
+  fw_row_label:
+    -
+      value: 'Case study'
+  fw_row_list:
+    -
+      entity: 8a0a416d-4658-56c5-9b2e-ee78462839b6
+  fw_row_text:
+    -
+      value: '<p>How a chapter and its members wrote a housing bill.</p>'
+      format: fw_basic

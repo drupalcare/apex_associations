@@ -1,0 +1,411 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 73ac99d1-2a29-5750-874f-d74a857135c9
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    6bc4dd78-8d8b-5456-9298-6cac9f5093f3: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Webinar: Writing a Defensible Staff Report'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-defensible-report
+  path:
+    -
+      alias: /events/defensible-staff-report
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: online
+  apex_event_end:
+    -
+      value: '2027-01-27T19:00:00'
+  apex_event_start:
+    -
+      value: '2027-01-27T18:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: webinar
+  apex_featured_image:
+    -
+      alt: 'A speaker on a laptop screen beside a report page'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 6bc4dd78-8d8b-5456-9298-6cac9f5093f3
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 241c0aef-43a7-5e05-a8e8-9bb8ebaae0b4
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d2e92d60-968e-599c-8275-109a3d932cac
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>Build a recommendation that still stands when the applicant's attorney reads it aloud. Bring a report you are working on.</p>"
+                      format: fw_basic
+                  pb_content_kicker:
+                    -
+                      value: Webinar
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_associations:associations-webinar-ab335e'
+                  pb_content_title:
+                    -
+                      value: 'Webinar: Writing a Defensible Staff Report'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-defensible-report-event-head-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f811a2ba-7124-5e2c-a9b2-d10c0082ccad
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Wednesday, January 27, 2027</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: When
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-defensible-report-event-head-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ff15177e-bfd3-5d1b-b764-df81143f7920
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Online</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Where
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-defensible-report-event-head-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7de4a6e4-151e-57fa-905e-a66405e5bd2e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planners who write staff reports</p><p><a href="/apex-events">See all events</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who it is for'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-defensible-report-event-head-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1231036e-491a-58bb-abef-f3f95ba15523
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>The details</h2><dl><dt>Date</dt><dd>Wednesday, January 27, 2027</dd><dt>Time</dt><dd>12 noon to 1pm</dd><dt>Place</dt><dd>Online. The link comes with your registration.</dd><dt>Credits</dt><dd>2 learning credits</dd></dl>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: af761ad3-226e-5da9-ad75-9b08f579f901
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We start from a real staff report with the names taken out and read it the way an attorney would, line by line.</p><p>Then we rewrite the weak sentences together: where a finding needs its evidence beside it, where an opinion is dressed as a fact and where the recommendation has drifted from the code.</p><p>The Staff Report Template Pack is the companion to this session. It is for members, and you can open it before you come.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What the hour covers'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--brief hx-sc-intro-simple-brief'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 64c29e88-baad-5cfc-9744-9aff7c8bb55b
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Register for the webinar</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 685d50ae-7e49-55fa-ae72-e873f6d2b92b
+          bundle: webform_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_webform:
+            -
+              target_id: fw_register_site_walks
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-form pb-sl-form--panel hx-sc-form-panel'
+  apex_summary:
+    -
+      value: "Build a recommendation that still stands when the applicant's attorney reads it aloud. Bring a report you are working on."
+  field_meta_tags:
+    -
+      value: '{"description":"Online on January 27, 2027, two learning credits. Build a recommendation that still stands when the applicant\u0027s attorney reads it aloud."}'

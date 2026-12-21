@@ -1,0 +1,240 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1f0053fa-7ec8-5bc2-9247-7845a0a2fa9d
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    11f86cc0-57e9-550f-85ba-886388484742: node
+    152be255-c935-5f81-a2c6-d90b2a816926: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Priya Anand (Sample)'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-priya-anand
+  path:
+    -
+      alias: /voices/priya-anand
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Priya Anand let her membership lapse for two years and says it was worth less than she paid. One of two critical voices we kept. A sample story."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7c104ee5-d4aa-51ca-a7ac-afdf1de705ed
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h1>I let it lapse for two years</h1>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2c8b4cbe-bdc3-5555-bd8b-91051e8e5680
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>I let it lapse for two years, and I did not miss it as much as I expected.</p></blockquote><p><strong>Priya Anand</strong> Sample<br>Member, did not renew for two years<br>Full member, Old Canal Chapter. One of two critical voices we kept</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bc2fa7c0-990f-5edb-a115-b24e74293f62
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-member-priya-744286'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 566cad90-f4f0-54f2-aae9-3fce9b3a3b05
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>I joined at Full, $210 a year, and used it for the advice line and not much else. My employer paid for conferences, so the discount did not matter to me, and I never found the time for the courses.</p><p>I rejoined last year because a colleague told me what the advice line had done for her. I am not sure yet that I will stay. The membership is good for people who use it, and I was not one of them for a long time.</p><p>If you mean to join, pick one thing you will use in your first month. If you cannot name one, wait.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'I let it lapse for two years'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3147ff98-3db6-55b7-bf83-c361117c1ac0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More voices</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All nine'
+              options: {  }
+              target_uuid: 11f86cc0-57e9-550f-85ba-886388484742
+              uri: 'internal:/apex-testimonials'
+          pb_content_link_secondary:
+            -
+              title: 'Why join'
+              options: {  }
+              target_uuid: 152be255-c935-5f81-a2c6-d90b2a816926
+              uri: 'internal:/why-join'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b9c496b2-162d-5f52-a404-6b007113be81
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_more_voices_voices_priya_anand
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ec0d4e1b-db7a-58e0-99d0-e4a5114e0bac
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-grade-student-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-grade-student-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 18164
+  status:
+    -
+      value: true

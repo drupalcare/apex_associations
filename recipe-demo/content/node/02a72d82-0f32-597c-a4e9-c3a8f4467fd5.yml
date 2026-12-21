@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 02a72d82-0f32-597c-a4e9-c3a8f4467fd5
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'When does my year run?'
+  created:
+    -
+      value: 1795892400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-when-does-my-year-run
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>Twelve months from the day you join. It does not follow the calendar year.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'When does my year run?'

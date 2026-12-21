@@ -1,0 +1,416 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 07712093-bead-538a-8a53-20f7f00b4a91
+  bundle: apex_case_study
+  default_langcode: en
+  depends:
+    4ec0bec3-01d0-55ea-9151-72a51c3a64ce: file
+    862052b4-7877-52cc-a593-70f0e15c471b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Parking minimums in 14 cities'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-project-parking-minimums
+  path:
+    -
+      alias: /case-studies/parking-minimums
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Homes over shops on a street where a parking lot used to be'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 4ec0bec3-01d0-55ea-9151-72a51c3a64ce
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6751f19e-d899-5819-abc9-d79ae5e5a091
+          bundle: hero_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Fourteen cities took one line out of the code, and the lots filled with homes.</p>'
+              format: fw_basic
+          pb_content_svg_hero:
+            -
+              value: 'apex_associations:associations-parking-homes-d4727a'
+          pb_content_title:
+            -
+              value: 'Parking minimums in 14 cities'
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--caption hx-sc-hero-caption'
+          pb_display_hero:
+            -
+              value: pb__ds_bottom_left
+          pb_display_hero_lheight:
+            -
+              value: '800'
+          pb_display_hero_sheight:
+            -
+              value: '300'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b88ab516-75ca-52d5-a8cd-e8c9ab35f6d8
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ea8f1a0b-dc33-5023-bd01-4fbeada7ea54
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>14 cities</p><p>have dropped the parking minimum</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-parking-minimums-results-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4bbf699b-79c0-5c82-8bc4-121562773c73
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>1 line</p><p>taken out of each zoning code</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-parking-minimums-results-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 65dd9a86-866c-5c27-b546-1f958758cfb3
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Jun 24, 2026</p><p>when the Parking Reform Toolkit was published</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-parking-minimums-results-i3
+          pb_content_title:
+            -
+              value: 'The case in three figures'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--figures hx-sc-features-grid-figures'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 20
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 02e1d2ed-c459-547d-adca-9ec58a187e88
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 615adc7c-6787-5a08-8f6b-e90bab0bd7c6
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3>The case, start to finish</h3>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-parking-minimums-story-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 28f7778e-62df-581f-a5d3-65ef626674fe
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-public-meeting-685ba8'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-parking-minimums-story-i2
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a20f2124-6f1a-5259-9cc8-e22f21fdacee
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<h3>The problem</h3><p>Most codes made every new building supply a set number of parking spaces, whatever the site, so small lots could not be built on at all. Neighbors feared the street would fill with cars.</p><h3>What we did</h3><p>Members in each city used the Parking Reform Toolkit: slides, a public notice, a sample staff report and plain answers to what neighbors ask at the hearing.</p><h3>What changed</h3><p>In fourteen cities the line is gone and the choice is the builder's. We do not claim it is right for every town. The toolkit helps you see whether it is right for yours.</p>"
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-project-parking-minimums-story-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 96
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--broadsheet hx-sc-features-two-columns-broadsheet'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l4_l8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2ab515fc-1011-5119-bdf7-a0a9def0deec
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The case study on HB 412 and homes near transit and the one on the 500-year flood standard.</p><ul><li><a href="/case-studies/hb-412-transit">HB 412 and homes near transit</a></li><li><a href="/case-studies/flood-standard">The 500-year flood standard</a></li></ul>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All case studies'
+              options: {  }
+              target_uuid: 862052b4-7877-52cc-a593-70f0e15c471b
+              uri: 'internal:/apex-case-studies'
+          pb_content_title:
+            -
+              value: 'Two more like this'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  apex_summary:
+    -
+      value: 'Fourteen cities took one line out of the code, and the lots filled with homes.'
+  field_meta_tags:
+    -
+      value: '{"description":"How fourteen cities took one line out of their zoning codes, and how the toolkit carried them through the public hearing."}'

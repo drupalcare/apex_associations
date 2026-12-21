@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 3c5b0f90-a7f5-5d19-81e9-18b167bba057
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-grade-retired-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-grade-retired-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16204
+  status:
+    -
+      value: true

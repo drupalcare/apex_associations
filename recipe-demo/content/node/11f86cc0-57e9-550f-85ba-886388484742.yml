@@ -1,0 +1,601 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 11f86cc0-57e9-550f-85ba-886388484742
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    152be255-c935-5f81-a2c6-d90b2a816926: node
+    2b7d2e2f-2b82-5842-b4c0-6101b8afb804: node
+    932f0932-c12e-55cb-8bd7-52054ef96df2: node
+    e6ec2562-c100-5af6-be1a-11c39810b698: node
+    94eb9e79-0abd-515e-9bc0-97b779978279: node
+    1f0053fa-7ec8-5bc2-9247-7845a0a2fa9d: node
+    29fbc154-2c56-52a0-aa56-f14e6aafb46b: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Member Voices'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-voices
+  path:
+    -
+      alias: /apex-testimonials
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Nine sample members say what the association did for them. Three sit on our board and two would not recommend us, and each one says so."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ea11e43c-8bc2-57de-afd2-b6b3f60f0dc4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Membership</p><h1>Member Voices</h1><p>We asked nine members what they got for their dues. Three of them serve on our board, and two do not recommend us. We kept all nine. Every person here is a sample, invented for this demo, and is marked that way.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fe429ce0-7397-5d74-88ec-b754193202e0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Six members, six stories</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Why join'
+              options: {  }
+              target_uuid: 152be255-c935-5f81-a2c6-d90b2a816926
+              uri: 'internal:/why-join'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c832080d-4b34-559f-9fec-fe0e88add9b6
+          bundle: 3d_carousel_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_3dcar_lheight:
+            -
+              value: '550'
+          pb_content_3dcar_sheight:
+            -
+              value: '500'
+          pb_content_3d_car_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 588741f3-7812-5c2d-9513-a537976e15eb
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Rebecca Osei <em>Principal Planner, City of Prairie Gateway Sample</em></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 2b7d2e2f-2b82-5842-b4c0-6101b8afb804
+                      uri: 'internal:/voices/rebecca-osei'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-rebecca-6bcdae'
+                  pb_content_title:
+                    -
+                      value: 'I had it in writing by Thursday'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-cards-voices-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fbf5206c-524c-5b78-9a62-069d8ae677d6
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Andre Lambert <em>Senior Planner, City of Portside Sample</em></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 932f0932-c12e-55cb-8bd7-52054ef96df2
+                      uri: 'internal:/voices/andre-lambert'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-andre-778b1b'
+                  pb_content_title:
+                    -
+                      value: 'The panel told me it was the certification'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-cards-voices-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3de1fe30-71c4-5dc7-9905-e612045c81f3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Mei Tanaka <em>Development Manager, City of Lakeridge Sample</em></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: e6ec2562-c100-5af6-be1a-11c39810b698
+                      uri: 'internal:/voices/mei-tanaka'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-mei-485fcf'
+                  pb_content_title:
+                    -
+                      value: 'Forty people who do my job'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-cards-voices-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bb206346-5b62-520e-9050-e870ccffbceb
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Sofia Reyes <em>Principal Planner, Coastal Plains. On our board, 2024 to 2027 Sample</em></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 94eb9e79-0abd-515e-9bc0-97b779978279
+                      uri: 'internal:/voices/sofia-reyes'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-sofia-7c08b3'
+                  pb_content_title:
+                    -
+                      value: 'The first refusal upheld under the new standard'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-cards-voices-2-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e7f118ac-6bfb-52d6-b0ed-7cd8989d2b34
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Priya Anand <em>Not recommending us Sample</em></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 1f0053fa-7ec8-5bc2-9247-7845a0a2fa9d
+                      uri: 'internal:/voices/priya-anand'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-priya-744286'
+                  pb_content_title:
+                    -
+                      value: 'I let it lapse for two years'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-cards-voices-2-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c87fcf28-0774-5df6-bee9-715d425d52fb
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Ines Ferreira <em>Not recommending us Sample</em></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 29fbc154-2c56-52a0-aa56-f14e6aafb46b
+                      uri: 'internal:/voices/ines-ferreira'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-member-ines-2ddd76'
+                  pb_content_title:
+                    -
+                      value: 'The one thing I wanted is the one I do not get'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-cards-voices-2-i6
+          pb_display_3d_caro_breakpoints:
+            -
+              value: pb__992
+          pb_display_3d_car_style:
+            -
+              value: ring
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-carousel-3d pb-sl-carousel-3d--salon hx-sc-gallery-carousel-three-d-salon'
+          pb_display_width:
+            -
+              value: pb__pmw_500
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0515ad47-604e-505c-bfca-78b55cc69dd4
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Sample members</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'And three more'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 86365d5a-6048-5837-9382-ee23e8c2a54c
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e7fae80a-9520-51a6-bac8-4cd63906f3c0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>“I am the only planner for forty thousand people. My chapter is the colleague down the hall I do not have.”</p><p><a href="/voices/daniel-mwangi">Daniel Mwangi</a> Sample<br>Planning Officer, Highland Valley. On our board, 2025 to 2028</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-quote-voices-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9c825d8a-17f3-5d72-8d43-b751e3a1fd45
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>“My dissertation was meant for a shelf. One chapter evening put it in front of the people who could use it.”</p><p><a href="/voices/leah-grant">Leah Grant</a> Sample<br>Northgate School of Planning. On our board, 2026 to 2027</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-quote-voices-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7bcde2f8-a798-5c8e-be1f-82224d4fae6a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>“I left the office and kept the phone. Somebody new calls every week, and I usually learn something.”</p><p><a href="/voices/walter-boyd">Walter Boyd</a> Sample<br>Retired, formerly City of Northgate</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-voices-quote-voices-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--quotes hx-sc-features-grid-quotes'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__768
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

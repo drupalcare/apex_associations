@@ -1,0 +1,23 @@
+_meta:
+  version: '1.0'
+  entity_type: taxonomy_term
+  uuid: 59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26
+  bundle: fw_lists
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  name:
+    -
+      value: 'List: rows latest from this section'
+  weight:
+    -
+      value: 24
+  revision_translation_affected:
+    -
+      value: true
+  path:
+    -
+      langcode: en
+      alias: null

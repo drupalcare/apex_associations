@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 880deb9b-7526-56b3-8590-323729cccf28
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    c8cc12a8-4abe-5ccd-9029-a9a85532cd30: menu_link_content
+    c0007618-3530-56b5-ac42-3f5346a7a9fd: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'All Events'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/></svg>'
+          position: before
+      target_uuid: c0007618-3530-56b5-ac42-3f5346a7a9fd
+      uri: 'internal:/apex-events'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 27
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:c8cc12a8-4abe-5ccd-9029-a9a85532cd30'
+  revision_translation_affected:
+    -
+      value: true

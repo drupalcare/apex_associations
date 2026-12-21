@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 92bd6070-5260-50a1-b137-aa716a0c35c9
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    eb502e68-f735-5417-9083-6d66106cff97: node
+    fa50583f-acc9-533e-876c-f7408cc6d06a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nominations open for three seats on the board'
+  created:
+    -
+      value: 1796148000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-nominations-open-for-three-seats-on-the-board
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Nominations open for three seats on the board'
+      options: {  }
+      target_uuid: eb502e68-f735-5417-9083-6d66106cff97
+      uri: 'internal:/news/board-nominations-open'
+  fw_row_facet:
+    -
+      value: governance
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'November 30, 2026'
+  fw_row_label:
+    -
+      value: Governance
+  fw_row_list:
+    -
+      entity: fa50583f-acc9-533e-876c-f7408cc6d06a
+  fw_row_text:
+    -
+      value: '<p>Three seats come free this spring. Read what the job involves, who can stand and how members vote.</p>'
+      format: fw_basic

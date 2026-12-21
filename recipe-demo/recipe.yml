@@ -1,0 +1,32 @@
+name: 'APEX Associations demo content'
+description: 'Sub-theme of APEX Theme for associations and membership bodies. <a href="https://docs.flashwebcenter.com/apex-associations">Documentation</a>, <a href="https://associations.flashwebcenter.com">Live demo</a>'
+type: Content
+recipes:
+  - recipe
+install:
+  - system
+  - user
+  - block
+  - filter
+  - views
+  - field
+  - text
+  - block_content
+  - file
+  - image
+  - node
+  - link
+  - menu_link_content
+  - path_alias
+  - options
+  - taxonomy
+  - apex
+  - apex_theme_settings
+  - apex_block
+  - apex_copyright
+  - vvj_core
+  - vvja
+  - vvjf
+  - vvjt
+config:
+  strict: true

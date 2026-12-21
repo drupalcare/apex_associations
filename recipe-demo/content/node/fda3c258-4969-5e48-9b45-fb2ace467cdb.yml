@@ -1,0 +1,500 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: fda3c258-4969-5e48-9b45-fb2ace467cdb
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    9bfcb732-49d9-5725-a766-1f91409dd63d: file
+    7b3ab3e5-2ba5-502b-b60f-ed396c374b29: node
+    0b855a70-b895-5531-9831-ae62fb0f593c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Harbor Cities Chapter'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-chapter
+  path:
+    -
+      alias: /chapters/harbor-cities
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Harbor Cities seen from the water: a seawall, a crane and sailboats'
+      title: ''
+      width: 1600
+      height: 1067
+      entity: 9bfcb732-49d9-5725-a766-1f91409dd63d
+  apex_location_address_street:
+    -
+      value: '40 Quay Street, Harbor Cities'
+  apex_location_email:
+    -
+      value: harbor-cities@apexassociations.example
+  apex_location_phone:
+    -
+      value: 555-0168
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4b1824b0-2e78-5527-a2a0-160214e10753
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b44b00ee-1a59-59fd-9dca-ba21ea56393f
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>We walk sites, swap drafts and sit beside each other at hard hearings. If you plan anything on the coast, you already have friends here.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_associations:associations-harbor-cities-587cf5'
+                  pb_content_title:
+                    -
+                      value: 'Harbor Cities Chapter'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-chapter-hero-chapter-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8669bdc6-b4db-5691-b84a-391109720a78
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The Coast, with five other chapters. <a href="/chapters-and-regions">See all chapters</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Region
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-chapter-hero-chapter-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fdf37a34-b3b5-5da0-a00b-761012b0b344
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>1,900 planners in nine towns (sample figure)</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Members
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-chapter-hero-chapter-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2520561d-7bce-5569-9c38-b52dc692335e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p><a href="/news/harbor-cities-chapter-of-the-year">Named Chapter of the Year, 2026</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'In the news'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-chapter-hero-chapter-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 838a2244-7d4e-5389-be89-632b580fcbb5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Find us</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: Contact
+              options: {  }
+              target_uuid: 7b3ab3e5-2ba5-502b-b60f-ed396c374b29
+              uri: 'internal:/contact'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3a1397b3-8141-56c3-a13c-d0a0a55bbdaf
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Officers</dt><dd>Marisol Vega, chair, and Theo Lang, secretary (sample members)</dd><dt>Meets</dt><dd>First Tuesday of the month, 6pm</dd><dt>Address</dt><dd>40 Quay Street, Harbor Cities</dd><dt>Phone</dt><dd><a href="tel:555-0168">555-0168</a></dd><dt>Email</dt><dd><a href="mailto:harbor-cities@apexassociations.example">harbor-cities@apexassociations.example</a></dd></dl>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 32a2c297-dadc-543b-a616-70e173a52632
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Coming up</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All events'
+              options: {  }
+              target_uuid: 0b855a70-b895-5531-9831-ae62fb0f593c
+              uri: 'internal:/events-calendar'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e31407b7-e7c5-5db8-b8c2-a5f3eeeae5da
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_events
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a80e357b-417f-5907-9d77-dbb4caae6005
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>New in town, stuck on a report or looking for a job? Tell us, and say which town you work in.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Write to the chapter'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 61fd1d2e-c2a5-5715-9f45-1c8e50127ede
+          bundle: webform_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_webform:
+            -
+              target_id: fw_chapter
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-form pb-sl-form--panel hx-sc-form-panel'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 966c527d-8918-54c9-ad57-7e15b6c7abfb
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-region-coast-91d551'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+  apex_summary:
+    -
+      value: 'We walk sites, swap drafts and sit beside each other at hard hearings. If you plan anything on the coast, you already have friends here.'
+  field_meta_tags:
+    -
+      value: '{"description":"Our first chapter and the 2026 Chapter of the Year: seawalls, site walks and the people who helped draft HB 412."}'

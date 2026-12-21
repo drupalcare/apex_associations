@@ -1,0 +1,56 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 67fd2741-2cab-54a3-81c2-d0f3b7d2e3dc
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    eb502e68-f735-5417-9083-6d66106cff97: node
+    b8c49b49-065c-54f9-94c1-58edc4ed376a: taxonomy_term
+    59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26: taxonomy_term
+    a43d1f38-4c6e-5060-ad34-8b7b73d1e03f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nominations open for three seats on the board'
+  created:
+    -
+      value: 1795856400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-nominations-open-for-three-seats-on-the-board-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Nominations open for three seats on the board'
+      options: {  }
+      target_uuid: eb502e68-f735-5417-9083-6d66106cff97
+      uri: 'internal:/news/board-nominations-open'
+  fw_row_kicker:
+    -
+      value: 'Governance, November 30, 2026'
+  fw_row_list:
+    -
+      entity: b8c49b49-065c-54f9-94c1-58edc4ed376a
+    -
+      entity: 59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26
+    -
+      entity: a43d1f38-4c6e-5060-ad34-8b7b73d1e03f

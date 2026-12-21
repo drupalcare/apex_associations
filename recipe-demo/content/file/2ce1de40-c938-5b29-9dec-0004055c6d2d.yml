@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 2ce1de40-c938-5b29-9dec-0004055c6d2d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-grade-full-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-grade-full-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 29779
+  status:
+    -
+      value: true

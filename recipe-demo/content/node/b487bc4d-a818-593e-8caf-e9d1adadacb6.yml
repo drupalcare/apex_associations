@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b487bc4d-a818-593e-8caf-e9d1adadacb6
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    51cd9175-c82e-5c54-9bb8-f3fea0279154: node
+    e4c02042-2b78-59ad-965a-7bb0067407ad: taxonomy_term
+    d6436ab4-d099-5be7-83ab-0673c9d9cca1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Amara Diallo'
+  created:
+    -
+      value: 1795777200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-amara-diallo
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Amara Diallo'
+      options: {  }
+      target_uuid: 51cd9175-c82e-5c54-9bb8-f3fea0279154
+      uri: 'internal:/people/amara-diallo'
+  fw_row_kicker:
+    -
+      value: 'Chief Executive'
+  fw_row_list:
+    -
+      entity: e4c02042-2b78-59ad-965a-7bb0067407ad
+    -
+      entity: d6436ab4-d099-5be7-83ab-0673c9d9cca1

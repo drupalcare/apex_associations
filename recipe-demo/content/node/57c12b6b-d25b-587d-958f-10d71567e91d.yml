@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 57c12b6b-d25b-587d-958f-10d71567e91d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4170fe47-c503-5b18-9ec3-7e41e0b8f7d8: node
+    2a060c95-928e-57e7-9809-e4812e688e90: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Parking Reform Toolkit'
+  created:
+    -
+      value: 1796104800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-parking-reform-toolkit
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Parking Reform Toolkit'
+      options: {  }
+      target_uuid: 4170fe47-c503-5b18-9ec3-7e41e0b8f7d8
+      uri: 'internal:/resources/parking-reform-toolkit'
+  fw_row_facet:
+    -
+      value: streets
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'June 24, 2026'
+  fw_row_label:
+    -
+      value: Streets
+  fw_row_list:
+    -
+      entity: 2a060c95-928e-57e7-9809-e4812e688e90
+  fw_row_text:
+    -
+      value: '<p>Slides, a public notice, a sample staff report and plain answers to the questions neighbors ask at the hearing. Free to everyone.</p>'
+      format: fw_basic

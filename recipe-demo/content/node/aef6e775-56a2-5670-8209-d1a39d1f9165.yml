@@ -1,0 +1,59 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: aef6e775-56a2-5670-8209-d1a39d1f9165
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    687cacdf-025f-5033-bb83-9db8d1d3c1ff: node
+    b8c49b49-065c-54f9-94c1-58edc4ed376a: taxonomy_term
+    59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26: taxonomy_term
+    a43d1f38-4c6e-5060-ad34-8b7b73d1e03f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Planner vacancies reach a nine-year high, our 2026 survey finds'
+  created:
+    -
+      value: 1795845600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-planner-vacancies-reach-a-nine-year-high-our-2026-survey-fin-3
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Planner vacancies reach a nine-year high, our 2026 survey finds"}'
+  fw_row_address:
+    -
+      title: 'Planner vacancies reach a nine-year high, our 2026 survey finds'
+      options: {  }
+      target_uuid: 687cacdf-025f-5033-bb83-9db8d1d3c1ff
+      uri: 'internal:/news/vacancies-nine-year-high'
+  fw_row_kicker:
+    -
+      value: 'Research, September 9, 2026'
+  fw_row_list:
+    -
+      entity: b8c49b49-065c-54f9-94c1-58edc4ed376a
+    -
+      entity: 59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26
+    -
+      entity: a43d1f38-4c6e-5060-ad34-8b7b73d1e03f

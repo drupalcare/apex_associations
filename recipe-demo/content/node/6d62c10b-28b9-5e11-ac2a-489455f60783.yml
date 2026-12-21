@@ -1,0 +1,411 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 6d62c10b-28b9-5e11-ac2a-489455f60783
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    6bc4dd78-8d8b-5456-9298-6cac9f5093f3: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Webinar: Reading a Flood Map'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-reading-a-flood-map
+  path:
+    -
+      alias: /events/reading-a-flood-map
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: online
+  apex_event_end:
+    -
+      value: '2027-02-24T19:00:00'
+  apex_event_start:
+    -
+      value: '2027-02-24T18:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: webinar
+  apex_featured_image:
+    -
+      alt: 'A speaker on a laptop screen beside a report page'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 6bc4dd78-8d8b-5456-9298-6cac9f5093f3
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: aec024cb-0784-5cbc-8972-2493e9e8208b
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e4d90b3b-17c2-54be-b270-0374a36f3962
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>What the lines on a flood map mean, what they leave out, and how to explain both at a public meeting. One hour, at lunchtime.</p>'
+                      format: fw_basic
+                  pb_content_kicker:
+                    -
+                      value: Webinar
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_associations:associations-webinar-ab335e'
+                  pb_content_title:
+                    -
+                      value: 'Webinar: Reading a Flood Map'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-reading-a-flood-map-event-head-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 334008bb-8003-5c39-9a7a-8aa0e249601b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Wednesday, February 24, 2027</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: When
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-reading-a-flood-map-event-head-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2868b0f7-444a-5d97-8934-642f8546d173
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Online</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Where
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-reading-a-flood-map-event-head-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8bdd86ea-4c90-5561-9182-c6cb86d09632
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planners who explain flood maps in public</p><p><a href="/apex-events">See all events</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who it is for'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-reading-a-flood-map-event-head-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: a641f2ba-cd84-5a81-beec-dba0872ce45a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>The details</h2><dl><dt>Date</dt><dd>Wednesday, February 24, 2027</dd><dt>Time</dt><dd>12 noon to 1pm</dd><dt>Place</dt><dd>Online. The link comes with your registration.</dd><dt>For</dt><dd>Planners who explain flood maps in public</dd></dl>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 30f2eb5a-4d30-5f81-b2d6-d3d12849de83
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Maps look backward, so a site that stayed dry in the last storm is not yet a safe site. We start with what the lines on a flood map mean, and what they leave out.</p><p>Then we practice saying both aloud, the way you would at a public meeting, to people who live beside the water.</p><p>Practice Note 12 is the companion to this session. It is for members, and you can open it before you come.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What the hour covers'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--brief hx-sc-intro-simple-brief'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8b92fd44-c026-51fa-a15e-92df87b10174
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Register for the webinar</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 111cca05-6666-5a80-86e4-c219b7fc0381
+          bundle: webform_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_webform:
+            -
+              target_id: fw_register_site_walks
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-form pb-sl-form--panel hx-sc-form-panel'
+  apex_summary:
+    -
+      value: 'What the lines on a flood map mean, what they leave out, and how to explain both at a public meeting. One hour, at lunchtime.'
+  field_meta_tags:
+    -
+      value: '{"description":"Online on February 24, 2027, at 12 noon. What the lines on a flood map mean, what they leave out, and how to explain both in public."}'

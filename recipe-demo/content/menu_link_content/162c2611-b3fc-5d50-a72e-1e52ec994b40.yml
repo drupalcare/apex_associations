@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 162c2611-b3fc-5d50-a72e-1e52ec994b40
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    f80e19f0-f6cd-5aa3-8a98-b67397bbd919: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Awards and Honors'
+  menu_name:
+    -
+      value: fw-read
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="m363-310 117-71 117 71-31-133 104-90-137-11-53-126-53 126-137 11 104 90-31 133ZM481-29 346-160H160v-186L26-480l134-134v-186h186l135-134 133 134h186v186l134 134-134 134v186H614L481-29Zm0-84 108-107h151v-151l109-109-109-109v-151H589L481-849 371-740H220v151L111-480l109 109v151h150l111 107Zm-1-368Z"/></svg>'
+          position: before
+      target_uuid: f80e19f0-f6cd-5aa3-8a98-b67397bbd919
+      uri: 'internal:/awards-and-honors'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 2
+  expanded:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true

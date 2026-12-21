@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 3a3ad71b-36a5-5235-9ffc-0f9fec8d5ce1
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ec0d4e1b-db7a-58e0-99d0-e4a5114e0bac: file
+    0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Student
+  created:
+    -
+      value: 1795914000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-student-35-a-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '$35 a year'
+  fw_row_image:
+    -
+      alt: 'Student membership'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: ec0d4e1b-db7a-58e0-99d0-e4a5114e0bac
+  fw_row_kicker:
+    -
+      value: 'Are you enrolled at least half time?'
+  fw_row_list:
+    -
+      entity: 0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d
+  fw_row_text:
+    -
+      value: '<p>Student, $35 a year</p><ul><li>The full resource library</li><li>Chapter events near you</li><li>The Job Board</li><li>Move up when you graduate</li></ul>'
+      format: fw_basic

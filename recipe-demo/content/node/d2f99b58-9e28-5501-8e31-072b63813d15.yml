@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d2f99b58-9e28-5501-8e31-072b63813d15
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a8da653d-1192-571b-b91b-e847570bc7f5: file
+    2b45c27f-61d0-5e04-9514-f150ffe58a6e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Practice Advice Clinic'
+  created:
+    -
+      value: 1795978800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-practice-advice-clinic-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_facet:
+    -
+      value: advice-clinic
+  fw_row_figure:
+    -
+      value: 'Mar 24'
+  fw_row_image:
+    -
+      alt: 'Practice Advice Clinic'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: a8da653d-1192-571b-b91b-e847570bc7f5
+  fw_row_kicker:
+    -
+      value: 'Advice clinic'
+  fw_row_list:
+    -
+      entity: 2b45c27f-61d0-5e04-9514-f150ffe58a6e
+  fw_row_text:
+    -
+      value: '<p><strong>Online, free to every member.</strong> An open session: conditions, appeals, difficult meetings or the report you are being asked to change. <a href="/events/practice-advice-clinic">See the clinic</a></p>'
+      format: fw_basic

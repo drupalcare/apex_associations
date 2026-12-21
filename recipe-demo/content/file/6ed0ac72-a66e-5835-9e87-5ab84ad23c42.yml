@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6ed0ac72-a66e-5835-9e87-5ab84ad23c42
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-empty-desks-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-empty-desks-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 28618
+  status:
+    -
+      value: true

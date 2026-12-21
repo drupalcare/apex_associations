@@ -1,0 +1,240 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 313b01d2-995e-50ba-8c44-fed3dbeb2f9f
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    11f86cc0-57e9-550f-85ba-886388484742: node
+    152be255-c935-5f81-a2c6-d90b2a816926: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Daniel Mwangi (Sample)'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-daniel-mwangi
+  path:
+    -
+      alias: /voices/daniel-mwangi
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Daniel Mwangi, the only planner for forty thousand people, on what his chapter gives him. A sample story, invented for this demo."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 28e26f33-348f-5e4a-800d-c713849e5adb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h1>The only planner for forty thousand people</h1>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0e8e975a-463c-5399-bfbb-600b0653f4da
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>I am the only planner for forty thousand people. My chapter is the colleague down the hall I do not have.</p></blockquote><p><strong>Daniel Mwangi</strong> Sample<br>Planning Officer, Highland Valley<br>Full member, High Plains Chapter. On our board, 2025 to 2028</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fc6afac3-ed22-5e62-bb21-d5429348c142
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-member-daniel-ce07c4'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0b41b509-6bec-51b5-9b3f-11e3c2d7451d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Highland Valley has one planning desk and I sit at it. When a developer sends a drawing I cannot read, I used to guess. Now I send it to the chapter and someone who has seen ten like it writes back within the day.</p><p>I joined the board because I wanted small towns to be heard where decisions on state law are made. The board is where I learned how much of our code is shaped long before it reaches a council meeting.</p><p>If you work alone, join a chapter before you need it. The first call is easier when you already know the name.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The only planner for forty thousand people'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 11ae8fd3-10b0-53ea-8f6e-e9ee8da2f575
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More voices</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All nine'
+              options: {  }
+              target_uuid: 11f86cc0-57e9-550f-85ba-886388484742
+              uri: 'internal:/apex-testimonials'
+          pb_content_link_secondary:
+            -
+              title: 'Why join'
+              options: {  }
+              target_uuid: 152be255-c935-5f81-a2c6-d90b2a816926
+              uri: 'internal:/why-join'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: efe96874-f3d9-5ebe-87b3-f15ca6cdce61
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_more_voices_voices_daniel_mwangi
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

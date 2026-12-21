@@ -1,0 +1,824 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ed34ad63-416d-54a3-bedb-752069988d02
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    1a82e18c-065c-5a4d-880e-0c834795749e: node
+    7b6511f5-8868-562c-8056-f1f1ca49d8e7: node
+    3938ce2b-dcf4-5a40-a452-84fffd464bb3: node
+    37966b61-442f-5675-8a29-262b26a57acf: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Parking minimums are gone in 14 cities'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-landing-campaign
+  path:
+    -
+      alias: /campaigns/parking-minimums
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Fourteen cities dropped the parking minimum. Read how, see the timeline, take the toolkit to your own council and add your name."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ffafb7f9-521f-5488-9316-4e73445b991b
+          bundle: image_background_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_main:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dabdfc50-b142-5df0-996b-aef01e00eca8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A parking minimum forces every new building to add spaces, needed or not. Fourteen cities have dropped the rule, using text our members wrote. Yours can be next.</p><p><a href="/resources/parking-reform-toolkit">Get the Parking Reform Toolkit</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Parking minimums are gone in 14 cities.'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-campaign-hero-campaign-i1
+          pb_display_background_attachment:
+            -
+              value: fixed
+          pb_display_bg_opacity:
+            -
+              value: 5
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-hero pb-sl-hero--fixed hx-sc-hero-fixed-background'
+          pb_display_image_alignment:
+            -
+              value: center_center
+          pb_display_image_breakpoint:
+            -
+              value: pb__992
+          pb_display_image_min_height:
+            -
+              value: 520
+          pb_display_image_repetition:
+            -
+              value: no_repeat
+          pb_display_image_sizing:
+            -
+              value: cover
+          pb_display_svg_background:
+            -
+              value: 'apex_associations:associations-square-wide'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fc6c863d-b984-50fd-9e1e-5851c38832ec
+          bundle: slideshow_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_slideshow_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8d4500e2-f8cf-5987-a738-f873e35f0f97
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: f041d5c2-96a7-5faa-9af0-84811386873a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_associations:associations-parking-lot-b91d2d'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-campaign-band-campaign-i1-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7877b051-39d7-5e9b-ac7f-f718d7e1adf9
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>For decades, zoning codes told builders how many parking spaces each home, shop and clinic must have. Nobody checked whether the spaces would fill. The result was half-empty lots in front of small buildings, corner shops that could never open, and apartments that cost more because each one came with a space.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'A rule that paved the block'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-campaign-band-campaign-i1-i2
+                  pb_content_slideshow_title:
+                    -
+                      value: 'The problem'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 96382158-8bda-5db8-9f28-a24c477f06d3
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: dc952146-cedd-5d97-8189-d66fd1c51b3a
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_associations:associations-ordinance-draft-34b592'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-campaign-band-campaign-i2-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: e6d78abd-8f47-5536-be5d-ea20272e3abd
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Planners kept telling us the same thing: they knew the rule was wrong but had no tested text to put in its place. So our Housing and Transportation divisions drafted it. The Model Upzoning Ordinance gives a city clear language to adopt. The Parking Reform Toolkit answers the questions neighbors ask at the public hearing.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'We wrote the replacement'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-campaign-band-campaign-i2-i2
+                  pb_content_slideshow_title:
+                    -
+                      value: 'What we did'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 16219c6e-1aaa-56ec-820a-a54640b36420
+                  bundle: slideshow_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_slideshow_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: bf2fa775-2222-54bf-abb9-4d944b7052ff
+                          bundle: image_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_svg_image:
+                            -
+                              value: 'apex_associations:associations-parking-homes-1955d3'
+                          pb_content_title_position:
+                            -
+                              value: above
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-campaign-band-campaign-i3-i1
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 43c80905-028f-5d79-b7c8-77bbaa856685
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Fourteen cities have taken parking minimums out of their codes. Builders there may still add parking; they decide how much from the site and the people who use it. HB 412, drafted with our Harbor Cities Chapter, goes further. It would legalize mid-rise housing within half a mile of frequent transit across the state.</p>'
+                              format: fw_basic
+                          pb_content_title:
+                            -
+                              value: 'Fourteen cities, and a state bill'
+                          pb_content_title_alignment:
+                            -
+                              value: left
+                          pb_content_title_tag:
+                            -
+                              value: h3
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-landing-campaign-band-campaign-i3-i2
+                  pb_content_slideshow_title:
+                    -
+                      value: 'What changed'
+          pb_content_title:
+            -
+              value: 'How one rule came off the books'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_bottom_navigation:
+            -
+              value: nav
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--slideshow-ledger hx-sc-band-slideshow-ledger'
+          pb_display_slide_animated_slides:
+            -
+              value: pb__animate_opacity
+          pb_display_slide_play_label:
+            -
+              value: false
+          pb_display_slide_prev_next:
+            -
+              value: true
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1150209e-9478-5d25-9c95-823acf022f1a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>The campaign, date by date</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: Newsroom
+              options: {  }
+              target_uuid: 1a82e18c-065c-5a4d-880e-0c834795749e
+              uri: 'internal:/newsroom'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 168b1823-dc45-5243-be32-167ee0910824
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<ol><li>2026<p>We publish the 2026 edition of the Model Upzoning Ordinance, free to everyone.</p><p>Done</p></li><li>August 3, 2026<p>HB 412 clears committee with our amendment intact.</p><p>Done</p></li><li>This session<p>HB 412 heads to a floor vote.</p><p>In progress</p></li><li>February 10, 2027<p>The online Practice Advice Clinic takes members’ parking questions.</p><p>Next</p></li><li>April 12, 2027<p>The APEX Planning Conference opens in Northgate.</p><p>Planned</p></li></ol>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ffb31e93-842a-5a18-a5e5-e4b7f944a1c6
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Two documents to start with</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Resource Library'
+              options: {  }
+              target_uuid: 7b6511f5-8868-562c-8056-f1f1ca49d8e7
+              uri: 'internal:/resource-library'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f62aa7f0-4757-514c-9ef0-ecc02fdb466f
+          bundle: card_two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_card_left:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3bda285d-c83a-5515-88e6-6cf43ce682c7
+                  bundle: card_image_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3938ce2b-dcf4-5a40-a452-84fffd464bb3
+                      uri: 'internal:/resources/model-upzoning-ordinance'
+                  pb_content_image_link_new_tab:
+                    -
+                      value: false
+                  pb_content_svg_card:
+                    -
+                      value: 'apex_associations:associations-toolkit-covers-8f9d4c'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+          pb_content_card_right:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2ea54ff7-4f1d-56f5-b83b-8c98a7913a0a
+                  bundle: card_text_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Ready-to-adopt text with a note beside each clause. Your attorney and your council can read it in one sitting.</p><h3><a href="/resources/parking-reform-toolkit">Parking Reform Toolkit</a></h3><p>Slides, a public notice, a sample staff report and plain answers for the hearing. Both documents are free to everyone.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 3938ce2b-dcf4-5a40-a452-84fffd464bb3
+                      uri: 'internal:/resources/model-upzoning-ordinance'
+                  pb_content_link_new_tab:
+                    -
+                      value: false
+                  pb_content_title:
+                    -
+                      value: 'Model Upzoning Ordinance, 2026 edition'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_card_link_mode:
+                    -
+                      value: title
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_card_breakpoints:
+            -
+              value: pb__992
+          pb_display_card_layout_two:
+            -
+              value: l6_l6
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-cards pb-sl-cards--pair hx-sc-cards-card-pair'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6ceda60c-0532-5548-b0d7-c6230d978a69
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 759cbbe0-417a-579e-a582-11c620e8a041
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Bills move quickly. Leave an email address and we will tell you when a vote on parking or housing needs your voice.</p><ul><li><a href="/take-action-action-center">Write to your representative about HB 412</a> A short letter you can send in your own words.</li><li><a href="/chapters-and-regions">Ask your chapter who is working on parking reform</a> All 22 chapters can put you in touch.</li><li><a href="/case-studies/parking-minimums">Read how the fourteen cities did it</a> The case study, from first draft to final vote.</li></ul>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the Action Center'
+                      options: {  }
+                      target_uuid: 37966b61-442f-5675-8a29-262b26a57acf
+                      uri: 'internal:/take-action-action-center'
+                  pb_content_title:
+                    -
+                      value: 'Take action'
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-campaign-form-action-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c32cf4b1-2380-5853-a8c9-b54bb6ab1ab3
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-megaphone-75c45a'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-landing-campaign-form-action-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e083542c-e70f-54bd-9485-691c297d6e09
+                  bundle: webform_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_title:
+                    -
+                      value: 'Tell me when to act'
+                  pb_content_title_tag:
+                    -
+                      value: h3
+                  pb_content_webform:
+                    -
+                      target_id: fw_action
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: 'hx-it-content-landing-campaign-form-action-i3 pb-sl-form pb-sl-form--panel'
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--signup hx-sc-features-two-columns-signup'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1b8d6465-9b60-510f-b2ca-6bad037c0502
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2ce1de40-c938-5b29-9dec-0004055c6d2d: file
+    504afffa-9329-57a6-a430-ccad1a528f6f: node
+    7c7d264c-510d-577c-b2b7-fb906fe52eda: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The standard grade'
+  created:
+    -
+      value: 1795924800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-standard-grade
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_image:
+    -
+      alt: 'Full membership'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 2ce1de40-c938-5b29-9dec-0004055c6d2d
+  fw_row_kicker:
+    -
+      value: 'Working planners'
+  fw_row_link:
+    -
+      title: 'What Full includes'
+      options: {  }
+      target_uuid: 504afffa-9329-57a6-a430-ccad1a528f6f
+      uri: 'internal:/membership-types-and-dues'
+  fw_row_list:
+    -
+      entity: 7c7d264c-510d-577c-b2b7-fb906fe52eda
+  fw_row_tab:
+    -
+      value: Full
+  fw_row_text:
+    -
+      value: '<p><strong>$210</strong> a year</p><p>Adds the legal helpline, extra liability coverage, a vote and the right to stand for the board.</p>'
+      format: fw_basic

@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 431fcd95-c345-5924-9638-2bb5c603d491
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    687cacdf-025f-5033-bb83-9db8d1d3c1ff: node
+    fa50583f-acc9-533e-876c-f7408cc6d06a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Planner vacancies reach a nine-year high, our 2026 survey finds'
+  created:
+    -
+      value: 1796133600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-planner-vacancies-reach-a-nine-year-high-our-2026-survey-fin
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Planner vacancies reach a nine-year high, our 2026 survey finds"}'
+  fw_row_address:
+    -
+      title: 'Planner vacancies reach a nine-year high, our 2026 survey finds'
+      options: {  }
+      target_uuid: 687cacdf-025f-5033-bb83-9db8d1d3c1ff
+      uri: 'internal:/news/vacancies-nine-year-high'
+  fw_row_facet:
+    -
+      value: research
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'September 9, 2026'
+  fw_row_label:
+    -
+      value: Research
+  fw_row_list:
+    -
+      entity: fa50583f-acc9-533e-876c-f7408cc6d06a
+  fw_row_text:
+    -
+      value: '<p>More planning desks are empty than at any time since 2017. See where the gaps are and what helps to fill them.</p>'
+      format: fw_basic

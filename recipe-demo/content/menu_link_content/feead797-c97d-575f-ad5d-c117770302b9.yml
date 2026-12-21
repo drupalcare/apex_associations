@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: feead797-c97d-575f-ad5d-c117770302b9
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    5047efa0-36fe-5fe9-8451-7d95db612724: menu_link_content
+    862052b4-7877-52cc-a593-70f0e15c471b: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Case Studies'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/></svg>'
+          position: before
+      target_uuid: 862052b4-7877-52cc-a593-70f0e15c471b
+      uri: 'internal:/apex-case-studies'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 19
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:5047efa0-36fe-5fe9-8451-7d95db612724'
+  revision_translation_affected:
+    -
+      value: true

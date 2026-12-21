@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f533ca3b-6d9e-5d21-884d-274ae76cd957
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    73ac99d1-2a29-5750-874f-d74a857135c9: node
+    f10c94c1-8702-546b-960d-2e54b65ee0c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Webinar: Writing a Defensible Staff Report'
+  created:
+    -
+      value: 1796076000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-webinar-writing-a-defensible-staff-report
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Webinar: Writing a Defensible Staff Report'
+      options: {  }
+      target_uuid: 73ac99d1-2a29-5750-874f-d74a857135c9
+      uri: 'internal:/events/defensible-staff-report'
+  fw_row_facet:
+    -
+      value: webinar
+    -
+      value: '2027'
+  fw_row_kicker:
+    -
+      value: 'January 27, 2027'
+  fw_row_label:
+    -
+      value: Webinar
+  fw_row_list:
+    -
+      entity: f10c94c1-8702-546b-960d-2e54b65ee0c2
+  fw_row_text:
+    -
+      value: '<p>Online, 2 learning credits.</p>'
+      format: fw_basic

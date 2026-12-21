@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9e7e427e-ce2a-5e13-8479-6b2d341a5698
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    3938ce2b-dcf4-5a40-a452-84fffd464bb3: node
+    2a060c95-928e-57e7-9809-e4812e688e90: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Model Upzoning Ordinance, 2026 edition'
+  created:
+    -
+      value: 1796101200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-model-upzoning-ordinance-2026-edition
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Model Upzoning Ordinance, 2026 edition'
+      options: {  }
+      target_uuid: 3938ce2b-dcf4-5a40-a452-84fffd464bb3
+      uri: 'internal:/resources/model-upzoning-ordinance'
+  fw_row_facet:
+    -
+      value: housing
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'February 4, 2026'
+  fw_row_label:
+    -
+      value: Housing
+  fw_row_list:
+    -
+      entity: 2a060c95-928e-57e7-9809-e4812e688e90
+  fw_row_text:
+    -
+      value: '<p>The Model Upzoning Ordinance and the reasoning behind each clause.</p>'
+      format: fw_basic

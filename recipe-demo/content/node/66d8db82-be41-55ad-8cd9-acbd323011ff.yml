@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 66d8db82-be41-55ad-8cd9-acbd323011ff
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Do you offer a household rate?'
+  created:
+    -
+      value: 1795878000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-do-you-offer-a-household-rate
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>No. Each member joins at the grade that fits them.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Do you offer a household rate?'

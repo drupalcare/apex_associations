@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 2e4fdc1f-ab35-445c-ab0e-4fe591eba7fd
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_planner_registration
+  alias:
+    -
+      value: /form/fw-planner-registration
+  status:
+    -
+      value: true

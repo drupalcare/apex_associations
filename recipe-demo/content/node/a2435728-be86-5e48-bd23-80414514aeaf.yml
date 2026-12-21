@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a2435728-be86-5e48-bd23-80414514aeaf
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    736c0e82-1217-59e1-9d32-8d837d2ede31: node
+    f10c94c1-8702-546b-960d-2e54b65ee0c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'From bus garage to homes'
+  created:
+    -
+      value: 1796065200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-from-bus-garage-to-homes
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'From bus garage to homes'
+      options: {  }
+      target_uuid: 736c0e82-1217-59e1-9d32-8d837d2ede31
+      uri: 'internal:/events/bus-garage-to-homes'
+  fw_row_facet:
+    -
+      value: site-walk
+    -
+      value: '2027'
+  fw_row_kicker:
+    -
+      value: 'March 10, 2027'
+  fw_row_label:
+    -
+      value: 'Site walk'
+  fw_row_list:
+    -
+      entity: f10c94c1-8702-546b-960d-2e54b65ee0c2
+  fw_row_text:
+    -
+      value: '<p>Northgate, 2pm to 4pm.</p>'
+      format: fw_basic

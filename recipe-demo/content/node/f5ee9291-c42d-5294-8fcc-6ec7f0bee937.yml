@@ -1,0 +1,59 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: f5ee9291-c42d-5294-8fcc-6ec7f0bee937
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f087a9b8-cd76-52e8-a023-dd7a25f2d9bb: node
+    b8c49b49-065c-54f9-94c1-58edc4ed376a: taxonomy_term
+    59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26: taxonomy_term
+    a43d1f38-4c6e-5060-ad34-8b7b73d1e03f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'HB 412 clears committee with our amendment intact'
+  created:
+    -
+      value: 1795842000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-hb-412-clears-committee-with-our-amendment-intact-4
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"HB 412 clears committee with our amendment intact"}'
+  fw_row_address:
+    -
+      title: 'HB 412 clears committee with our amendment intact'
+      options: {  }
+      target_uuid: f087a9b8-cd76-52e8-a023-dd7a25f2d9bb
+      uri: 'internal:/news/hb-412-clears-committee'
+  fw_row_kicker:
+    -
+      value: 'Advocacy, August 3, 2026'
+  fw_row_list:
+    -
+      entity: b8c49b49-065c-54f9-94c1-58edc4ed376a
+    -
+      entity: 59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26
+    -
+      entity: a43d1f38-4c6e-5060-ad34-8b7b73d1e03f

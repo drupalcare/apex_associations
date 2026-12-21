@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 879b8a39-c900-5b8e-9dc3-0f992e4ec9a3
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    6d62c10b-28b9-5e11-ac2a-489455f60783: node
+    f10c94c1-8702-546b-960d-2e54b65ee0c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Webinar: Reading a Flood Map'
+  created:
+    -
+      value: 1796068800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-webinar-reading-a-flood-map
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Webinar: Reading a Flood Map'
+      options: {  }
+      target_uuid: 6d62c10b-28b9-5e11-ac2a-489455f60783
+      uri: 'internal:/events/reading-a-flood-map'
+  fw_row_facet:
+    -
+      value: webinar
+    -
+      value: '2027'
+  fw_row_kicker:
+    -
+      value: 'February 24, 2027'
+  fw_row_label:
+    -
+      value: Webinar
+  fw_row_list:
+    -
+      entity: f10c94c1-8702-546b-960d-2e54b65ee0c2
+  fw_row_text:
+    -
+      value: '<p>Online, 12 noon.</p>'
+      format: fw_basic

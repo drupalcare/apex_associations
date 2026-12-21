@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 959dd7a4-cb0e-5a0e-ba42-538c869a782f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    202a5975-0662-5c0a-b889-72ec637b342e: node
+    87b9dfe2-347c-58b0-b2b3-06756c807f18: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Practice Advice Clinic'
+  created:
+    -
+      value: 1795939200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-practice-advice-clinic-5
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Practice Advice Clinic'
+      options: {  }
+      target_uuid: 202a5975-0662-5c0a-b889-72ec637b342e
+      uri: 'internal:/events/practice-advice-clinic'
+  fw_row_kicker:
+    -
+      value: 'Feb 10'
+  fw_row_label:
+    -
+      value: 'Online, free to every member'
+  fw_row_list:
+    -
+      entity: 87b9dfe2-347c-58b0-b2b3-06756c807f18

@@ -1,0 +1,71 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 84ba55b0-6ee2-5162-8dff-eb215bc3be36
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    932f0932-c12e-55cb-8bd7-52054ef96df2: node
+    bbe619da-af65-5c1a-8d7a-8974c823f732: taxonomy_term
+    d26328b6-f76d-521e-9b25-d1e9e13fef8f: taxonomy_term
+    c1bdcc00-e01f-5a98-b72b-4e706b2cc36d: taxonomy_term
+    32f130a5-02ad-5bb4-b5b5-a022002485fc: taxonomy_term
+    86a836ff-a26f-56a9-88df-75b83e4bcbe7: taxonomy_term
+    11fc9359-cfa8-5f8b-bb29-d041ee1d41d7: taxonomy_term
+    3a1cf8ea-7cf5-59a1-ba49-3d5eabf4c72c: taxonomy_term
+    c53e1a1f-cf11-5c69-93fa-a6fdca05a594: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The panel told me it was the certification'
+  created:
+    -
+      value: 1795834800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-panel-told-me-it-was-the-certification
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The panel told me it was the certification'
+      options: {  }
+      target_uuid: 932f0932-c12e-55cb-8bd7-52054ef96df2
+      uri: 'internal:/voices/andre-lambert'
+  fw_row_kicker:
+    -
+      value: 'Andre Lambert Sample'
+  fw_row_list:
+    -
+      entity: bbe619da-af65-5c1a-8d7a-8974c823f732
+    -
+      entity: d26328b6-f76d-521e-9b25-d1e9e13fef8f
+    -
+      entity: c1bdcc00-e01f-5a98-b72b-4e706b2cc36d
+    -
+      entity: 32f130a5-02ad-5bb4-b5b5-a022002485fc
+    -
+      entity: 86a836ff-a26f-56a9-88df-75b83e4bcbe7
+    -
+      entity: 11fc9359-cfa8-5f8b-bb29-d041ee1d41d7
+    -
+      entity: 3a1cf8ea-7cf5-59a1-ba49-3d5eabf4c72c
+    -
+      entity: c53e1a1f-cf11-5c69-93fa-a6fdca05a594

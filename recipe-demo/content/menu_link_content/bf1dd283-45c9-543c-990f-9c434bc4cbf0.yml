@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: bf1dd283-45c9-543c-990f-9c434bc4cbf0
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    9d2c5b79-6182-53b3-8eae-6d58f735ff59: menu_link_content
+    504afffa-9329-57a6-a430-ccad1a528f6f: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: 'Types and Dues'
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/></svg>'
+          position: before
+      target_uuid: 504afffa-9329-57a6-a430-ccad1a528f6f
+      uri: 'internal:/membership-types-and-dues'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 6
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:9d2c5b79-6182-53b3-8eae-6d58f735ff59'
+  revision_translation_affected:
+    -
+      value: true

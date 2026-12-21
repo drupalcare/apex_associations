@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4033d800-59e6-5845-959f-ce1e98a62574
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    a4bbae21-b0b9-597c-90fd-aa7b985b4551: node
+    8a0a416d-4658-56c5-9b2e-ee78462839b6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'State of the Profession Survey 2026'
+  created:
+    -
+      value: 1796094000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-state-of-the-profession-survey-2026-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'State of the Profession Survey 2026'
+      options: {  }
+      target_uuid: a4bbae21-b0b9-597c-90fd-aa7b985b4551
+      uri: 'internal:/resources/state-of-the-profession-2026'
+  fw_row_facet:
+    -
+      value: the-profession
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'September 9, 2026'
+  fw_row_label:
+    -
+      value: Survey
+  fw_row_list:
+    -
+      entity: 8a0a416d-4658-56c5-9b2e-ee78462839b6
+  fw_row_text:
+    -
+      value: '<p>Who is leaving, who is hiring and how many desks are empty. Summary free, full tables for members.</p>'
+      format: fw_basic

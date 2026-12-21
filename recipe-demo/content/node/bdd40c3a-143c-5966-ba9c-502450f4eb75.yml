@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bdd40c3a-143c-5966-ba9c-502450f4eb75
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    30eef976-aba1-5eb0-bd54-4e5223c54bd3: node
+    fa50583f-acc9-533e-876c-f7408cc6d06a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Practice Note 12 covers the 500-year flood standard'
+  created:
+    -
+      value: 1796144400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-practice-note-12-covers-the-500-year-flood-standard
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Practice Note 12 covers the 500-year flood standard"}'
+  fw_row_address:
+    -
+      title: 'Practice Note 12 covers the 500-year flood standard'
+      options: {  }
+      target_uuid: 30eef976-aba1-5eb0-bd54-4e5223c54bd3
+      uri: 'internal:/resources/flood-risk-practice-note-12'
+  fw_row_facet:
+    -
+      value: guidance
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'November 18, 2026'
+  fw_row_label:
+    -
+      value: Guidance
+  fw_row_list:
+    -
+      entity: fa50583f-acc9-533e-876c-f7408cc6d06a
+  fw_row_text:
+    -
+      value: '<p>How to plan to the tougher standard, with a checklist for site plans and a page you can hand to the applicant.</p>'
+      format: fw_basic

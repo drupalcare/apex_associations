@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6bc4dd78-8d8b-5456-9298-6cac9f5093f3
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-webinar-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-webinar-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14724
+  status:
+    -
+      value: true

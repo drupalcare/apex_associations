@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 90b355dc-00bc-55de-aac9-f31f43027391
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-growing-town-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-growing-town-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 10263
+  status:
+    -
+      value: true

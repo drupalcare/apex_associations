@@ -1,0 +1,74 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c61d7695-fff1-5496-b86c-b5d29bfe87dd
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    29fbc154-2c56-52a0-aa56-f14e6aafb46b: node
+    bbe619da-af65-5c1a-8d7a-8974c823f732: taxonomy_term
+    165792a4-3b23-591b-87d1-36700a723d30: taxonomy_term
+    d26328b6-f76d-521e-9b25-d1e9e13fef8f: taxonomy_term
+    32f130a5-02ad-5bb4-b5b5-a022002485fc: taxonomy_term
+    86a836ff-a26f-56a9-88df-75b83e4bcbe7: taxonomy_term
+    11fc9359-cfa8-5f8b-bb29-d041ee1d41d7: taxonomy_term
+    3a1cf8ea-7cf5-59a1-ba49-3d5eabf4c72c: taxonomy_term
+    c53e1a1f-cf11-5c69-93fa-a6fdca05a594: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The one thing I wanted is the one I do not get'
+  created:
+    -
+      value: 1795813200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-one-thing-i-wanted-is-the-one-i-do-not-get
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"The one thing I wanted is the one I do not get"}'
+  fw_row_address:
+    -
+      title: 'The one thing I wanted is the one I do not get'
+      options: {  }
+      target_uuid: 29fbc154-2c56-52a0-aa56-f14e6aafb46b
+      uri: 'internal:/voices/ines-ferreira'
+  fw_row_kicker:
+    -
+      value: 'Ines Ferreira Sample'
+  fw_row_list:
+    -
+      entity: bbe619da-af65-5c1a-8d7a-8974c823f732
+    -
+      entity: 165792a4-3b23-591b-87d1-36700a723d30
+    -
+      entity: d26328b6-f76d-521e-9b25-d1e9e13fef8f
+    -
+      entity: 32f130a5-02ad-5bb4-b5b5-a022002485fc
+    -
+      entity: 86a836ff-a26f-56a9-88df-75b83e4bcbe7
+    -
+      entity: 11fc9359-cfa8-5f8b-bb29-d041ee1d41d7
+    -
+      entity: 3a1cf8ea-7cf5-59a1-ba49-3d5eabf4c72c
+    -
+      entity: c53e1a1f-cf11-5c69-93fa-a6fdca05a594

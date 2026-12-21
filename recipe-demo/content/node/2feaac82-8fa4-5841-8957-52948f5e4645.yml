@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2feaac82-8fa4-5841-8957-52948f5e4645
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    07712093-bead-538a-8a53-20f7f00b4a91: node
+    8a0a416d-4658-56c5-9b2e-ee78462839b6: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Parking minimums in 14 cities'
+  created:
+    -
+      value: 1796083200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-parking-minimums-in-14-cities
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Parking minimums in 14 cities'
+      options: {  }
+      target_uuid: 07712093-bead-538a-8a53-20f7f00b4a91
+      uri: 'internal:/case-studies/parking-minimums'
+  fw_row_facet:
+    -
+      value: streets
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: '2026'
+  fw_row_label:
+    -
+      value: 'Case study'
+  fw_row_list:
+    -
+      entity: 8a0a416d-4658-56c5-9b2e-ee78462839b6
+  fw_row_text:
+    -
+      value: '<p>How fourteen cities took one line out of their zoning codes.</p>'
+      format: fw_basic

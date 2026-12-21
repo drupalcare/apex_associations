@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 93b08ffb-5c19-5f71-a30a-492938db216a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c9546b2a-a900-58a2-b561-c037812596a2: node
+    a8d9f598-f83b-5e4d-9c26-6b130e8fdbb4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The levy cap that broke three growing cities'
+  created:
+    -
+      value: 1796058000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-levy-cap-that-broke-three-growing-cities
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The levy cap that broke three growing cities'
+      options: {  }
+      target_uuid: c9546b2a-a900-58a2-b561-c037812596a2
+      uri: 'internal:/apex-articles/the-levy-cap'
+  fw_row_facet:
+    -
+      value: infrastructure
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'October 28, 2026'
+  fw_row_label:
+    -
+      value: Infrastructure
+  fw_row_list:
+    -
+      entity: a8d9f598-f83b-5e4d-9c26-6b130e8fdbb4
+  fw_row_text:
+    -
+      value: '<p>What happened when a fixed cap met a decade of growth, and what the cities tried next.</p>'
+      format: fw_basic

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: e959cb13-1630-5b36-a37a-3af7cfc64ed0
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-site-walk-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-site-walk-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15890
+  status:
+    -
+      value: true

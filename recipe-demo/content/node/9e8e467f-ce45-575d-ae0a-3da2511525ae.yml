@@ -1,0 +1,71 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 9e8e467f-ce45-575d-ae0a-3da2511525ae
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2b7d2e2f-2b82-5842-b4c0-6101b8afb804: node
+    bbe619da-af65-5c1a-8d7a-8974c823f732: taxonomy_term
+    165792a4-3b23-591b-87d1-36700a723d30: taxonomy_term
+    d26328b6-f76d-521e-9b25-d1e9e13fef8f: taxonomy_term
+    c1bdcc00-e01f-5a98-b72b-4e706b2cc36d: taxonomy_term
+    32f130a5-02ad-5bb4-b5b5-a022002485fc: taxonomy_term
+    86a836ff-a26f-56a9-88df-75b83e4bcbe7: taxonomy_term
+    3a1cf8ea-7cf5-59a1-ba49-3d5eabf4c72c: taxonomy_term
+    c53e1a1f-cf11-5c69-93fa-a6fdca05a594: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'I had it in writing by Thursday'
+  created:
+    -
+      value: 1795838400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-i-had-it-in-writing-by-thursday
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'I had it in writing by Thursday'
+      options: {  }
+      target_uuid: 2b7d2e2f-2b82-5842-b4c0-6101b8afb804
+      uri: 'internal:/voices/rebecca-osei'
+  fw_row_kicker:
+    -
+      value: 'Rebecca Osei Sample'
+  fw_row_list:
+    -
+      entity: bbe619da-af65-5c1a-8d7a-8974c823f732
+    -
+      entity: 165792a4-3b23-591b-87d1-36700a723d30
+    -
+      entity: d26328b6-f76d-521e-9b25-d1e9e13fef8f
+    -
+      entity: c1bdcc00-e01f-5a98-b72b-4e706b2cc36d
+    -
+      entity: 32f130a5-02ad-5bb4-b5b5-a022002485fc
+    -
+      entity: 86a836ff-a26f-56a9-88df-75b83e4bcbe7
+    -
+      entity: 3a1cf8ea-7cf5-59a1-ba49-3d5eabf4c72c
+    -
+      entity: c53e1a1f-cf11-5c69-93fa-a6fdca05a594

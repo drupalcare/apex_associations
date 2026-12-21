@@ -1,0 +1,42 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ec7bc97e-9d61-54d1-80d4-2745433da287
+  bundle: apex_faq
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Is there a joining fee?'
+  created:
+    -
+      value: 1795874400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-is-there-a-joining-fee
+  path:
+    -
+      langcode: en
+      alias: null
+  apex_faq_answer:
+    -
+      value: '<p>No. You pay your dues and nothing else.</p>'
+      format: fw_basic
+  apex_faq_question:
+    -
+      value: 'Is there a joining fee?'

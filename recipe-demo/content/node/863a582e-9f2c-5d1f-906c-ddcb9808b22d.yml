@@ -1,0 +1,63 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 863a582e-9f2c-5d1f-906c-ddcb9808b22d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    46476e9c-4a9f-51d9-ae7f-9a020cd311a8: file
+    2b45c27f-61d0-5e04-9514-f150ffe58a6e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX Planning Conference 2027'
+  created:
+    -
+      value: 1795975200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-apex-planning-conference-2027-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_facet:
+    -
+      value: conference
+    -
+      value: northgate
+  fw_row_figure:
+    -
+      value: 'Apr 12'
+  fw_row_image:
+    -
+      alt: 'APEX Planning Conference 2027'
+      title: ''
+      width: 1600
+      height: 900
+      entity: 46476e9c-4a9f-51d9-ae7f-9a020cd311a8
+  fw_row_kicker:
+    -
+      value: Conference
+  fw_row_list:
+    -
+      entity: 2b45c27f-61d0-5e04-9514-f150ffe58a6e
+  fw_row_text:
+    -
+      value: '<p><strong>Northgate, April 12 to 15.</strong> Four days of city walks, workshops and division meetings, with an open advice clinic on the last day. <a href="/annual-conference">See the conference</a></p>'
+      format: fw_basic

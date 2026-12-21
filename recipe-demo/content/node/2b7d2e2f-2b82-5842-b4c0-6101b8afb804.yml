@@ -1,0 +1,240 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2b7d2e2f-2b82-5842-b4c0-6101b8afb804
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    11f86cc0-57e9-550f-85ba-886388484742: node
+    152be255-c935-5f81-a2c6-d90b2a816926: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Rebecca Osei (Sample)'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-rebecca-osei
+  path:
+    -
+      alias: /voices/rebecca-osei
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Rebecca Osei, a Principal Planner, on a call to the practice advice line that gave her a written answer within the week. A sample story."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6172f90f-9dbd-51b6-810e-cba319d678dc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h1>I had it in writing by Thursday</h1>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 0871b23b-4742-5a67-ab6f-14c80522628c
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<blockquote><p>I called the advice line on a Tuesday with a report I was being asked to change. I had it in writing by Thursday.</p></blockquote><p><strong>Rebecca Osei</strong> Sample<br>Principal Planner, City of Prairie Gateway<br>Full member, Wide Acre Chapter</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--quote hx-sc-intro-simple-quote'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6ee35e76-8a7d-59e3-a874-2c6ed9e727fd
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-member-rebecca-6bcdae'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 1dc88c29-6337-5698-a0a5-166419b723ce
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The report said what I believed was right and a senior colleague wanted it softened. I did not want to argue from memory, so I rang the advice line and described the case to a planner who had sat in my chair.</p><p>She asked three questions and then sent me a short note: what the code of ethics says, what she would do, and who else I could ask. It was on my desk on Thursday.</p><p>I did not have to change the report. I did have to explain myself, and the note made that easier.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'I had it in writing by Thursday'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5b31a635-9c0e-5548-b6a6-9b885eb9ab35
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>More voices</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All nine'
+              options: {  }
+              target_uuid: 11f86cc0-57e9-550f-85ba-886388484742
+              uri: 'internal:/apex-testimonials'
+          pb_content_link_secondary:
+            -
+              title: 'Why join'
+              options: {  }
+              target_uuid: 152be255-c935-5f81-a2c6-d90b2a816926
+              uri: 'internal:/why-join'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cef75ce9-f792-5b3e-82c7-b7e650627667
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_more_voices_voices_rebecca_osei
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

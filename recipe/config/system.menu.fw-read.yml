@@ -1,0 +1,7 @@
+langcode: en
+status: true
+dependencies: {  }
+id: fw-read
+label: 'Read and take part'
+description: null
+locked: false

@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 49d2e249-8a2c-5954-a43d-f023f4f14b24
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ed1fa109-557b-53ec-90a4-560e09724baa: node
+    f72f5726-d189-509b-88a0-9de4d6113025: taxonomy_term
+    e4c02042-2b78-59ad-965a-7bb0067407ad: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Sarah Lindqvist'
+  created:
+    -
+      value: 1795867200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-sarah-lindqvist
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Sarah Lindqvist'
+      options: {  }
+      target_uuid: ed1fa109-557b-53ec-90a4-560e09724baa
+      uri: 'internal:/people/sarah-lindqvist'
+  fw_row_kicker:
+    -
+      value: 'Director of Membership'
+  fw_row_list:
+    -
+      entity: f72f5726-d189-509b-88a0-9de4d6113025
+    -
+      entity: e4c02042-2b78-59ad-965a-7bb0067407ad

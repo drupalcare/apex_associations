@@ -1,0 +1,411 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2b45e65c-b7a0-594f-9e4a-6546c5160324
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    ed1fa109-557b-53ec-90a4-560e09724baa: node
+    b984d9fa-3579-5e8a-8a32-fef7d2880c4d: taxonomy_term
+    88c66082-cece-5e0a-8e6a-2c88ad19c717: file
+    fda3c258-4969-5e48-9b45-fb2ace467cdb: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Harbor Cities Chapter named Chapter of the Year'
+  created:
+    -
+      value: 1796036400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-harbor-cities-year
+  path:
+    -
+      alias: /news/harbor-cities-chapter-of-the-year
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_author:
+    -
+      entity: ed1fa109-557b-53ec-90a4-560e09724baa
+  apex_body:
+    -
+      value: '<p>The chapter that helped draft HB 412 is honored for its work on the seawall and the people behind it. It is also our first chapter.</p><h2>What the chapter did</h2><p>It walked the whole seawall with the public, stop by stop, so people could see what the wall protects. It helped to draft HB 412, the Housing Abundance Act. And it found a mentor for every new member who asked.</p><h2>How it began</h2><p>Harbor Cities became our first regional chapter in 1963, after a storm took out its seafront. Sixty-three years later the same stretch of water is still its main subject.</p><h2>What members said</h2><p>Members who nominated it said the chapter meets on the first Tuesday and keeps its door open. That is how most of its volunteers started.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: b984d9fa-3579-5e8a-8a32-fef7d2880c4d
+  apex_featured_image:
+    -
+      alt: 'A lighthouse and a seawall beside a small coastal town'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 88c66082-cece-5e0a-8e6a-2c88ad19c717
+  apex_published_date:
+    -
+      value: '2026-10-14T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 33ee1874-9e67-5740-95a4-cc08e0305fcc
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The chapter that helped draft HB 412 is honored for its work on the seawall and the people behind it. It is also our first chapter.</p><p><strong>Chapters</strong></p><p>October 14, 2026</p><p>By Sarah Lindqvist, Director of Membership</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Harbor Cities Chapter named Chapter of the Year'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6cb34bf1-f338-5cd9-8abc-7dd611b270b4
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-harbor-cities-587cf5'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d50eba65-09e9-52da-881e-1d9abd87fba7
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b2ba24be-bc6b-5bb3-9eb4-b3ee5347e07e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Award: Chapter of the Year 2026</li><li>Winner: Harbor Cities Chapter</li><li>First chapter, founded 1963</li><li>Meets on the first Tuesday, 6pm</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The award in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-harbor-cities-year-story-share-and-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: adaa5759-71be-5d04-9565-64655675d6bf
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Harbor%20Cities%20Chapter%20named%20Chapter%20of%20the%20Year">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-harbor-cities-year-story-share-and-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4c005979-0fcd-53a0-9fe7-0cb6ef448193
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/chapters/harbor-cities">Harbor Cities Chapter</a></li><li><a href="/events/site-walks">The seawall site walk</a></li><li><a href="/awards-and-honors">Awards and Honors</a></li></ul><p><a href="/newsroom">More news</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-harbor-cities-year-story-share-and-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9f1d05af-5f9b-5427-bdd0-a9bd3a86e907
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Meet the chapter</h2><p>See what Harbor Cities is doing next.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Harbor Cities Chapter'
+                      options: {  }
+                      target_uuid: fda3c258-4969-5e48-9b45-fb2ace467cdb
+                      uri: 'internal:/chapters/harbor-cities'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-harbor-cities-year-story-share-and-related-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 396f27b8-d9a3-5cb8-bcbe-179bb89d5cc9
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-seawall-walk-3794ba'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-harbor-cities-year-story-share-and-related-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 16c66256-0373-5945-86ab-0a6fce5c3c01
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>What the chapter did</h2><p>It walked the whole seawall with the public, stop by stop, so people could see what the wall protects. It helped to draft HB 412, the Housing Abundance Act. And it found a mentor for every new member who asked.</p><h2>How it began</h2><p>Harbor Cities became our first regional chapter in 1963, after a storm took out its seafront. Sixty-three years later the same stretch of water is still its main subject.</p><h2>What members said</h2><p>Members who nominated it said the chapter meets on the first Tuesday and keeps its door open. That is how most of its volunteers started.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-harbor-cities-year-story-share-and-related-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'The chapter that helped draft HB 412 is honored for its work on the seawall.'
+  field_meta_tags:
+    -
+      value: '{"description":"The chapter that helped draft HB 412 is honored for walking the whole seawall with the public and finding a mentor for every new member.","title":"Harbor Cities Chapter named Chapter of the Year"}'

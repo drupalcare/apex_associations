@@ -1,0 +1,403 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c9546b2a-a900-58a2-b561-c037812596a2
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    90b355dc-00bc-55de-aac9-f31f43027391: file
+    bced36b5-a12c-5c52-a0d6-6d4da3b32cd4: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The levy cap that broke three growing cities'
+  created:
+    -
+      value: 1795770000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-the-levy-cap
+  path:
+    -
+      alias: /apex-articles/the-levy-cap
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>What happened when a fixed cap met a decade of growth, and what the cities tried next.</p><h2>The cap</h2><p>A fixed cap on what a town may levy is easy to explain and easy to defend. It says the same thing in a quiet year and in a year when a new street needs water, sewer and a school.</p><h2>What happened</h2><p>In three growing cities the cap stayed where it was while the towns did not. New streets still needed pipes, and the money for them fell short of the need. The planners in each city were asked to approve growth the budget could not carry.</p><h2>What the cities weighed next</h2><p>The options were the ones every growing town weighs: impact fees, levies, borrowing and waiting. Each shifts the cost to someone else, and each has a price the others do not. The cover story in Plan Review sets them side by side.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A growing town, with the pipes that run under its streets'
+      title: ''
+      width: 1600
+      height: 800
+      entity: 90b355dc-00bc-55de-aac9-f31f43027391
+  apex_published_date:
+    -
+      value: '2026-10-28T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: fdff55e3-56dc-5057-a452-08911308184a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>What happened when a fixed cap met a decade of growth, and what the cities tried next.</p><p><strong>Infrastructure</strong></p><p>October 28, 2026</p><p>By a member planner (Sample)</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'The levy cap that broke three growing cities'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b50235e6-f377-5b8e-9b2f-459f0dc98973
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-growing-town-786667'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 883d60e0-1c4d-5558-99c1-9cf323d50a07
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 073f19c9-6b52-5b97-8b0e-7e9715bcb5ac
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Article: Infrastructure</li><li>Published: October 28, 2026</li><li>About five minutes to read</li><li>A sample article, written for this demo</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The article in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-levy-cap-story-share-and-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 240faba4-b2ae-5a27-b895-3b0949c8fdf4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=The%20levy%20cap%20that%20broke%20three%20growing%20cities">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-levy-cap-story-share-and-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 191c2198-7c4f-5318-9579-736c26e815c8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/plan-review/who-pays-for-infrastructure">Who Pays for Infrastructure?</a></li><li><a href="/apex-articles">Articles</a></li><li><a href="/resource-library">Resource Library</a></li></ul><p><a href="/newsroom">More news</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-levy-cap-story-share-and-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 57696792-da60-585d-b698-71e4847a5955
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Read the cover story</h2><p>Plan Review asks who should pay for the pipes under a growing town.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Who Pays for Infrastructure?'
+                      options: {  }
+                      target_uuid: bced36b5-a12c-5c52-a0d6-6d4da3b32cd4
+                      uri: 'internal:/plan-review/who-pays-for-infrastructure'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-levy-cap-story-share-and-related-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 25d164d2-1819-57b8-88f0-8e10a6e66813
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-report-pages-a2bc39'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-levy-cap-story-share-and-related-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8a4ab241-f58c-5e4d-984f-fc69b56d9242
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>The cap</h2><p>A fixed cap on what a town may levy is easy to explain and easy to defend. It says the same thing in a quiet year and in a year when a new street needs water, sewer and a school.</p><h2>What happened</h2><p>In three growing cities the cap stayed where it was while the towns did not. New streets still needed pipes, and the money for them fell short of the need. The planners in each city were asked to approve growth the budget could not carry.</p><h2>What the cities weighed next</h2><p>The options were the ones every growing town weighs: impact fees, levies, borrowing and waiting. Each shifts the cost to someone else, and each has a price the others do not. The cover story in Plan Review sets them side by side.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-the-levy-cap-story-share-and-related-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'What happened when a fixed cap met a decade of growth, and what the cities tried next.'
+  field_meta_tags:
+    -
+      value: '{"description":"What happened when a fixed cap on what a town may levy met a decade of growth, and what the cities weighed next. A sample article."}'

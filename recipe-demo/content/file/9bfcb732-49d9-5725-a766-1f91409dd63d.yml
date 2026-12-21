@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 9bfcb732-49d9-5725-a766-1f91409dd63d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-harbor-cities-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-harbor-cities-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14131
+  status:
+    -
+      value: true

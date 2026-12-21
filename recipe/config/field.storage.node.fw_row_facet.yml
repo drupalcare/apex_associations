@@ -1,0 +1,98 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - node
+    - options
+id: node.fw_row_facet
+field_name: fw_row_facet
+entity_type: node
+type: list_string
+settings:
+  allowed_values:
+    -
+      value: advocacy
+      label: Advocacy
+    -
+      value: chapters
+      label: Chapters
+    -
+      value: governance
+      label: Governance
+    -
+      value: guidance
+      label: Guidance
+    -
+      value: member-services
+      label: 'Member services'
+    -
+      value: research
+      label: Research
+    -
+      value: '2026'
+      label: '2026'
+    -
+      value: housing
+      label: Housing
+    -
+      value: streets
+      label: Streets
+    -
+      value: water
+      label: Water
+    -
+      value: the-profession
+      label: 'The profession'
+    -
+      value: '2027'
+      label: '2027'
+    -
+      value: conference
+      label: Conference
+    -
+      value: advice-clinic
+      label: 'Advice clinic'
+    -
+      value: site-walk
+      label: 'Site walk'
+    -
+      value: webinar
+      label: Webinar
+    -
+      value: chapter-meeting
+      label: 'Chapter meeting'
+    -
+      value: infrastructure
+      label: Infrastructure
+    -
+      value: urban-design
+      label: 'Urban Design'
+    -
+      value: water-and-coasts
+      label: 'Water and Coasts'
+    -
+      value: planner
+      label: Planner
+    -
+      value: senior-planner
+      label: 'Senior planner'
+    -
+      value: student-placement
+      label: 'Student placement'
+    -
+      value: harbor-cities
+      label: 'Harbor Cities'
+    -
+      value: northgate
+      label: Northgate
+    -
+      value: riverbend
+      label: Riverbend
+  allowed_values_function: ''
+module: options
+locked: false
+cardinality: -1
+translatable: true
+indexes: {  }
+persist_with_no_fields: false
+custom_storage: false

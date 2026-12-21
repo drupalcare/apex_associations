@@ -1,0 +1,464 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b370a6bc-8757-5c08-b1d7-e3814346c0c4
+  bundle: apex_location
+  default_langcode: en
+  depends:
+    4fc70ea8-37ce-5400-9b98-aec687bd8f3d: file
+    7b3ab3e5-2ba5-502b-b60f-ed396c374b29: node
+    0b855a70-b895-5531-9831-ae62fb0f593c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Northgate Chapter'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-northgate
+  path:
+    -
+      alias: /chapters/northgate
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Tall buildings and a tram line around the statehouse dome'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 4fc70ea8-37ce-5400-9b98-aec687bd8f3d
+  apex_location_address_street:
+    -
+      value: 'In the hall, 118 Founders Street, Northgate'
+  apex_location_email:
+    -
+      value: northgate@apexassociations.example
+  apex_location_phone:
+    -
+      value: 555-0172
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 82372e4c-b830-5a4b-bd54-6be3b0fbaddb
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 82e29ee2-8868-5dd6-b5e8-2e8db5d5ccf1
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The chapter that meets in our hall on Founders Street. Planners who work near the statehouse meet here, and many bring the first draft of a bill to read aloud.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_associations:associations-region-capital-85efe3'
+                  pb_content_title:
+                    -
+                      value: 'Northgate Chapter'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-northgate-chapter-head-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 12ad5011-3a0e-54a6-96dc-e26dcf46189b
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The Capital</p><p><a href="/apex-locations">See all chapters</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Region
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-northgate-chapter-head-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e5217349-d421-5cf6-8be3-fd408958bbec
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>2,600 members in twelve towns around the statehouse</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Members
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-northgate-chapter-head-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a02096d3-9713-57bd-8412-1f3a3a38c860
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Hosts the 2027 conference</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'In the news'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-northgate-chapter-head-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ec97a823-3db7-5e72-a2af-69f3f36b5ace
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Find us</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c2764619-212e-58a4-897a-b8652df569bb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<dl><dt>Officers</dt><dd>Hana Mori, chair, and Martin Vale, treasurer (sample members)</dd><dt>Meets</dt><dd>Second Thursday of the month, 6pm</dd><dt>Address</dt><dd>In the hall, 118 Founders Street, Northgate</dd><dt>Phone</dt><dd>555-0172</dd><dt>Email</dt><dd>northgate@apexassociations.example</dd></dl>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: Contact
+              options: {  }
+              target_uuid: 7b3ab3e5-2ba5-502b-b60f-ed396c374b29
+              uri: 'internal:/contact'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b5d4b8fd-517c-580b-a8c1-5721fbad39ed
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Coming up</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All events'
+              options: {  }
+              target_uuid: 0b855a70-b895-5531-9831-ae62fb0f593c
+              uri: 'internal:/events-calendar'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 110e726f-d5d2-5218-8624-f468defbaa94
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_chapter_events
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5e8fd424-1c60-565e-825b-f3da91b5e356
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Write to the chapter</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: be3ed98a-4c41-5c77-9b13-800c945e634a
+          bundle: webform_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_webform:
+            -
+              target_id: fw_chapter
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-form pb-sl-form--panel hx-sc-form-panel'
+  apex_summary:
+    -
+      value: 'The chapter that meets in our hall on Founders Street. Planners who work near the statehouse meet here, and many bring the first draft of a bill to read aloud.'
+  field_meta_tags:
+    -
+      value: '{"description":"The Northgate Chapter, which meets in our hall on Founders Street, with meetings, events and the 2027 conference in town."}'

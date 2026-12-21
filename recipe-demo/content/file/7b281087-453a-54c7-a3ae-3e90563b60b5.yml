@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 7b281087-453a-54c7-a3ae-3e90563b60b5
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-cover-ordinance-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-cover-ordinance-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15203
+  status:
+    -
+      value: true

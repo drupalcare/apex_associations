@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c7d0d2eb-7f2b-5121-b9ee-8378efd7f72d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-boardroom-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-boardroom-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14799
+  status:
+    -
+      value: true

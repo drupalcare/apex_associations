@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 04f0a038-9f2b-5f5a-9e71-43b1dc6f3e34
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-staff-amara-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-staff-amara-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 26278
+  status:
+    -
+      value: true

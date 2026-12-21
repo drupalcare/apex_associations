@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1dbd3421-5f18-5571-bbaa-f4fbdca53d67
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ae08ed8c-466b-55f6-a3db-f57e10bc0335: node
+    f64ca3c8-8361-5b03-89a8-c378a4e27c8f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX Planning Conference 2027'
+  created:
+    -
+      value: 1796000400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-apex-planning-conference-2027-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'APEX Planning Conference 2027'
+      options: {  }
+      target_uuid: ae08ed8c-466b-55f6-a3db-f57e10bc0335
+      uri: 'internal:/annual-conference'
+  fw_row_kicker:
+    -
+      value: 'April 12 to 15, 2027, Northgate'
+  fw_row_list:
+    -
+      entity: f64ca3c8-8361-5b03-89a8-c378a4e27c8f

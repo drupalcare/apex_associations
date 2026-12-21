@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: fc351b3e-dc44-58f9-8cff-217e21a0ee1a
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-ordinance-draft-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-ordinance-draft-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16248
+  status:
+    -
+      value: true

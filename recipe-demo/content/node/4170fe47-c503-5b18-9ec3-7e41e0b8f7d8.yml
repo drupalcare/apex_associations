@@ -1,0 +1,709 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 4170fe47-c503-5b18-9ec3-7e41e0b8f7d8
+  bundle: apex_resource
+  default_langcode: en
+  depends:
+    a8421405-359d-5696-b4ab-32acb32a379a: taxonomy_term
+    4ec0bec3-01d0-55ea-9151-72a51c3a64ce: file
+    07712093-bead-538a-8a53-20f7f00b4a91: node
+    ed34ad63-416d-54a3-bedb-752069988d02: node
+    2d6cb4f0-90cd-5e32-9954-5b1321996286: node
+    7b6511f5-8868-562c-8056-f1f1ca49d8e7: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Parking Reform Toolkit'
+  created:
+    -
+      value: 1796122800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-parking-toolkit
+  path:
+    -
+      alias: /resources/parking-reform-toolkit
+      langcode: en
+  apex_category:
+    -
+      entity: a8421405-359d-5696-b4ab-32acb32a379a
+  apex_featured_image:
+    -
+      alt: 'Homes over shops on a street where a parking lot used to be'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 4ec0bec3-01d0-55ea-9151-72a51c3a64ce
+  apex_published_date:
+    -
+      value: '2026-06-24T17:00:00'
+  apex_resource_type:
+    -
+      value: toolkit
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: be660b76-c720-5ba1-a144-caa82ceb525c
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 70fb9225-e3b9-5fea-a0bf-85aa9c384796
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-toolkit-covers-6ec799'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parking-toolkit-resource-head-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a628f48a-80c8-5138-a033-eb6fcce4b3a0
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Toolkit</p><h1>Parking Reform Toolkit</h1><p>June 24, 2026. Free to everyone.</p><p>Everything you need to bring a parking change to your own council: slides, a notice, a sample report and answers.</p><p>This is a demo, so there is no file behind the button.</p>'
+                      format: fw_full
+                  pb_content_link:
+                    -
+                      title: 'Download (demo)'
+                      options: {  }
+                      target_uuid: 4170fe47-c503-5b18-9ec3-7e41e0b8f7d8
+                      uri: 'internal:/resources/parking-reform-toolkit'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parking-toolkit-resource-head-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 148a7e5c-6a57-5116-9d6b-45ae68300d00
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Five parts</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'What is inside'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e652791c-0b61-5854-acc1-d4b310b8a46d
+          bundle: accordion_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_accordion_section:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ed8b69ef-2195-5271-81ed-ccf277281b10
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: d1699956-ab86-5c1a-8615-cfb409528202
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A short deck for the council, with the figures from fourteen cities.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parking-toolkit-what-is-inside-2-i1-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '1. The slides'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: faaa3541-fde3-5934-934d-fa82be44bb59
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: cfb2e238-2ad3-56be-9f3b-4589789d7efe
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Wording that says what is changing and what is not.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parking-toolkit-what-is-inside-2-i2-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '2. The public notice'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 322605d7-34d8-57dc-bd45-623208833e69
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 7d14b887-fcc7-502c-ba18-a21b67deb18a
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>A report you can adapt, with each finding next to its evidence.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parking-toolkit-what-is-inside-2-i3-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '3. A sample staff report'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 08cd9cc7-41c6-5c7d-b51a-33f448365b84
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 75de5a41-50aa-5787-b609-9c3605a2a460
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>Plain answers to what happens to the street, the shops and the school run.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parking-toolkit-what-is-inside-2-i4-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '4. Questions neighbors ask'
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 53cc779d-2eb4-56f3-af96-670c6be60742
+                  bundle: accordion_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_accordion_body:
+                    -
+                      entity:
+                        _meta:
+                          version: '1.0'
+                          entity_type: paragraph
+                          uuid: 2e746333-3ca6-5468-86b3-545ed4f87b88
+                          bundle: simple_bundle
+                          default_langcode: en
+                        default:
+                          status:
+                            -
+                              value: true
+                          behavior_settings:
+                            -
+                              value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
+                          pb_content_body:
+                            -
+                              value: '<p>What to track in the first year, and how to report it back.</p>'
+                              format: fw_basic
+                          pb_display_bg_opacity:
+                            -
+                              value: 100
+                          pb_display_css_classes:
+                            -
+                              value: hx-it-content-page-parking-toolkit-what-is-inside-2-i5-i1
+                  pb_content_accordion_title:
+                    -
+                      value: '5. After the vote'
+          pb_display_accor_animated:
+            -
+              value: pb__animate_opacity
+          pb_display_accor_indicator:
+            -
+              value: true
+          pb_display_accor_open_first:
+            -
+              value: true
+          pb_display_accor_show_expand:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-accordion pb-sl-accordion--timeline hx-sc-faq-accordion-timeline'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 4e15ac89-b3a7-59cb-802c-fed18c6cf71c
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-parking-homes-d4727a'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9bb62fbd-81f2-5dfc-bbd4-4917487376ed
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Read next</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d8930785-8ad5-5fd9-a5b7-4559c2458543
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--quick hx-sc-links-link-quick-links'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 720b7602-a233-5476-acbc-4ecce1c0ca53
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Parking minimums in 14 cities'
+                      options: {  }
+                      target_uuid: 07712093-bead-538a-8a53-20f7f00b4a91
+                      uri: 'internal:/case-studies/parking-minimums'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parking-toolkit-related-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2f3864f9-1199-55b2-9c02-1b0d31086e29
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Parking minimums are gone in 14 cities'
+                      options: {  }
+                      target_uuid: ed34ad63-416d-54a3-bedb-752069988d02
+                      uri: 'internal:/campaigns/parking-minimums'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parking-toolkit-related-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e6c518a7-4742-572c-94af-d082ccfc482b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Guide to Running a Public Meeting'
+                      options: {  }
+                      target_uuid: 2d6cb4f0-90cd-5e32-9954-5b1321996286
+                      uri: 'internal:/resources/public-meeting-guide'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parking-toolkit-related-2-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 885ba303-b7bb-5161-a4b5-0203e79a4c5f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Resource library'
+                      options: {  }
+                      target_uuid: 7b6511f5-8868-562c-8056-f1f1ca49d8e7
+                      uri: 'internal:/resource-library'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-parking-toolkit-related-2-i4
+  apex_summary:
+    -
+      value: 'Slides, a public notice, a sample staff report and plain answers to the questions neighbors ask at the hearing. Free to everyone'
+  field_meta_tags:
+    -
+      value: '{"description":"Slides, a public notice, a sample staff report and plain answers to the questions neighbors ask at the hearing. Free to everyone."}'

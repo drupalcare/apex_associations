@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 843ee0b4-1d15-51c4-9626-09a398dabe99
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    db80f27a-94d5-5469-9c81-1b9286ae9449: node
+    a8d9f598-f83b-5e4d-9c26-6b130e8fdbb4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'The 500-year flood standard'
+  created:
+    -
+      value: 1796050800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-the-500-year-flood-standard
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'The 500-year flood standard'
+      options: {  }
+      target_uuid: db80f27a-94d5-5469-9c81-1b9286ae9449
+      uri: 'internal:/case-studies/flood-standard'
+  fw_row_facet:
+    -
+      value: water-and-coasts
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'August 19, 2026'
+  fw_row_label:
+    -
+      value: 'Water and Coasts'
+  fw_row_list:
+    -
+      entity: a8d9f598-f83b-5e4d-9c26-6b130e8fdbb4
+  fw_row_text:
+    -
+      value: '<p>How coastal planners moved from the last flood to the next one.</p>'
+      format: fw_basic

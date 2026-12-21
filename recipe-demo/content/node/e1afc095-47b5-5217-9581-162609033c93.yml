@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e1afc095-47b5-5217-9581-162609033c93
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    0f0e89bb-9620-58f7-843c-e50d94ef5bb2: file
+    2b45c27f-61d0-5e04-9514-f150ffe58a6e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Webinar: Reading a Flood Map'
+  created:
+    -
+      value: 1795986000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-webinar-reading-a-flood-map-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_facet:
+    -
+      value: webinar
+  fw_row_figure:
+    -
+      value: 'Feb 24'
+  fw_row_image:
+    -
+      alt: 'Webinar: Reading a Flood Map'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 0f0e89bb-9620-58f7-843c-e50d94ef5bb2
+  fw_row_kicker:
+    -
+      value: Webinar
+  fw_row_list:
+    -
+      entity: 2b45c27f-61d0-5e04-9514-f150ffe58a6e
+  fw_row_text:
+    -
+      value: '<p><strong>Online, 12 noon.</strong> What the lines on a flood map mean, what they leave out, and how to explain both at a public meeting. <a href="/apex-events">See all events</a></p>'
+      format: fw_basic

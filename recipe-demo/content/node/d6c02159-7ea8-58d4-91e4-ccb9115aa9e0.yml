@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d6c02159-7ea8-58d4-91e4-ccb9115aa9e0
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ec836ef5-bd3f-554e-81da-2fa6129b304f: node
+    a8d9f598-f83b-5e4d-9c26-6b130e8fdbb4: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'A field guide to design review panels'
+  created:
+    -
+      value: 1796054400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-a-guide-to-design-review-panels
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'A field guide to design review panels'
+      options: {  }
+      target_uuid: ec836ef5-bd3f-554e-81da-2fa6129b304f
+      uri: 'internal:/apex-articles/design-review-panels'
+  fw_row_facet:
+    -
+      value: urban-design
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'September 30, 2026'
+  fw_row_label:
+    -
+      value: 'Urban Design'
+  fw_row_list:
+    -
+      entity: a8d9f598-f83b-5e4d-9c26-6b130e8fdbb4
+  fw_row_text:
+    -
+      value: '<p>Who sits on one, what they look for and how to bring a drawing they can read.</p>'
+      format: fw_basic

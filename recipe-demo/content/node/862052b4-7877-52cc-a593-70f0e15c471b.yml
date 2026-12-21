@@ -1,0 +1,306 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 862052b4-7877-52cc-a593-70f0e15c471b
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    16c39644-9887-5301-bcf9-66498f10f787: node
+    db80f27a-94d5-5469-9c81-1b9286ae9449: node
+    07712093-bead-538a-8a53-20f7f00b4a91: node
+    7b3ab3e5-2ba5-502b-b60f-ed396c374b29: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Case Studies'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-listing-cards
+  path:
+    -
+      alias: /apex-case-studies
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Three pieces of work told from the first complaint to the final vote: housing near transit, flood standards and parking minimums."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 135f24d5-e837-5782-90a0-0ca6f029fffb
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Advocacy and Policy</p><h1>Case Studies</h1><p>Three pieces of work, told from the first complaint to the final vote. Each one names the problem, shows what our members did about it and says plainly what changed. Borrow the method, the wording or the argument for your own city.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 95cd8bc5-93e8-5cea-9db8-5ca3137298ad
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>3 case studies</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Our work, case by case'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: dd0a6dd2-9589-57b6-a745-0c1bae9368c0
+          bundle: grid_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_grid_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5e55fa21-9d8c-58e4-8da6-53925744ab39
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/case-studies/hb-412-transit">HB 412 and homes near transit</a></h3><p>How a chapter and its members wrote a housing bill, kept their amendment through committee and tied new homes to frequent transit.</p><p><code>Housing</code></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 16c39644-9887-5301-bcf9-66498f10f787
+                      uri: 'internal:/case-studies/hb-412-transit'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-transit-a6ef57'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-cards-cards-cases-2-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 40147047-2787-5507-ad43-d17a2a213d91
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/case-studies/flood-standard">The 500-year flood standard</a></h3><p>How coastal planners moved from the last flood to the next one, and what Practice Note 12 now tells every member.</p><p><code>Water</code></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: db80f27a-94d5-5469-9c81-1b9286ae9449
+                      uri: 'internal:/case-studies/flood-standard'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-flood-wall-957899'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-cards-cards-cases-2-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4d13c68c-d4d3-5d31-8d5f-83275e63f91e
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h3><a href="/case-studies/parking-minimums">Parking minimums in 14 cities</a></h3><p>How fourteen cities took one line out of their zoning codes, and how the toolkit carried them through the public hearing.</p><p><code>Streets</code></p>'
+                      format: fw_basic
+                  pb_content_image_link:
+                    -
+                      title: null
+                      options: {  }
+                      target_uuid: 07712093-bead-538a-8a53-20f7f00b4a91
+                      uri: 'internal:/case-studies/parking-minimums'
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-parking-homes-d4727a'
+                  pb_content_title_position:
+                    -
+                      value: below
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-listing-cards-cards-cases-2-i3
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-grid pb-sl-grid--media-cards hx-sc-features-grid-media-cards'
+          pb_display_grid_breakpoints:
+            -
+              value: pb__992
+          pb_display_grid_columns:
+            -
+              value: 3
+          pb_display_grid_gap:
+            -
+              value: 16
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 077ca03d-008f-5084-9e71-93fce0e48868
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us what your city is facing. We can point you to a chapter that has been there.</p>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'Contact us'
+              options: {  }
+              target_uuid: 7b3ab3e5-2ba5-502b-b60f-ed396c374b29
+              uri: 'internal:/contact'
+          pb_content_title:
+            -
+              value: 'Working on something similar?'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-pattern pb-pattern--simple-action-band hx-sc-prose-simple-action-band'
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

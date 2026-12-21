@@ -1,0 +1,49 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 1420d1df-9784-5d34-bcd9-a5e39669e460
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f72f5726-d189-509b-88a0-9de4d6113025: taxonomy_term
+    e4c02042-2b78-59ad-965a-7bb0067407ad: taxonomy_term
+    d6436ab4-d099-5be7-83ab-0673c9d9cca1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Imran Sheikh'
+  created:
+    -
+      value: 1795863600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-imran-sheikh
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_kicker:
+    -
+      value: 'Practice Advice Manager'
+  fw_row_list:
+    -
+      entity: f72f5726-d189-509b-88a0-9de4d6113025
+    -
+      entity: e4c02042-2b78-59ad-965a-7bb0067407ad
+    -
+      entity: d6436ab4-d099-5be7-83ab-0673c9d9cca1

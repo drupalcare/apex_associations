@@ -1,0 +1,407 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 687cacdf-025f-5033-bb83-9db8d1d3c1ff
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    0cff8275-86ec-5b1d-9953-a064c19997c8: taxonomy_term
+    6ed0ac72-a66e-5835-9e87-5ab84ad23c42: file
+    c67ae745-d7a8-5cce-be82-b1fa69b38c51: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Planner vacancies reach a nine-year high, our 2026 survey finds'
+  created:
+    -
+      value: 1796032800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-vacancies-high
+  path:
+    -
+      alias: /news/vacancies-nine-year-high
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>More planning desks are empty than at any time since 2017. Our State of the Profession survey asked who is leaving, who is hiring and what would keep them.</p><h2>What the survey found</h2><p>Towns are advertising planning jobs and not filling them. Small towns feel it most, where one empty desk is the whole department. Members told us the work is not the problem. It is the pay, the hours of public meetings and the feeling of working alone.</p><h2>What seems to help</h2><p>Planners in towns with a chapter close by said they stayed longer. So did those with a mentor in their first year. Neither costs much, and both are things a chapter already does.</p><h2>What happens next</h2><p>The full tables go to members. A free summary is open to everyone. We will use both when we speak for planners at the statehouse.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 0cff8275-86ec-5b1d-9953-a064c19997c8
+  apex_featured_image:
+    -
+      alt: 'A planner standing in an office full of empty desks'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 6ed0ac72-a66e-5835-9e87-5ab84ad23c42
+  apex_published_date:
+    -
+      value: '2026-09-09T17:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3dbafb39-f07c-53cd-bdb9-3f1ff235e6a8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>More planning desks are empty than at any time since 2017. Our State of the Profession survey asked who is leaving, who is hiring and what would keep them.</p><p><strong>Research</strong></p><p>September 9, 2026</p><p>By Leila Nasser, Editor, Plan Review</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Planner vacancies reach a nine-year high, our 2026 survey finds'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e5c9f063-4fe2-5f2c-a54b-39450d73eb67
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-empty-desks-81df61'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 07537094-53f2-563d-80e6-1a14f0fdaa79
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: ba2d8661-43d9-5813-a80d-286f46473786
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Survey: State of the Profession 2026</li><li>Published: September 9, 2026</li><li>Finding: vacancies at a nine-year high</li><li>Summary free, full tables for members</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The survey in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-vacancies-high-story-share-and-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4c274fe1-2852-5a27-a645-084e566f5c84
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Planner%20vacancies%20reach%20a%20nine-year%20high%2C%20our%202026%20survey%20finds">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-vacancies-high-story-share-and-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 079ab02c-a8aa-581f-aac0-019d5868d235
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/resources/state-of-the-profession-2026">State of the Profession Survey 2026</a></li><li><a href="/job-board">Job Board</a></li><li><a href="/chapters-and-regions">Chapters</a></li></ul><p><a href="/newsroom">More news</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-vacancies-high-story-share-and-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5ed9f0ff-4bd1-5e2f-87b8-9bafc7a996a5
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Looking for a post?</h2><p>The Job Board lists planning jobs, newest first.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the Job Board'
+                      options: {  }
+                      target_uuid: c67ae745-d7a8-5cce-be82-b1fa69b38c51
+                      uri: 'internal:/job-board'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-vacancies-high-story-share-and-related-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9933b4e6-05bf-56e0-a6e6-4e94545810ba
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-benefit-career-c4e682'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-vacancies-high-story-share-and-related-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dba58e03-315e-5c16-a33f-705a48691021
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>What the survey found</h2><p>Towns are advertising planning jobs and not filling them. Small towns feel it most, where one empty desk is the whole department. Members told us the work is not the problem. It is the pay, the hours of public meetings and the feeling of working alone.</p><h2>What seems to help</h2><p>Planners in towns with a chapter close by said they stayed longer. So did those with a mentor in their first year. Neither costs much, and both are things a chapter already does.</p><h2>What happens next</h2><p>The full tables go to members. A free summary is open to everyone. We will use both when we speak for planners at the statehouse.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-vacancies-high-story-share-and-related-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'More planning desks are empty than at any time since 2017.'
+  field_meta_tags:
+    -
+      value: '{"description":"More planning desks are empty than at any time since 2017. Our 2026 survey shows where the gaps are and what helps fill them.","title":"Planner vacancies reach a nine-year high, our 2026 survey finds"}'

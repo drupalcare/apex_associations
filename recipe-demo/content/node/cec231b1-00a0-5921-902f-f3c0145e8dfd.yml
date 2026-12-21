@@ -1,0 +1,424 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: cec231b1-00a0-5921-902f-f3c0145e8dfd
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    ed1fa109-557b-53ec-90a4-560e09724baa: node
+    6fe37a2e-d1a7-5e37-89e3-d532bfb65b5b: taxonomy_term
+    ec0d4e1b-db7a-58e0-99d0-e4a5114e0bac: file
+    c67ae745-d7a8-5cce-be82-b1fa69b38c51: node
+    3e3c1bc1-9776-5f2e-88e2-f513f17463b5: taxonomy_term
+    c97b80fe-4571-5a10-b8ff-3a2cbf3779c3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Student placement, Northgate'
+  created:
+    -
+      value: 1796014800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-student-northgate
+  path:
+    -
+      alias: /job-board/student-placement-northgate
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_author:
+    -
+      entity: ed1fa109-557b-53ec-90a4-560e09724baa
+  apex_body:
+    -
+      value: '<p>Three months beside the staff in the hall, for planning students. This is a demo listing.</p><h2>The post</h2><p>The association offers a placement for planning students in the hall at 118 Founders Street, Northgate. It lasts three months.</p><h2>The work</h2><p>You would work beside the staff in the hall, where everyone answers the phone, and see how a professional association runs from the inside.</p><h2>How to apply</h2><p>This is a demo: no employer, job or closing date here is real, so there is no form to send.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: 6fe37a2e-d1a7-5e37-89e3-d532bfb65b5b
+  apex_featured_image:
+    -
+      alt: 'A student at a desk with a paper and a pencil'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: ec0d4e1b-db7a-58e0-99d0-e4a5114e0bac
+  apex_published_date:
+    -
+      value: '2026-11-03T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9630b7d3-1ba1-5aec-9c9c-f2aa76ae8f70
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Three months beside the staff in the hall, for planning students. This is a demo listing.</p><p><strong>Job</strong></p><p>November 3, 2026</p><p>By Sarah Lindqvist, Director of Membership</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Student placement, Northgate'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b1ecd32e-d301-5f4a-b11d-0ac2ea999977
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-grade-student-a710eb'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7458ec8c-3062-5edb-8820-56fd108ff07d
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b01d520f-b03b-55ef-b365-e55aeb4845e8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Host: the association, in the hall in Northgate</li><li>Length: three months</li><li>For: planning students</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The post in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-student-northgate-story-share-and-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 107a2c57-0864-574d-82f4-fd0216c623b8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Student%20placement%2C%20Northgate">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-student-northgate-story-share-and-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e73e8447-13be-56b8-bf61-8691333798a8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/job-board">Job Board</a></li><li><a href="/careers-at-the-association">Careers at the Association</a></li><li><a href="/contact">Contact</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-student-northgate-story-share-and-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bf759ace-e34b-53cd-a29d-bb68321e3d4c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Looking for more posts?</h2><p>The Job Board lists planning jobs, newest first.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the Job Board'
+                      options: {  }
+                      target_uuid: c67ae745-d7a8-5cce-be82-b1fa69b38c51
+                      uri: 'internal:/job-board'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-student-northgate-story-share-and-related-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c48213cb-2e1c-56b3-8424-02eee276a396
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-benefit-career-c4e682'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-student-northgate-story-share-and-related-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: baeed2f2-b774-5bd1-b46f-962cc9fc6944
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>The post</h2><p>The association offers a placement for planning students in the hall at 118 Founders Street, Northgate. It lasts three months.</p><h2>The work</h2><p>You would work beside the staff in the hall, where everyone answers the phone, and see how a professional association runs from the inside.</p><h2>How to apply</h2><p>This is a demo: no employer, job or closing date here is real, so there is no form to send.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'More jobs'
+                      options: {  }
+                      target_uuid: c67ae745-d7a8-5cce-be82-b1fa69b38c51
+                      uri: 'internal:/job-board'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-student-northgate-story-share-and-related-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'Three months beside the staff in the hall, for planning students.'
+  apex_tags:
+    -
+      entity: 3e3c1bc1-9776-5f2e-88e2-f513f17463b5
+    -
+      entity: c97b80fe-4571-5a10-b8ff-3a2cbf3779c3
+  field_meta_tags:
+    -
+      value: '{"description":"A three-month placement for planning students beside the association staff in the hall in Northgate. A demo listing."}'

@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a45e888f-8842-5801-b845-98903e46cd3a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    c8edb133-58ef-56af-8bbf-647ea8fd647a: node
+    87b9dfe2-347c-58b0-b2b3-06756c807f18: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Estuary flood defense site walk'
+  created:
+    -
+      value: 1795946400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-estuary-flood-defense-site-walk-4
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Estuary flood defense site walk'
+      options: {  }
+      target_uuid: c8edb133-58ef-56af-8bbf-647ea8fd647a
+      uri: 'internal:/events/site-walks'
+  fw_row_kicker:
+    -
+      value: 'Jan 13'
+  fw_row_label:
+    -
+      value: 'Harbor Cities seawall, 10am'
+  fw_row_list:
+    -
+      entity: 87b9dfe2-347c-58b0-b2b3-06756c807f18

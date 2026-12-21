@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: c6446f39-35b2-53a9-98db-6ade5203a716
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-region-prairie-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-region-prairie-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 23286
+  status:
+    -
+      value: true

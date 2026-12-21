@@ -1,0 +1,2569 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 82e3eea6-5803-50f2-bcdd-98ad372194fe
+  bundle: pb_content
+  default_langcode: en
+  depends:
+    152be255-c935-5f81-a2c6-d90b2a816926: node
+    504afffa-9329-57a6-a430-ccad1a528f6f: node
+    3c44043f-c90d-56d0-8f8b-6f7e9fafcb3c: node
+    7dea16fd-cf19-517c-853d-5cf50eb1c426: node
+    36674ea5-8f4e-56c0-a984-0788e6259c21: node
+    abe047a6-ce5f-5b37-8d99-380aa0f21233: node
+    3b2975f4-caa8-5bad-929b-dd19e07cec34: node
+    11f86cc0-57e9-550f-85ba-886388484742: node
+    932f0932-c12e-55cb-8bd7-52054ef96df2: node
+    313b01d2-995e-50ba-8c44-fed3dbeb2f9f: node
+    29fbc154-2c56-52a0-aa56-f14e6aafb46b: node
+    2ea637d9-65c4-5220-a07f-8d7dbffe4dec: node
+    e6ec2562-c100-5af6-be1a-11c39810b698: node
+    1f0053fa-7ec8-5bc2-9247-7845a0a2fa9d: node
+    2b7d2e2f-2b82-5842-b4c0-6101b8afb804: node
+    94eb9e79-0abd-515e-9bc0-97b779978279: node
+    681eb194-e45f-51b0-b36a-f69d62c6ca3b: node
+    cdd8ac5a-c95d-5152-80ac-fdc3ba39dbd8: node
+    6b237eb0-ea21-561c-adac-441c25d24287: node
+    74d684d9-72a2-5b1a-b23f-ce3c163ddadf: node
+    fda3c258-4969-5e48-9b45-fb2ace467cdb: node
+    b370a6bc-8757-5c08-b1d7-e3814346c0c4: node
+    8335632e-5f40-5334-94bf-3e0412bffb07: node
+    37c14729-10c7-52f8-a436-610979511d01: node
+    451c646e-0f2c-58e9-851e-04e0a837447e: node
+    37966b61-442f-5675-8a29-262b26a57acf: node
+    6ac25bf0-e9d1-5fb0-9dbf-9cd063630862: node
+    862052b4-7877-52cc-a593-70f0e15c471b: node
+    16c39644-9887-5301-bcf9-66498f10f787: node
+    db80f27a-94d5-5469-9c81-1b9286ae9449: node
+    07712093-bead-538a-8a53-20f7f00b4a91: node
+    ed34ad63-416d-54a3-bedb-752069988d02: node
+    d0f3ad2e-7900-5dd7-bdd7-5aa2d3d38fef: node
+    a8c63225-dfac-547b-823d-3692ed66cc52: node
+    7b6511f5-8868-562c-8056-f1f1ca49d8e7: node
+    3938ce2b-dcf4-5a40-a452-84fffd464bb3: node
+    ce4d4311-2405-5e06-aa28-8edc56a48c2c: node
+    a4bbae21-b0b9-597c-90fd-aa7b985b4551: node
+    30eef976-aba1-5eb0-bd54-4e5223c54bd3: node
+    4170fe47-c503-5b18-9ec3-7e41e0b8f7d8: node
+    2d6cb4f0-90cd-5e32-9954-5b1321996286: node
+    399a7987-80c8-5466-9bc8-96b5fca2b837: node
+    37b1e325-ac21-558a-96c3-c22acc290ff3: node
+    0b855a70-b895-5531-9831-ae62fb0f593c: node
+    ae08ed8c-466b-55f6-a3db-f57e10bc0335: node
+    c0007618-3530-56b5-ac42-3f5346a7a9fd: node
+    202a5975-0662-5c0a-b889-72ec637b342e: node
+    c8edb133-58ef-56af-8bbf-647ea8fd647a: node
+    73ac99d1-2a29-5750-874f-d74a857135c9: node
+    1a82e18c-065c-5a4d-880e-0c834795749e: node
+    8643cb21-cfaa-5818-92d6-efdd1ada4936: node
+    f0c893dc-b145-5163-aec3-3ac4fd9c6481: node
+    f087a9b8-cd76-52e8-a023-dd7a25f2d9bb: node
+    687cacdf-025f-5033-bb83-9db8d1d3c1ff: node
+    2b45e65c-b7a0-594f-9e4a-6546c5160324: node
+    eb502e68-f735-5417-9083-6d66106cff97: node
+    054bd4b5-736f-588f-8e75-be425acee508: node
+    6abccab1-5ea0-53fc-8cf2-8ceed07fdba6: node
+    bced36b5-a12c-5c52-a0d6-6d4da3b32cd4: node
+    f80e19f0-f6cd-5aa3-8a98-b67397bbd919: node
+    0d1aed9f-3837-5b6a-ac99-c57623d8410e: node
+    45201dec-cf9c-53ff-97f0-4af6efd8e9b9: node
+    47ac06d3-5602-5352-b7d8-b3e30221da0a: node
+    a79a8221-2d7a-5f46-9fdf-fbff5eb737bd: node
+    05dcb67f-826f-5874-bc4d-d4532d7c754c: node
+    51cd9175-c82e-5c54-9bb8-f3fea0279154: node
+    315dd7a1-4ff1-5b6e-8f46-785669a32cfa: node
+    ed1fa109-557b-53ec-90a4-560e09724baa: node
+    1298b835-016b-5a20-ba5e-9a639510d6e7: node
+    c67ae745-d7a8-5cce-be82-b1fa69b38c51: node
+    38171bd2-627b-5d81-901d-5b342e9c01ad: node
+    600574aa-8730-5199-b475-f3315bf1ddf0: node
+    d5e679a6-0b45-536b-8f06-b89e7380aa8b: node
+    d9712a05-fed3-53e5-92cc-489a23953d02: node
+    7b3ab3e5-2ba5-502b-b60f-ed396c374b29: node
+    828c9cab-098f-58cf-8588-1db1cecc468e: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Sitemap
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sitemap
+  path:
+    -
+      alias: /sitemap
+      langcode: en
+  field_meta_tags:
+    -
+      value: '{"description":"Every page of APEX Associations in one list, grouped by section, with a link to each page of the site."}'
+  pb_content_type_body:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ea84cef4-f5e0-5876-a7ca-fb441335b5a7
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Every page of APEX Associations, by section.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: Sitemap
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--intro hx-sc-intro-simple-intro'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5a7592eb-e9a1-5f89-bd10-b246a78511ab
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Membership
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e523d80b-4c20-5d43-b5b1-b225a334559e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Why Join'
+                      options: {  }
+                      target_uuid: 152be255-c935-5f81-a2c6-d90b2a816926
+                      uri: 'internal:/why-join'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bafa5009-2d48-5ff0-9158-1a16f26b9f25
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Membership Types and Dues'
+                      options: {  }
+                      target_uuid: 504afffa-9329-57a6-a430-ccad1a528f6f
+                      uri: 'internal:/membership-types-and-dues'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0cd78cf4-e541-5ab2-bac5-6dc3da5e666c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Join
+                      options: {  }
+                      target_uuid: 3c44043f-c90d-56d0-8f8b-6f7e9fafcb3c
+                      uri: 'internal:/join'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cf11abd6-7e80-50f3-9908-5c16d19cd99b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Renew Your Membership'
+                      options: {  }
+                      target_uuid: 7dea16fd-cf19-517c-853d-5cf50eb1c426
+                      uri: 'internal:/renew-your-membership'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5635476f-0803-55e9-ae9c-d6561266e632
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Planner Registration'
+                      options: {  }
+                      target_uuid: 36674ea5-8f4e-56c0-a984-0788e6259c21
+                      uri: 'internal:/planner-registration'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 0330f783-de7d-54c2-aae2-279fe9671078
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Member Benefits'
+                      options: {  }
+                      target_uuid: abe047a6-ce5f-5b37-8d99-380aa0f21233
+                      uri: 'internal:/member-benefits-directory'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: eca735f0-7437-56ba-8e30-4519c5fab735
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Find a Planner'
+                      options: {  }
+                      target_uuid: 3b2975f4-caa8-5bad-929b-dd19e07cec34
+                      uri: 'internal:/member-directory-find-an-expert'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 06f33db1-5ab7-5cff-b890-f352188a1282
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Member Voices'
+                      options: {  }
+                      target_uuid: 11f86cc0-57e9-550f-85ba-886388484742
+                      uri: 'internal:/apex-testimonials'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e965178-c326-5043-a647-a86fd2e3bc7b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Andre Lambert (Sample)'
+                      options: {  }
+                      target_uuid: 932f0932-c12e-55cb-8bd7-52054ef96df2
+                      uri: 'internal:/voices/andre-lambert'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 27dc22d2-8199-563b-afb4-595120f14e20
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Daniel Mwangi (Sample)'
+                      options: {  }
+                      target_uuid: 313b01d2-995e-50ba-8c44-fed3dbeb2f9f
+                      uri: 'internal:/voices/daniel-mwangi'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 00113ebe-e7f3-56d7-8650-4a10c8138112
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ines Ferreira (Sample)'
+                      options: {  }
+                      target_uuid: 29fbc154-2c56-52a0-aa56-f14e6aafb46b
+                      uri: 'internal:/voices/ines-ferreira'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i11
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b8e0a73b-eea9-5996-9569-fba4528761a5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Leah Grant (Sample)'
+                      options: {  }
+                      target_uuid: 2ea637d9-65c4-5220-a07f-8d7dbffe4dec
+                      uri: 'internal:/voices/leah-grant'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i12
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c98d9c40-907f-5bc4-a7d4-7a58ae8c2b81
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Mei Tanaka (Sample)'
+                      options: {  }
+                      target_uuid: e6ec2562-c100-5af6-be1a-11c39810b698
+                      uri: 'internal:/voices/mei-tanaka'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i13
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 61e5a89f-63c1-58dc-aaad-81efa031a4e5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Priya Anand (Sample)'
+                      options: {  }
+                      target_uuid: 1f0053fa-7ec8-5bc2-9247-7845a0a2fa9d
+                      uri: 'internal:/voices/priya-anand'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i14
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3a460e05-648d-53c8-9b79-7cbac46d2aa9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Rebecca Osei (Sample)'
+                      options: {  }
+                      target_uuid: 2b7d2e2f-2b82-5842-b4c0-6101b8afb804
+                      uri: 'internal:/voices/rebecca-osei'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i15
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 39e06ad6-5378-5b15-b717-d110e3318d0a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sofia Reyes (Sample)'
+                      options: {  }
+                      target_uuid: 94eb9e79-0abd-515e-9bc0-97b779978279
+                      uri: 'internal:/voices/sofia-reyes'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i16
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 47875bb6-d35f-52cb-8acf-9858a12ce8e0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Walter Boyd (Sample)'
+                      options: {  }
+                      target_uuid: 681eb194-e45f-51b0-b36a-f69d62c6ca3b
+                      uri: 'internal:/voices/walter-boyd'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i17
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f617c4c8-0d7f-5235-a463-313582e1968e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/user/login'
+                      title: 'My Account'
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-membership-i18
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 3888a0e8-801a-5518-8000-3078c364151b
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Chapters
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: df0288bc-052e-5ba8-bdb7-3449ce3f3cb5
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Get Involved'
+                      options: {  }
+                      target_uuid: cdd8ac5a-c95d-5152-80ac-fdc3ba39dbd8
+                      uri: 'internal:/get-involved-volunteer'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-chapters-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1a9b940f-6639-51a0-baba-140d5ed37dd0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Chapters
+                      options: {  }
+                      target_uuid: 6b237eb0-ea21-561c-adac-441c25d24287
+                      uri: 'internal:/chapters-and-regions'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-chapters-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4af0fcf8-88ca-58f0-bac0-014de4466ce8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All Chapters'
+                      options: {  }
+                      target_uuid: 74d684d9-72a2-5b1a-b23f-ce3c163ddadf
+                      uri: 'internal:/apex-locations'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-chapters-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7ed0fba-bd48-5116-a16e-22738572d43c
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Harbor Cities Chapter'
+                      options: {  }
+                      target_uuid: fda3c258-4969-5e48-9b45-fb2ace467cdb
+                      uri: 'internal:/chapters/harbor-cities'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-chapters-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a083ab1e-b0ce-553e-aaa7-2f66450210ee
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Northgate Chapter'
+                      options: {  }
+                      target_uuid: b370a6bc-8757-5c08-b1d7-e3814346c0c4
+                      uri: 'internal:/chapters/northgate'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-chapters-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 440c6e10-e03a-5d14-97cf-df5f55eddff7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Riverbend Chapter'
+                      options: {  }
+                      target_uuid: 8335632e-5f40-5334-94bf-3e0412bffb07
+                      uri: 'internal:/chapters/riverbend'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-chapters-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b434afee-a707-5b0a-8238-10b9b01c2cec
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Chapter Services'
+                      options: {  }
+                      target_uuid: 37c14729-10c7-52f8-a436-610979511d01
+                      uri: 'internal:/apex-services'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-chapters-i7
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e2466ef7-2af6-58f4-ade8-9f171a4574de
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'Advocacy and policy'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a4821bcc-4e27-55e2-9055-0ce69632a03e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Advocacy and Policy'
+                      options: {  }
+                      target_uuid: 451c646e-0f2c-58e9-851e-04e0a837447e
+                      uri: 'internal:/advocacy-and-policy'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-advocacy-and-policy-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b77b5d7d-0aaf-596c-974d-652a6da353dd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Action Center'
+                      options: {  }
+                      target_uuid: 37966b61-442f-5675-8a29-262b26a57acf
+                      uri: 'internal:/take-action-action-center'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-advocacy-and-policy-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 599a167c-c98d-51f3-9243-6b5a3db9cf7f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Position Papers'
+                      options: {  }
+                      target_uuid: 6ac25bf0-e9d1-5fb0-9dbf-9cd063630862
+                      uri: 'internal:/position-papers-and-submissions'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-advocacy-and-policy-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 09da255f-977b-5452-a9e5-628cb6020e25
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Case Studies'
+                      options: {  }
+                      target_uuid: 862052b4-7877-52cc-a593-70f0e15c471b
+                      uri: 'internal:/apex-case-studies'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-advocacy-and-policy-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: b23084d9-ec92-558f-92f5-70413218cd7f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'HB 412 and homes near transit'
+                      options: {  }
+                      target_uuid: 16c39644-9887-5301-bcf9-66498f10f787
+                      uri: 'internal:/case-studies/hb-412-transit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-advocacy-and-policy-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dabca156-13ee-5872-b918-77aaef3eab43
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'The 500-year flood standard'
+                      options: {  }
+                      target_uuid: db80f27a-94d5-5469-9c81-1b9286ae9449
+                      uri: 'internal:/case-studies/flood-standard'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-advocacy-and-policy-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f4f265b1-ddd5-5fb2-9919-9a1d5dbc62e4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Parking minimums in 14 cities'
+                      options: {  }
+                      target_uuid: 07712093-bead-538a-8a53-20f7f00b4a91
+                      uri: 'internal:/case-studies/parking-minimums'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-advocacy-and-policy-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e226035f-b699-56e7-b5db-424e06aca06b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Parking minimums are gone in 14 cities'
+                      options: {  }
+                      target_uuid: ed34ad63-416d-54a3-bedb-752069988d02
+                      uri: 'internal:/campaigns/parking-minimums'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-advocacy-and-policy-i8
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 88af8dcf-a474-5623-820b-4b118b2dc860
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Learning
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a4f415c1-3299-50ab-b77f-351d80715fa0
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Learning
+                      options: {  }
+                      target_uuid: d0f3ad2e-7900-5dd7-bdd7-5aa2d3d38fef
+                      uri: 'internal:/certification-and-credentials'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dc851872-149b-53e7-82c3-802f3019cdc4
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Course Catalog'
+                      options: {  }
+                      target_uuid: a8c63225-dfac-547b-823d-3692ed66cc52
+                      uri: 'internal:/learning-and-cpd-catalog'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cea1df0a-20dd-584c-999f-80a215a7fa15
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Resource Library'
+                      options: {  }
+                      target_uuid: 7b6511f5-8868-562c-8056-f1f1ca49d8e7
+                      uri: 'internal:/resource-library'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 367dc272-6dbf-59b8-9c6e-751bf51315a7
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Model Upzoning Ordinance, 2026 edition'
+                      options: {  }
+                      target_uuid: 3938ce2b-dcf4-5a40-a452-84fffd464bb3
+                      uri: 'internal:/resources/model-upzoning-ordinance'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4aa0e021-1330-587e-9017-31e8139c9cfb
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Staff Report Template Pack'
+                      options: {  }
+                      target_uuid: ce4d4311-2405-5e06-aa28-8edc56a48c2c
+                      uri: 'internal:/resources/staff-report-templates'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8b839276-776e-5dd5-9e8d-e786ee412fe2
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'State of the Profession Survey 2026'
+                      options: {  }
+                      target_uuid: a4bbae21-b0b9-597c-90fd-aa7b985b4551
+                      uri: 'internal:/resources/state-of-the-profession-2026'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 762dc882-6a27-568f-898a-bd26ae7783b6
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Practice Note 12: Flood Risk'
+                      options: {  }
+                      target_uuid: 30eef976-aba1-5eb0-bd54-4e5223c54bd3
+                      uri: 'internal:/resources/flood-risk-practice-note-12'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d77706be-fd9e-5a41-862d-3fc29953ea50
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Parking Reform Toolkit'
+                      options: {  }
+                      target_uuid: 4170fe47-c503-5b18-9ec3-7e41e0b8f7d8
+                      uri: 'internal:/resources/parking-reform-toolkit'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8c8cf017-17a1-5218-9fbc-14fa3518d059
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Guide to Running a Public Meeting'
+                      options: {  }
+                      target_uuid: 2d6cb4f0-90cd-5e32-9954-5b1321996286
+                      uri: 'internal:/resources/public-meeting-guide'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a4388ed3-fb17-5a61-a40b-c2847346ed8f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Research and Industry Data'
+                      options: {  }
+                      target_uuid: 399a7987-80c8-5466-9bc8-96b5fca2b837
+                      uri: 'internal:/research-and-industry-data'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c3ff8033-58e7-5aaa-9d90-bf8a68caf98a
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Certification
+                      options: {  }
+                      target_uuid: 37b1e325-ac21-558a-96c3-c22acc290ff3
+                      uri: 'internal:/certification'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-learning-i11
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7071068a-ce3c-57a2-ba4d-8e994cc9dd31
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Events
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 75ef6205-a15d-5f28-971b-d447f75e0554
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Events
+                      options: {  }
+                      target_uuid: 0b855a70-b895-5531-9831-ae62fb0f593c
+                      uri: 'internal:/events-calendar'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 830c2933-a9ac-5994-8604-695d9134d3ab
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'APEX Planning Conference 2027'
+                      options: {  }
+                      target_uuid: ae08ed8c-466b-55f6-a3db-f57e10bc0335
+                      uri: 'internal:/annual-conference'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 66dbdd24-cb27-5811-9779-7f4bea7f1690
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'All Events'
+                      options: {  }
+                      target_uuid: c0007618-3530-56b5-ac42-3f5346a7a9fd
+                      uri: 'internal:/apex-events'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4bdc055e-06d2-52eb-bf65-2897edea3765
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Practice Advice Clinic'
+                      options: {  }
+                      target_uuid: 202a5975-0662-5c0a-b889-72ec637b342e
+                      uri: 'internal:/events/practice-advice-clinic'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: de3e97df-ef01-502b-9736-12af444898da
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Estuary flood defense site walk'
+                      options: {  }
+                      target_uuid: c8edb133-58ef-56af-8bbf-647ea8fd647a
+                      uri: 'internal:/events/site-walks'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5998535d-89b1-55e7-92c2-5bc334d716c1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Webinar: Writing a Defensible Staff Report'
+                      options: {  }
+                      target_uuid: 73ac99d1-2a29-5750-874f-d74a857135c9
+                      uri: 'internal:/events/defensible-staff-report'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-events-i6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 2fdbe56a-ed9e-5325-b8a0-12b3948875d3
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: News
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5ea4fafd-3b20-501e-9992-dfaffb4d7f53
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Newsroom
+                      options: {  }
+                      target_uuid: 1a82e18c-065c-5a4d-880e-0c834795749e
+                      uri: 'internal:/newsroom'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3122bcd5-495b-5055-a149-8b56061c8c17
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Articles
+                      options: {  }
+                      target_uuid: 8643cb21-cfaa-5818-92d6-efdd1ada4936
+                      uri: 'internal:/apex-articles'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 09824ba7-0756-5bd8-a441-5cb6affe0293
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Announcements
+                      options: {  }
+                      target_uuid: f0c893dc-b145-5163-aec3-3ac4fd9c6481
+                      uri: 'internal:/apex-announcements'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fc7f29ce-fa51-50cf-b343-690fac3da472
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'HB 412 clears committee with our amendment intact'
+                      options: {  }
+                      target_uuid: f087a9b8-cd76-52e8-a023-dd7a25f2d9bb
+                      uri: 'internal:/news/hb-412-clears-committee'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 712d8700-0d8f-5b25-a6f8-87310ae796ed
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Planner vacancies reach a nine-year high, our 2026 survey finds'
+                      options: {  }
+                      target_uuid: 687cacdf-025f-5033-bb83-9db8d1d3c1ff
+                      uri: 'internal:/news/vacancies-nine-year-high'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 65b3a6a4-87e9-5aeb-aabf-94507b305d2e
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Harbor Cities Chapter named Chapter of the Year'
+                      options: {  }
+                      target_uuid: 2b45e65c-b7a0-594f-9e4a-6546c5160324
+                      uri: 'internal:/news/harbor-cities-chapter-of-the-year'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e288430c-f322-5325-9c20-b5099e25e7af
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Nominations open for three seats on the board'
+                      options: {  }
+                      target_uuid: eb502e68-f735-5417-9083-6d66106cff97
+                      uri: 'internal:/news/board-nominations-open'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 256ac99e-e9f7-5f1a-89c5-396eefcfa654
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Practice advice line now answers until 6pm on weekdays'
+                      options: {  }
+                      target_uuid: 054bd4b5-736f-588f-8e75-be425acee508
+                      uri: 'internal:/news/advice-line-hours'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 5561b58f-2ad0-556e-b65d-ba4767fc5456
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Plan Review Archive'
+                      options: {  }
+                      target_uuid: 6abccab1-5ea0-53fc-8cf2-8ceed07fdba6
+                      uri: 'internal:/magazine-newsletter-archive'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 82c800d5-8e47-5c90-8a4d-3d028c93bedb
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Who Pays for Infrastructure?'
+                      options: {  }
+                      target_uuid: bced36b5-a12c-5c52-a0d6-6d4da3b32cd4
+                      uri: 'internal:/plan-review/who-pays-for-infrastructure'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: feeff56e-9d2b-56b2-b0ad-ecf67db9cdbd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Awards and Honors'
+                      options: {  }
+                      target_uuid: f80e19f0-f6cd-5aa3-8a98-b67397bbd919
+                      uri: 'internal:/awards-and-honors'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-news-i11
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ed218b87-6bb8-5af0-9676-91c21a79be08
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: About
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 39960dc0-32d7-5096-906d-574c096200e9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: About
+                      options: {  }
+                      target_uuid: 0d1aed9f-3837-5b6a-ac99-c57623d8410e
+                      uri: 'internal:/about-the-association'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: f77573c5-26d5-5b13-ba49-d73168f73105
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Leadership and Governance'
+                      options: {  }
+                      target_uuid: 45201dec-cf9c-53ff-97f0-4af6efd8e9b9
+                      uri: 'internal:/leadership-and-governance'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c1d8bcd2-62cf-5620-a280-75afef112715
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Code of Ethics'
+                      options: {  }
+                      target_uuid: 47ac06d3-5602-5352-b7d8-b3e30221da0a
+                      uri: 'internal:/code-of-ethics-and-professional'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 11ca99e1-fd10-50b9-8ec1-3292124e45b8
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Annual Report and Financials'
+                      options: {  }
+                      target_uuid: a79a8221-2d7a-5f46-9fdf-fbff5eb737bd
+                      uri: 'internal:/annual-report-and-financials'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 60c4eee0-2858-56a0-8afe-8c71c69f64c1
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Staff
+                      options: {  }
+                      target_uuid: 05dcb67f-826f-5874-bc4d-d4532d7c754c
+                      uri: 'internal:/apex-people'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i5
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 88858bac-2788-5e0c-a5da-a13bffb9d134
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Amara Diallo'
+                      options: {  }
+                      target_uuid: 51cd9175-c82e-5c54-9bb8-f3fea0279154
+                      uri: 'internal:/people/amara-diallo'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i6
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a7a26d3f-221c-5f19-8dac-164dc7ec3612
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Daniel Achebe'
+                      options: {  }
+                      target_uuid: 315dd7a1-4ff1-5b6e-8f46-785669a32cfa
+                      uri: 'internal:/people/daniel-achebe'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i7
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6b11fc0e-deea-5fa8-ad8b-a81b7bd2f231
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sarah Lindqvist'
+                      options: {  }
+                      target_uuid: ed1fa109-557b-53ec-90a4-560e09724baa
+                      uri: 'internal:/people/sarah-lindqvist'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i8
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 93e84ce7-4968-517b-b7bd-3ccbdc86a621
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Careers at the Association'
+                      options: {  }
+                      target_uuid: 1298b835-016b-5a20-ba5e-9a639510d6e7
+                      uri: 'internal:/careers-at-the-association'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i9
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 2e7d3043-7c1d-55ec-a0c4-db065cc8a24b
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Job Board'
+                      options: {  }
+                      target_uuid: c67ae745-d7a8-5cce-be82-b1fa69b38c51
+                      uri: 'internal:/job-board'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i10
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 3d5dfa1a-3c4d-5d75-9652-950c884fd391
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Sponsors and Partners'
+                      options: {  }
+                      target_uuid: 38171bd2-627b-5d81-901d-5b342e9c01ad
+                      uri: 'internal:/sponsors-partners-and-advertising'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-about-i11
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 97f44df9-e02f-584f-aa87-99b027acafe8
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: Help
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9c08add0-52b2-57c2-a15d-70bf9b7d7281
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Help and Support'
+                      options: {  }
+                      target_uuid: 600574aa-8730-5199-b475-f3315bf1ddf0
+                      uri: 'internal:/help-and-support'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-help-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: cafb3d5d-8442-5c4b-84ac-d2c00144d9c9
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Common Questions'
+                      options: {  }
+                      target_uuid: d5e679a6-0b45-536b-8f06-b89e7380aa8b
+                      uri: 'internal:/faq'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-help-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7e24c76d-e004-5422-ab62-acf27bf0e845
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'Ask before you lapse'
+                      options: {  }
+                      target_uuid: d9712a05-fed3-53e5-92cc-489a23953d02
+                      uri: 'internal:/faq/cannot-afford-dues'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-help-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c08b3d77-a607-52ff-a22e-9e7707a2d776
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: Contact
+                      options: {  }
+                      target_uuid: 7b3ab3e5-2ba5-502b-b60f-ed396c374b29
+                      uri: 'internal:/contact'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-help-i4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bbf2aa8a-5c17-5c25-b556-e0d3ed758417
+          bundle: link_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_title:
+            -
+              value: 'This site'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-links pb-sl-links--contents hx-sc-links-link-contents'
+          pb_link_section_body:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 41259422-8733-5b37-abfd-bc79d80b5fdd
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      uri: 'internal:/'
+                      title: Home
+                      options: {  }
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 09156c15-0475-57eb-baf5-f0128a0a6b5f
+                  bundle: link_section_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_link_section_url:
+                    -
+                      title: 'About this design'
+                      options: {  }
+                      target_uuid: 828c9cab-098f-58cf-8588-1db1cecc468e
+                      uri: 'internal:/about-this-design'
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sitemap-toc-this-site-i2
+  pb_display_content_bg_opacity:
+    -
+      value: 100
+  pb_display_content_width:
+    -
+      value: pb__nmw_1440

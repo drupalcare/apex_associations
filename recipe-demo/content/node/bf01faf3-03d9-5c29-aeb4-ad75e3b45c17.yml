@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bf01faf3-03d9-5c29-aeb4-ad75e3b45c17
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    d06cd8e2-bd39-53df-ac7a-24c1d417a317: file
+    0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Early-career
+  created:
+    -
+      value: 1795910400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-early-career-95-a-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '$95 a year'
+  fw_row_image:
+    -
+      alt: 'Early-career membership'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: d06cd8e2-bd39-53df-ac7a-24c1d417a317
+  fw_row_kicker:
+    -
+      value: 'Qualified in the last five years?'
+  fw_row_list:
+    -
+      entity: 0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d
+  fw_row_text:
+    -
+      value: '<p>Early-career, $95 a year</p><ul><li>Everything in Student</li><li>The catalog of 340 courses</li><li>A mentor from your chapter</li><li>Move up after five years</li></ul>'
+      format: fw_basic

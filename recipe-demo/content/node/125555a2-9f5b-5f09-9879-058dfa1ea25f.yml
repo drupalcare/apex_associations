@@ -1,0 +1,63 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 125555a2-9f5b-5f09-9879-058dfa1ea25f
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    b9ca4847-3d3f-5e73-a30f-86911b89f682: file
+    2b45c27f-61d0-5e04-9514-f150ffe58a6e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Estuary flood defense site walk'
+  created:
+    -
+      value: 1795996800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-estuary-flood-defense-site-walk-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_facet:
+    -
+      value: site-walk
+    -
+      value: harbor-cities
+  fw_row_figure:
+    -
+      value: 'Jan 13'
+  fw_row_image:
+    -
+      alt: 'Estuary flood defense site walk'
+      title: ''
+      width: 1600
+      height: 1067
+      entity: b9ca4847-3d3f-5e73-a30f-86911b89f682
+  fw_row_kicker:
+    -
+      value: 'Site walk'
+  fw_row_list:
+    -
+      entity: 2b45c27f-61d0-5e04-9514-f150ffe58a6e
+  fw_row_text:
+    -
+      value: '<p><strong>Harbor Cities seawall, 10am to 1pm.</strong> Walk the new seawall with the engineers and planners who argued over its height. Wear boots. The path is flat but wet. <a href="/events/site-walks">See the site walk</a></p>'
+      format: fw_basic

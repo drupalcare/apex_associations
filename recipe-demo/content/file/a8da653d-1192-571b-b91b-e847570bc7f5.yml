@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: a8da653d-1192-571b-b91b-e847570bc7f5
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-advice-line-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-advice-line-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 25998
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 9eab23dd-f0e9-5213-aeee-54a3c064196d
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-staff-achebe-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-staff-achebe-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14508
+  status:
+    -
+      value: true

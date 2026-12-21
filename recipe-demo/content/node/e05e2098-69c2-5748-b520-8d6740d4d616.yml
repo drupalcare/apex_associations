@@ -1,0 +1,53 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e05e2098-69c2-5748-b520-8d6740d4d616
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    315dd7a1-4ff1-5b6e-8f46-785669a32cfa: node
+    f72f5726-d189-509b-88a0-9de4d6113025: taxonomy_term
+    d6436ab4-d099-5be7-83ab-0673c9d9cca1: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Daniel Achebe'
+  created:
+    -
+      value: 1795870800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-daniel-achebe
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Daniel Achebe'
+      options: {  }
+      target_uuid: 315dd7a1-4ff1-5b6e-8f46-785669a32cfa
+      uri: 'internal:/people/daniel-achebe'
+  fw_row_kicker:
+    -
+      value: 'Director of Advocacy'
+  fw_row_list:
+    -
+      entity: f72f5726-d189-509b-88a0-9de4d6113025
+    -
+      entity: d6436ab4-d099-5be7-83ab-0673c9d9cca1

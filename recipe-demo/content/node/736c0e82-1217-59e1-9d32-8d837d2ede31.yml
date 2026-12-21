@@ -1,0 +1,411 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 736c0e82-1217-59e1-9d32-8d837d2ede31
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    e959cb13-1630-5b36-a37a-3af7cfc64ed0: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'From bus garage to homes'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-bus-garage-to-homes
+  path:
+    -
+      alias: /events/bus-garage-to-homes
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_end:
+    -
+      value: '2027-03-10T22:00:00'
+  apex_event_start:
+    -
+      value: '2027-03-10T20:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: workshop
+  apex_featured_image:
+    -
+      alt: 'A planner points out a building to three people on a walk'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: e959cb13-1630-5b36-a37a-3af7cfc64ed0
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 7a93ef9b-d9d3-5cda-a4c0-de240ebf4922
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fb7b880f-adfd-5b8f-89c7-b7437c27d736
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Tour a former bus garage that now holds homes over shops, and hear what the zoning text had to change first.</p>'
+                      format: fw_basic
+                  pb_content_kicker:
+                    -
+                      value: 'Site walk'
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_associations:associations-site-walk-0f7f94'
+                  pb_content_title:
+                    -
+                      value: 'From bus garage to homes'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-bus-garage-to-homes-event-head-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 7c09a480-c55d-58c4-bc9e-5e075c78a984
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Wednesday, March 10, 2027</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: When
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-bus-garage-to-homes-event-head-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1e414c2e-fb6a-52e2-930d-efd276c202f7
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Northgate</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Where
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-bus-garage-to-homes-event-head-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 58fe9f46-e2f2-5913-ab99-bf9caa0ce43a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planners and anyone who writes zoning text</p><p><a href="/apex-events">See all events</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who it is for'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-bus-garage-to-homes-event-head-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: bed64ee9-50ea-5d21-989b-5c9b84d40d10
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>The details</h2><dl><dt>Date</dt><dd>Wednesday, March 10, 2027</dd><dt>Time</dt><dd>2pm to 4pm</dd><dt>Place</dt><dd>Northgate. The meeting place comes with your registration.</dd><dt>For</dt><dd>Planners and anyone who writes zoning text</dd></dl>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: cd4ce560-c7c8-5bf4-8c08-fa160e0d6fc8
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>We walk through the building with a planner who worked on it, from the street to the upper floors, and look at what a garage can become.</p><p>Then we read the zoning text that had to change first, and ask why each change was needed.</p><p>The Model Upzoning Ordinance is a useful companion. It is free to everyone, and you can open it before you come.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'How the walk goes'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--brief hx-sc-intro-simple-brief'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 75f9bea2-4798-550f-81e5-e9f48db37f6d
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Register for the walk</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d1b5d8f6-b510-5339-b66f-463d0fdd8a44
+          bundle: webform_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_webform:
+            -
+              target_id: fw_register_site_walks
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-form pb-sl-form--panel hx-sc-form-panel'
+  apex_summary:
+    -
+      value: 'Tour a former bus garage that now holds homes over shops, and hear what the zoning text had to change first.'
+  field_meta_tags:
+    -
+      value: '{"description":"A walk in Northgate on March 10, 2027, 2pm to 4pm, through a former bus garage that now holds homes over shops."}'

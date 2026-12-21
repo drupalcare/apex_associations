@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: ed859df6-db37-5df3-8c06-8d22ae80f4ab
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-cover-templates-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-cover-templates-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 33701
+  status:
+    -
+      value: true

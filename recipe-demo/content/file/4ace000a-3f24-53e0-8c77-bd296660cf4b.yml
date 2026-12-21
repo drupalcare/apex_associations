@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4ace000a-3f24-53e0-8c77-bd296660cf4b
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-transit-line-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-transit-line-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15506
+  status:
+    -
+      value: true

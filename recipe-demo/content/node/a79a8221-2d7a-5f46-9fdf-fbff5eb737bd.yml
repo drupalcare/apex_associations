@@ -1,0 +1,267 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a79a8221-2d7a-5f46-9fdf-fbff5eb737bd
+  bundle: apex_landing_page
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Annual Report and Financials'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-annual-financials
+  path:
+    -
+      alias: /annual-report-and-financials
+      langcode: en
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6ae84ba7-0e7c-5f86-8359-ab9d778fb018
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The association</p><h1>Annual Report and Financials</h1><p>Members ask what we did with their dues. This page says what the year looked like and where the full report is kept.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e66ef68f-68e2-5741-a5d1-891273f1997f
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 49566fe8-aa0b-529a-9c87-3d8d3010f4ae
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="#the-year-in-numbers">The year in numbers</a></li><li><a href="#where-the-money-comes-from">Where the money comes from</a></li><li><a href="#who-checks-it">Who checks it</a></li><li><a href="#read-the-full-report">Read the full report</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-financials-body-beside-contents-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 071290fb-a7ee-58c6-b250-76ef03c6ce0f
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-report-pages-880c77'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-financials-body-beside-contents-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4de0c498-25f5-5041-ae2e-898e0fc84106
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/leadership-and-governance">Leadership and governance</a></li><li><a href="/code-of-ethics-and-professional">Code of Ethics</a></li><li><a href="/about-the-association">About the association</a></li><li><a href="/get-involved-volunteer">Get involved</a></li><li><a href="/contact">Contact</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-financials-body-beside-contents-i4
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: e2a540c4-f354-549a-bafe-ac373c802d76
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="the-year-in-numbers">The year in numbers</h2><p>41,200 planners belong to us, in 22 chapters and six divisions, in 31 countries. 91.3% of members renewed, our ninth year in a row above 89%.</p><p>11,600 members hold our certification and 1,180 earned it last year.</p><h2 id="where-the-money-comes-from">Where the money comes from</h2><p>Dues are the main source, from seven grades: Student $35, Early-career $95, Full $210, Fellow $210, Retired $60, International $140 and Organizational $3,400 a year.</p><p>The full report sets out the other sources and how each was spent. The figures in this demo are not given here.</p><h2 id="who-checks-it">Who checks it</h2><p>The Finance Committee reads the accounts and brings the board a recommendation. The full report says who checks the accounts.</p><h2 id="read-the-full-report">Read the full report</h2><p>The full report is a PDF. In this demo there is no file behind it.</p><p>Questions about the report go to the Director of Membership, who will find the right person to answer.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-annual-financials-body-beside-contents-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  field_meta_tags:
+    -
+      value: '{"description":"What the association did in the year, in plain words, with its membership figures and where to read the full report."}'

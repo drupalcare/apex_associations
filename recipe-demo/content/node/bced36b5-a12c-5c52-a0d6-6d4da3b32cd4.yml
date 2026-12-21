@@ -1,0 +1,400 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: bced36b5-a12c-5c52-a0d6-6d4da3b32cd4
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    90b355dc-00bc-55de-aac9-f31f43027391: file
+    6abccab1-5ea0-53fc-8cf2-8ceed07fdba6: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Who Pays for Infrastructure?'
+  created:
+    -
+      value: 1795766400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-who-infrastructure
+  path:
+    -
+      alias: /plan-review/who-pays-for-infrastructure
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_body:
+    -
+      value: '<p>Towns are growing faster than the pipes under them, and our cover story asks who should pay.</p><h2>The question</h2><p>A new street needs water, sewer and a place for the children to go to school. The people who move in pay for some of it, the people already there pay for some, and a good deal falls between the two.</p><h2>What the cover story weighs</h2><p>Impact fees, levies, borrowing and waiting. It sets each against a town of 6,000 and a town of 60,000, and says plainly where the cap broke three growing cities.</p><h2>Elsewhere in the issue</h2><p>Member notices run to fourteen pages. The archive has back issues to read online.</p>'
+      format: fw_basic
+  apex_featured_image:
+    -
+      alt: 'A growing town, with the pipes that run under its streets'
+      title: ''
+      width: 1600
+      height: 800
+      entity: 90b355dc-00bc-55de-aac9-f31f43027391
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 8f0363a1-c0a8-5d1d-aaf3-adb04073713e
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Towns are growing faster than the pipes under them, and our cover story asks who should pay.</p><p><strong>Plan Review</strong></p><p>Volume 78, Issue 3</p><p>By Leila Nasser, Editor, Plan Review</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Who Pays for Infrastructure?'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 9994c8d2-cd4a-5d26-902d-88e71622e250
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-growing-town-786667'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: b1ca6a7a-7933-5c69-ad83-47fb4f03cb78
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 02827862-b336-557a-8872-1cd36e4dfeb9
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Volume 78, Issue 3</li><li>Cover story: Who Pays for Infrastructure?</li><li>14 pages of member notices</li><li>The magazine since 1949</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'This issue in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-infrastructure-story-share-and-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 429e7e80-02db-5e9b-930c-15fa018b4d4c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Who%20Pays%20for%20Infrastructure%3F">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-infrastructure-story-share-and-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: a6d332c8-fdde-5cc6-b2d0-c00ecc049908
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/magazine-newsletter-archive">Plan Review archive</a></li><li><a href="/apex-articles">Articles</a></li><li><a href="/resource-library">Resource Library</a></li></ul><p><a href="/newsroom">More news</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-infrastructure-story-share-and-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 241f3a99-9329-5859-9f8e-95703dbb1f27
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>More from the magazine</h2><p>Browse earlier issues of Plan Review.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Plan Review Archive'
+                      options: {  }
+                      target_uuid: 6abccab1-5ea0-53fc-8cf2-8ceed07fdba6
+                      uri: 'internal:/magazine-newsletter-archive'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-infrastructure-story-share-and-related-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: bf33ec18-482c-5888-af30-b271b8e5513a
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-report-pages-a2bc39'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-infrastructure-story-share-and-related-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 6f9541f8-5685-5710-a20c-d54b1a3761fa
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>The question</h2><p>A new street needs water, sewer and a place for the children to go to school. The people who move in pay for some of it, the people already there pay for some, and a good deal falls between the two.</p><h2>What the cover story weighs</h2><p>Impact fees, levies, borrowing and waiting. It sets each against a town of 6,000 and a town of 60,000, and says plainly where the cap broke three growing cities.</p><h2>Elsewhere in the issue</h2><p>Member notices run to fourteen pages. The archive has back issues to read online.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-who-infrastructure-story-share-and-related-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'Towns are growing faster than the pipes under them, and our cover story asks who should pay.'
+  field_meta_tags:
+    -
+      value: '{"description":"Plan Review, Volume 78 Issue 3: towns are growing faster than the pipes under them, and the cover story asks who should pay."}'

@@ -1,0 +1,63 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 35f31cab-8f79-5a8c-a8c5-23f5218566bb
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    4ec0bec3-01d0-55ea-9151-72a51c3a64ce: file
+    2b45c27f-61d0-5e04-9514-f150ffe58a6e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'From bus garage to homes'
+  created:
+    -
+      value: 1795982400
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-from-bus-garage-to-homes-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_facet:
+    -
+      value: site-walk
+    -
+      value: northgate
+  fw_row_figure:
+    -
+      value: 'Mar 10'
+  fw_row_image:
+    -
+      alt: 'From bus garage to homes'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 4ec0bec3-01d0-55ea-9151-72a51c3a64ce
+  fw_row_kicker:
+    -
+      value: 'Site walk'
+  fw_row_list:
+    -
+      entity: 2b45c27f-61d0-5e04-9514-f150ffe58a6e
+  fw_row_text:
+    -
+      value: '<p><strong>Northgate, 2pm to 4pm.</strong> Tour a former bus garage that now holds homes over shops, and hear what the zoning text had to change first. <a href="/apex-events">See all events</a></p>'
+      format: fw_basic

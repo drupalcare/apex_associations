@@ -1,0 +1,292 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: ed1fa109-557b-53ec-90a4-560e09724baa
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    906cf879-58bb-5ec0-86cd-cbe55f4c3165: file
+    05dcb67f-826f-5874-bc4d-d4532d7c754c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Sarah Lindqvist'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-sarah-lindqvist
+  path:
+    -
+      alias: /people/sarah-lindqvist
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Drawing of Sarah Lindqvist'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 906cf879-58bb-5ec0-86cd-cbe55f4c3165
+  apex_person_role:
+    -
+      value: 'Director of Membership'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ac5c5bd8-d34e-5223-a747-f21552a44d38
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 86b13f2a-d6e1-51be-b763-39a2e81b54f5
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-staff-sarah-680fcc'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sarah-lindqvist-person-head-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 9ecd58c2-0d27-546f-b080-7db48a413bd2
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>Staff</p><h1>Sarah Lindqvist</h1><p>Director of Membership</p><p>Sarah joined the staff after running a chapter's evenings by hand for six years, with a spreadsheet and a borrowed room. She knows which question a new member is too shy to ask.</p><p>She decides every request for the hardship rate within five working days, and she signs the letters that go with it. She also meets each new chapter chair in their first month.</p><p>She still keeps the spreadsheet, for old times' sake.</p>"
+                      format: fw_full
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-sarah-lindqvist-person-head-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f2fec0ed-0004-59ca-b99b-0e437f3c8f3c
+          bundle: wg_links_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--links hx-sc-facts-widget-links'
+          wg_content_links_items:
+            -
+              label: 'Grades and dues'
+              uri: /membership-types-and-dues
+              note: 'Seven grades, and which one fits.'
+              tone: ''
+            -
+              label: Renewals
+              uri: /renew-your-membership
+              note: 'Keep, change or end your grade.'
+              tone: ''
+            -
+              label: Chapters
+              uri: /chapters-and-regions
+              note: 'Twenty-two, in four regions.'
+              tone: ''
+            -
+              label: 'Member voices'
+              uri: /apex-testimonials
+              note: 'What members say, good and bad.'
+              tone: ''
+          wg_content_links_layout:
+            -
+              value: rows
+          wg_content_links_title:
+            -
+              value: 'What Sarah looks after'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6b9f16bf-5150-52a6-831e-9a5e2ccdd1b5
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Also in the hall</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All staff'
+              options: {  }
+              target_uuid: 05dcb67f-826f-5874-bc4d-d4532d7c754c
+              uri: 'internal:/apex-people'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e8d1c300-ae66-5d6f-82f0-d5a61b734145
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_also_in_the_hall_2
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: 'Sarah Lindqvist is our Director of Membership. She looks after grades, renewals, chapters and the hardship rate.'
+  field_meta_tags:
+    -
+      value: '{"description":"Sarah Lindqvist is our Director of Membership. She looks after grades, renewals, chapters and the hardship rate."}'

@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: db60a541-9e56-5682-a6d1-88bd5239c4cb
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    736c0e82-1217-59e1-9d32-8d837d2ede31: node
+    7202816f-1e8f-51a6-966d-a4b107f8188a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'From bus garage to homes'
+  created:
+    -
+      value: 1795806000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-from-bus-garage-to-homes-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'From bus garage to homes'
+      options: {  }
+      target_uuid: 736c0e82-1217-59e1-9d32-8d837d2ede31
+      uri: 'internal:/events/bus-garage-to-homes'
+  fw_row_kicker:
+    -
+      value: 'March 10, 2027, 2pm to 4pm, Northgate'
+  fw_row_list:
+    -
+      entity: 7202816f-1e8f-51a6-966d-a4b107f8188a

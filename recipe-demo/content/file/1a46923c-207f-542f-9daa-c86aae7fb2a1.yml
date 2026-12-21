@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 1a46923c-207f-542f-9daa-c86aae7fb2a1
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-grade-organizational-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-grade-organizational-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 19308
+  status:
+    -
+      value: true

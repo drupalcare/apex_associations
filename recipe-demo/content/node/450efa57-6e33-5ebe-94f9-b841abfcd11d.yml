@@ -1,0 +1,61 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 450efa57-6e33-5ebe-94f9-b841abfcd11d
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    6bc4dd78-8d8b-5456-9298-6cac9f5093f3: file
+    2b45c27f-61d0-5e04-9514-f150ffe58a6e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Webinar: Writing a Defensible Staff Report'
+  created:
+    -
+      value: 1795993200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-webinar-writing-a-defensible-staff-report-3
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_facet:
+    -
+      value: webinar
+  fw_row_figure:
+    -
+      value: 'Jan 27'
+  fw_row_image:
+    -
+      alt: 'Webinar: Writing a Defensible Staff Report'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 6bc4dd78-8d8b-5456-9298-6cac9f5093f3
+  fw_row_kicker:
+    -
+      value: Webinar
+  fw_row_list:
+    -
+      entity: 2b45c27f-61d0-5e04-9514-f150ffe58a6e
+  fw_row_text:
+    -
+      value: '<p><strong>Online, 2 learning credits.</strong> Build a recommendation that still stands when the applicant’s attorney reads it aloud. Bring a report you are working on. <a href="/events/defensible-staff-report">See the webinar</a></p>'
+      format: fw_basic

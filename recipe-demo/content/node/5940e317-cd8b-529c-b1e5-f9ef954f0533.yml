@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5940e317-cd8b-529c-b1e5-f9ef954f0533
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    30eef976-aba1-5eb0-bd54-4e5223c54bd3: node
+    2a060c95-928e-57e7-9809-e4812e688e90: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Practice Note 12: Flood Risk'
+  created:
+    -
+      value: 1796115600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-practice-note-12-flood-risk
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Practice Note 12: Flood Risk'
+      options: {  }
+      target_uuid: 30eef976-aba1-5eb0-bd54-4e5223c54bd3
+      uri: 'internal:/resources/flood-risk-practice-note-12'
+  fw_row_facet:
+    -
+      value: water
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'November 18, 2026'
+  fw_row_label:
+    -
+      value: Water
+  fw_row_list:
+    -
+      entity: 2a060c95-928e-57e7-9809-e4812e688e90
+  fw_row_text:
+    -
+      value: '<p>How to plan to the 500-year flood standard, with a checklist for site plans and a page you can hand to the applicant. Members only.</p>'
+      format: fw_basic

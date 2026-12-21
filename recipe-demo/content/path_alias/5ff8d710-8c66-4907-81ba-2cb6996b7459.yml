@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 5ff8d710-8c66-4907-81ba-2cb6996b7459
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_certification/drafts
+  alias:
+    -
+      value: /form/fw-certification/drafts
+  status:
+    -
+      value: true

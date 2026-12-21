@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: d32bd7d4-1334-515a-b023-29724e66353e
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    73ac99d1-2a29-5750-874f-d74a857135c9: node
+    7202816f-1e8f-51a6-966d-a4b107f8188a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Webinar: Writing a Defensible Staff Report'
+  created:
+    -
+      value: 1795795200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-webinar-writing-a-defensible-staff-report-5
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Webinar: Writing a Defensible Staff Report'
+      options: {  }
+      target_uuid: 73ac99d1-2a29-5750-874f-d74a857135c9
+      uri: 'internal:/events/defensible-staff-report'
+  fw_row_kicker:
+    -
+      value: 'January 27, 2027, online'
+  fw_row_list:
+    -
+      entity: 7202816f-1e8f-51a6-966d-a4b107f8188a

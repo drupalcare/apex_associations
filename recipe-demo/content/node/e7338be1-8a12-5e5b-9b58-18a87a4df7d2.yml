@@ -1,0 +1,59 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e7338be1-8a12-5e5b-9b58-18a87a4df7d2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    054bd4b5-736f-588f-8e75-be425acee508: node
+    b8c49b49-065c-54f9-94c1-58edc4ed376a: taxonomy_term
+    59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26: taxonomy_term
+    a43d1f38-4c6e-5060-ad34-8b7b73d1e03f: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Practice advice line now answers until 6pm on weekdays'
+  created:
+    -
+      value: 1795852800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-practice-advice-line-now-answers-until-6pm-on-weekdays-3
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Practice advice line now answers until 6pm on weekdays"}'
+  fw_row_address:
+    -
+      title: 'Practice advice line now answers until 6pm on weekdays'
+      options: {  }
+      target_uuid: 054bd4b5-736f-588f-8e75-be425acee508
+      uri: 'internal:/news/advice-line-hours'
+  fw_row_kicker:
+    -
+      value: 'Member services, November 9, 2026'
+  fw_row_list:
+    -
+      entity: b8c49b49-065c-54f9-94c1-58edc4ed376a
+    -
+      entity: 59de7d9a-3a3d-5d93-a2ce-c6f0f8417c26
+    -
+      entity: a43d1f38-4c6e-5060-ad34-8b7b73d1e03f

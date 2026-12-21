@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 4ec0bec3-01d0-55ea-9151-72a51c3a64ce
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-parking-homes-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-parking-homes-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 16649
+  status:
+    -
+      value: true

@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: f302a883-48d7-52be-a08d-46997dd16044
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-region-river-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-region-river-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14216
+  status:
+    -
+      value: true

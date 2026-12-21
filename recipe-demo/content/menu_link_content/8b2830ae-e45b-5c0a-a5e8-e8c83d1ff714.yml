@@ -1,0 +1,46 @@
+_meta:
+  version: '1.0'
+  entity_type: menu_link_content
+  uuid: 8b2830ae-e45b-5c0a-a5e8-e8c83d1ff714
+  bundle: menu_link_content
+  default_langcode: en
+  depends:
+    2ed84b67-fecf-5e78-a016-2046471b0529: menu_link_content
+    05dcb67f-826f-5874-bc4d-d4532d7c754c: node
+default:
+  enabled:
+    -
+      value: true
+  title:
+    -
+      value: Staff
+  menu_name:
+    -
+      value: main
+  link:
+    -
+      title: ''
+      options:
+        apex_icon:
+          svg: '<svg fill="currentColor" aria-hidden="true" class="apex-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 -960 960 960"><path d="M530-481 332-679l43-43 241 241-241 241-43-43 198-198Z"/></svg>'
+          position: before
+      target_uuid: 05dcb67f-826f-5874-bc4d-d4532d7c754c
+      uri: 'internal:/apex-people'
+  external:
+    -
+      value: false
+  rediscover:
+    -
+      value: false
+  weight:
+    -
+      value: 39
+  expanded:
+    -
+      value: false
+  parent:
+    -
+      value: 'menu_link_content:2ed84b67-fecf-5e78-a016-2046471b0529'
+  revision_translation_affected:
+    -
+      value: true

@@ -1,0 +1,63 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c294a53b-b98c-5fae-a9de-1147ff269ba5
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8285eda2-f54b-5178-8f55-0c56c6782404: file
+    2b45c27f-61d0-5e04-9514-f150ffe58a6e: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Riverbend chapter evening'
+  created:
+    -
+      value: 1795971600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-riverbend-chapter-evening
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_facet:
+    -
+      value: chapter-meeting
+    -
+      value: riverbend
+  fw_row_figure:
+    -
+      value: 'Apr 28'
+  fw_row_image:
+    -
+      alt: 'Riverbend chapter evening'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 8285eda2-f54b-5178-8f55-0c56c6782404
+  fw_row_kicker:
+    -
+      value: 'Chapter meeting'
+  fw_row_list:
+    -
+      entity: 2b45c27f-61d0-5e04-9514-f150ffe58a6e
+  fw_row_text:
+    -
+      value: '<p><strong>Riverbend, 6pm.</strong> Meet the planners who work along the river, hear three short talks and find out who does your job next door. <a href="/chapters/riverbend">See the Riverbend chapter</a></p>'
+      format: fw_basic

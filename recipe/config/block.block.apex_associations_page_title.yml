@@ -1,0 +1,116 @@
+langcode: en
+status: true
+dependencies:
+  module:
+    - apex_block
+    - system
+  theme:
+    - apex_associations
+third_party_settings:
+  apex_block:
+    block__classes: hx-sc-page-title
+id: apex_associations_page_title
+theme: apex_associations
+region: title
+weight: -7
+provider: null
+plugin: page_title_block
+settings:
+  id: page_title_block
+  label: 'Page title'
+  label_display: '0'
+  provider: core
+visibility:
+  request_path:
+    id: request_path
+    negate: true
+    pages: |-
+      <front>
+      /about-the-association
+      /about-this-design
+      /advocacy-and-policy
+      /annual-conference
+      /annual-report-and-financials
+      /apex-announcements
+      /apex-articles
+      /apex-articles/design-review-panels
+      /apex-articles/the-levy-cap
+      /apex-case-studies
+      /apex-events
+      /apex-locations
+      /apex-people
+      /apex-services
+      /apex-testimonials
+      /awards-and-honors
+      /campaigns/parking-minimums
+      /careers-at-the-association
+      /case-studies/flood-standard
+      /case-studies/hb-412-transit
+      /case-studies/parking-minimums
+      /certification
+      /certification-and-credentials
+      /chapters-and-regions
+      /chapters/harbor-cities
+      /chapters/northgate
+      /chapters/riverbend
+      /code-of-ethics-and-professional
+      /contact
+      /events-calendar
+      /events/bus-garage-to-homes
+      /events/defensible-staff-report
+      /events/practice-advice-clinic
+      /events/reading-a-flood-map
+      /events/site-walks
+      /faq
+      /faq/cannot-afford-dues
+      /get-involved-volunteer
+      /help-and-support
+      /job-board
+      /job-board/planning-officer-marsh-valley
+      /job-board/principal-planner-eastfield
+      /job-board/senior-planner-lowport
+      /job-board/student-placement-northgate
+      /join
+      /leadership-and-governance
+      /learning-and-cpd-catalog
+      /magazine-newsletter-archive
+      /member-benefits-directory
+      /member-directory-find-an-expert
+      /membership-types-and-dues
+      /news/advice-line-hours
+      /news/board-nominations-open
+      /news/harbor-cities-chapter-of-the-year
+      /news/hb-412-clears-committee
+      /news/vacancies-nine-year-high
+      /newsroom
+      /not-found
+      /people/amara-diallo
+      /people/daniel-achebe
+      /people/sarah-lindqvist
+      /plan-review/who-pays-for-infrastructure
+      /planner-registration
+      /position-papers-and-submissions
+      /renew-your-membership
+      /research-and-industry-data
+      /resource-library
+      /resources/flood-risk-practice-note-12
+      /resources/model-upzoning-ordinance
+      /resources/parking-reform-toolkit
+      /resources/public-meeting-guide
+      /resources/staff-report-templates
+      /resources/state-of-the-profession-2026
+      /search
+      /sitemap
+      /sponsors-partners-and-advertising
+      /take-action-action-center
+      /user/login
+      /voices/andre-lambert
+      /voices/daniel-mwangi
+      /voices/ines-ferreira
+      /voices/leah-grant
+      /voices/mei-tanaka
+      /voices/priya-anand
+      /voices/rebecca-osei
+      /voices/sofia-reyes
+      /voices/walter-boyd
+      /why-join

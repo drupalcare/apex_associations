@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: b287297e-735b-54e3-bbef-6c7940a56e27
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2ce1de40-c938-5b29-9dec-0004055c6d2d: file
+    0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Full
+  created:
+    -
+      value: 1795906800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-full-210-a-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '$210 a year'
+  fw_row_image:
+    -
+      alt: 'Full membership'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 2ce1de40-c938-5b29-9dec-0004055c6d2d
+  fw_row_kicker:
+    -
+      value: 'Are you a working planner?'
+  fw_row_list:
+    -
+      entity: 0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d
+  fw_row_text:
+    -
+      value: '<p>Full, $210 a year</p><ul><li>Everything in Early-career</li><li>The legal helpline</li><li>Extra liability coverage</li><li>A vote, and the right to stand for the board</li></ul>'
+      format: fw_basic

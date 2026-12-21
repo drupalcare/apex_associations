@@ -1,0 +1,62 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 46f4555f-599b-5421-a266-4792933c711b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    ae08ed8c-466b-55f6-a3db-f57e10bc0335: node
+    f10c94c1-8702-546b-960d-2e54b65ee0c2: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'APEX Planning Conference 2027'
+  created:
+    -
+      value: 1796061600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-apex-planning-conference-2027
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'APEX Planning Conference 2027'
+      options: {  }
+      target_uuid: ae08ed8c-466b-55f6-a3db-f57e10bc0335
+      uri: 'internal:/annual-conference'
+  fw_row_facet:
+    -
+      value: conference
+    -
+      value: '2027'
+  fw_row_kicker:
+    -
+      value: 'April 12, 2027'
+  fw_row_label:
+    -
+      value: Conference
+  fw_row_list:
+    -
+      entity: f10c94c1-8702-546b-960d-2e54b65ee0c2
+  fw_row_text:
+    -
+      value: '<p>Northgate, April 12 to 15.</p>'
+      format: fw_basic

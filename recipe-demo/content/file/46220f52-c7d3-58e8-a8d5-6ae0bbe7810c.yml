@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 46220f52-c7d3-58e8-a8d5-6ae0bbe7810c
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-grade-international-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-grade-international-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 21347
+  status:
+    -
+      value: true

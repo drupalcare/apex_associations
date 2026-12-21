@@ -1,0 +1,424 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: af42bb89-37f6-5339-a127-a836ce381e0e
+  bundle: apex_announcement
+  default_langcode: en
+  depends:
+    ed1fa109-557b-53ec-90a4-560e09724baa: node
+    ddce2488-d2b7-586d-81ae-8b4cbdabc8f8: taxonomy_term
+    c6446f39-35b2-53a9-98db-6ade5203a716: file
+    c67ae745-d7a8-5cce-be82-b1fa69b38c51: node
+    943a9910-6926-5b53-a6e0-c52ec3512172: taxonomy_term
+    c97b80fe-4571-5a10-b8ff-3a2cbf3779c3: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Principal Planner, City of Eastfield'
+  created:
+    -
+      value: 1796025600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-eastfield
+  path:
+    -
+      alias: /job-board/principal-planner-eastfield
+      langcode: en
+  apex_announcement_priority:
+    -
+      value: medium
+  apex_announcement_type:
+    -
+      value: company_update
+  apex_author:
+    -
+      entity: ed1fa109-557b-53ec-90a4-560e09724baa
+  apex_body:
+    -
+      value: '<p>Lead the long-range plan for a growing small city. This post closes on December 22, and it is a demo listing.</p><h2>The post</h2><p>The City of Eastfield is looking for a Principal Planner. The post is full time. Applications close on December 22, 2026.</p><h2>The work</h2><p>You would lead the long-range plan for a growing small city. That means keeping the plan current as the town grows, and explaining it to the council and to the people who live there.</p><h2>How to apply</h2><p>This is a demo: no employer, job or closing date here is real, so there is no form to send.</p>'
+      format: fw_basic
+  apex_category:
+    -
+      entity: ddce2488-d2b7-586d-81ae-8b4cbdabc8f8
+  apex_featured_image:
+    -
+      alt: 'A road across open plains with a water tower'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: c6446f39-35b2-53a9-98db-6ade5203a716
+  apex_published_date:
+    -
+      value: '2026-12-01T18:00:00'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 120bec92-8c67-53ad-a5b4-53ab4e7644b0
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Lead the long-range plan for a growing small city. This post closes on December 22, and it is a demo listing.</p><p><strong>Job</strong></p><p>December 1, 2026</p><p>By Sarah Lindqvist, Director of Membership</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Principal Planner, City of Eastfield'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h1
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--essay hx-sc-intro-simple-essay'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 51b6eb03-e305-599b-814f-4e43e3a06644
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-region-prairie-22f7d1'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d97a2264-a913-5964-8891-c6189f9f8af0
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 4640bc04-6bfa-5d33-8faf-5f47e2018c0f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li>Employer: City of Eastfield (invented)</li><li>Hours: full time</li><li>Closes: December 22, 2026</li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'The post in brief'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eastfield-story-share-and-related-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 55f4f669-2da5-5fc1-9acd-165101b79d13
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Principal%20Planner%2C%20City%20of%20Eastfield">Email</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Share this'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eastfield-story-share-and-related-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: dd4447d7-95bd-5cd5-8ca9-6c0d2055bf4e
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/job-board">Job Board</a></li><li><a href="/careers-at-the-association">Careers at the Association</a></li><li><a href="/contact">Contact</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eastfield-story-share-and-related-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 21e80e7a-c7b5-5c65-af87-d3300dff9726
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>Looking for more posts?</h2><p>The Job Board lists planning jobs, newest first.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'Open the Job Board'
+                      options: {  }
+                      target_uuid: c67ae745-d7a8-5cce-be82-b1fa69b38c51
+                      uri: 'internal:/job-board'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eastfield-story-share-and-related-i4
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c6e2d5a9-444f-5f6a-a59b-e1bb4c611162
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-benefit-career-c4e682'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eastfield-story-share-and-related-i5
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 8ef69d2e-b59e-5f7d-aa7c-34a7259563d4
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2>The post</h2><p>The City of Eastfield is looking for a Principal Planner. The post is full time. Applications close on December 22, 2026.</p><h2>The work</h2><p>You would lead the long-range plan for a growing small city. That means keeping the plan current as the town grows, and explaining it to the council and to the people who live there.</p><h2>How to apply</h2><p>This is a demo: no employer, job or closing date here is real, so there is no form to send.</p>'
+                      format: fw_basic
+                  pb_content_link:
+                    -
+                      title: 'More jobs'
+                      options: {  }
+                      target_uuid: c67ae745-d7a8-5cce-be82-b1fa69b38c51
+                      uri: 'internal:/job-board'
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-eastfield-story-share-and-related-i7
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  apex_summary:
+    -
+      value: 'Lead the long-range plan for a growing small city. Closes December 22.'
+  apex_tags:
+    -
+      entity: 943a9910-6926-5b53-a6e0-c52ec3512172
+    -
+      entity: c97b80fe-4571-5a10-b8ff-3a2cbf3779c3
+  field_meta_tags:
+    -
+      value: '{"description":"A full-time post at the City of Eastfield: lead the long-range plan for a growing small city. Closes December 22. A demo listing."}'

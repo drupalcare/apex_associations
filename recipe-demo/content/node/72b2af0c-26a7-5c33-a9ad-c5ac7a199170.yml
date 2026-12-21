@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 72b2af0c-26a7-5c33-a9ad-c5ac7a199170
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    1a46923c-207f-542f-9daa-c86aae7fb2a1: file
+    0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: Organizational
+  created:
+    -
+      value: 1795896000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-organizational-3-400-a-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '$3,400 a year'
+  fw_row_image:
+    -
+      alt: 'Organizational membership'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 1a46923c-207f-542f-9daa-c86aae7fb2a1
+  fw_row_kicker:
+    -
+      value: 'Is your employer joining?'
+  fw_row_list:
+    -
+      entity: 0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d
+  fw_row_text:
+    -
+      value: '<p>Organizational, $3,400 a year</p><ul><li>Up to 25 named staff</li><li>Full member rights for each one</li><li>One of them is the account administrator</li><li>We can bill your employer</li></ul>'
+      format: fw_basic

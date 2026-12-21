@@ -1,0 +1,292 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 315dd7a1-4ff1-5b6e-8f46-785669a32cfa
+  bundle: apex_person
+  default_langcode: en
+  depends:
+    9eab23dd-f0e9-5213-aeee-54a3c064196d: file
+    05dcb67f-826f-5874-bc4d-d4532d7c754c: node
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Daniel Achebe'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-daniel-achebe
+  path:
+    -
+      alias: /people/daniel-achebe
+      langcode: en
+  apex_featured_image:
+    -
+      alt: 'Drawing of Daniel Achebe'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 9eab23dd-f0e9-5213-aeee-54a3c064196d
+  apex_person_role:
+    -
+      value: 'Director of Advocacy'
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: e41df80c-cf2f-5837-8cec-81f971786a3c
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 62d1d3d6-1fcc-5961-aeaa-e8f4a7235795
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-staff-achebe-c17a6f'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-daniel-achebe-person-head-i1
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: fd63a99c-16a9-5a24-a6b4-94a903a6336f
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: "<p>Staff</p><h1>Daniel Achebe</h1><p>Director of Advocacy</p><p>Daniel took the job after ten years as a planner in a state agency, where he spent more evenings reading other people's bills than he liked. Now he reads ours first.</p><p>He drafted HB 412 with the Harbor Cities Chapter and spoke for the clause that defines a frequent stop. He says a rule with a number can be argued about, and a rule with an adjective cannot.</p><p>He answers the phone when a reporter calls about a bill, and he writes the Weekly Brief's list of what is open for comment.</p>"
+                      format: fw_full
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-daniel-achebe-person-head-i2
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--picture-text hx-sc-features-two-columns-picture-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l6_l6
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: ef3d5a13-3d8b-542b-835a-a87beee2add8
+          bundle: wg_links_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-widget pb-sl-widget--links hx-sc-facts-widget-links'
+          wg_content_links_items:
+            -
+              label: 'The Action Center'
+              uri: /take-action-action-center
+              note: 'Letters, toolkits and ways to speak up.'
+              tone: ''
+            -
+              label: 'Position papers'
+              uri: /position-papers-and-submissions
+              note: 'What we have told lawmakers.'
+              tone: ''
+            -
+              label: 'The HB 412 case'
+              uri: /case-studies/hb-412-transit
+              note: 'How a chapter drafted a bill.'
+              tone: ''
+            -
+              label: 'Speaking for planners'
+              uri: /newsroom
+              note: 'The newsroom he writes for.'
+              tone: ''
+          wg_content_links_layout:
+            -
+              value: rows
+          wg_content_links_title:
+            -
+              value: 'What Daniel looks after'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: f7590c51-333a-5b2a-81b3-c84d426e7338
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>Also in the hall</h2>'
+              format: fw_basic
+          pb_content_link:
+            -
+              title: 'All staff'
+              options: {  }
+              target_uuid: 05dcb67f-826f-5874-bc4d-d4532d7c754c
+              uri: 'internal:/apex-people'
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 5945ab1b-bd56-5ac8-b080-7596a0ef5af6
+          bundle: views_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_views:
+            -
+              target_id: fw_rows_also_in_the_hall
+              display_id: block_1
+              data: ''
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-listing pb-sl-listing--latest hx-sc-rows-views-latest'
+  apex_summary:
+    -
+      value: "Daniel Achebe is our Director of Advocacy. He turns members' experience into bills, amendments and position papers."
+  field_meta_tags:
+    -
+      value: '{"description":"Daniel Achebe is our Director of Advocacy. He turns members\u0027 experience into bills, amendments and position papers."}'

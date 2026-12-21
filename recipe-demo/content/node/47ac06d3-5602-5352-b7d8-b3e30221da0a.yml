@@ -1,0 +1,304 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 47ac06d3-5602-5352-b7d8-b3e30221da0a
+  bundle: apex_landing_page
+  default_langcode: en
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Code of Ethics'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-article-ethics
+  path:
+    -
+      alias: /code-of-ethics-and-professional
+      langcode: en
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 26c9a16a-57dc-5d3e-87bb-1838e9e0e80a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>The association</p><h1>Code of Ethics</h1><p>Planning decisions last longer than careers, and they land on people who never met the planner. These six principles are what members ask of each other. They are written to be read before a hard meeting, so they are short.</p>'
+              format: fw_full
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--lede hx-sc-intro-simple-lede'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 06b9d39d-009b-51a5-a980-3a31f77366e4
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c29ab28f-e31d-5429-b85b-8a9be462d738
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="#public">The public comes first</a></li><li><a href="#honest">Say what you know</a></li><li><a href="#interests">Keep your interests in view</a></li><li><a href="#fair">Be fair to everyone in the room</a></li><li><a href="#learn">Keep learning</a></li><li><a href="#doubt">When you are not sure</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'On this page'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ethics-prose-ethics-i1
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: defd2c45-aa9e-53d7-8348-f3047bf15773
+                  bundle: image_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_svg_image:
+                    -
+                      value: 'apex_associations:associations-bylaws-4b8ffb'
+                  pb_content_title_position:
+                    -
+                      value: above
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ethics-prose-ethics-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 59dda36c-b406-5145-adc4-d6f25ff8606c
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>A hard case is easier with a second planner. Ask the <a href="/help-and-support">practice advice line</a>, on weekdays until 6pm.</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Talk it through'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ethics-prose-ethics-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 1edca9f2-c350-55f7-a8c8-c782218f359a
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<ul><li><a href="/leadership-and-governance">Leadership and governance</a></li><li><a href="/annual-report-and-financials">Annual report and financials</a></li><li><a href="/about-the-association">About the association</a></li><li><a href="/get-involved-volunteer">Get involved</a></li><li><a href="/faq">Common questions</a></li><li><a href="/contact">Contact</a></li></ul>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Related
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ethics-prose-ethics-i4
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 060915cc-2391-5b11-ab68-8bb6ff7e70f8
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<h2 id="public">The public comes first</h2><p>A plan outlives the people who asked for it. When the wishes of an employer or a client pull against the long-term good of a place, say so early, in plain words, and put it in your report. You can lose that argument and still have done your job. You have not done it if nobody knew there was an argument to have.</p><p>Think about who is missing. The people most affected by a decision are often the ones who could not get the evening off.</p><h2 id="honest">Say what you know</h2><p>Give the advice the evidence supports, even when it is unwelcome. Show where a number came from. If you are guessing, use the word. A forecast with its doubts left out is not a stronger forecast.</p><p>When you find a mistake of your own, correct it in the same place you made it.</p><h2 id="interests">Keep your interests in view</h2><p>Planners own homes, sit on boards and have cousins in construction. None of that is wrong. Keeping quiet about it is. Declare a connection before the work begins, and step back from a decision that could pay you, your family or your firm.</p><p>Do not take a gift from anyone with an application in the building. If you are wondering whether a lunch counts, it counts.</p><h2 id="fair">Be fair to everyone in the room</h2><p>The applicant, the neighbor and the councilmember get the same answer to the same question. Return calls from people who were rude to you. Give the same notice to the street that never comes as to the street that always does.</p><p>Treat other planners as you would like your own work treated. Criticize the plan, with reasons, and leave the planner out of it.</p><h2 id="learn">Keep learning</h2><p>Take on work you are able to do, and ask for help with the rest. Codes change and so do floods. Read something new each year, and pass it on to the person who started after you.</p><h2 id="doubt">When you are not sure</h2><p>Most hard cases are hard because two of these principles point in different directions. Talk yours through before you sign anything. The <a href="/help-and-support">practice advice line</a> is answered by working planners on weekdays until 6pm, and Full members can also ask the legal helpline.</p>'
+                      format: fw_basic
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-article-ethics-prose-ethics-i5
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: true
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--sticky-aside hx-sc-features-two-columns-sticky-aside'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l3_l9
+  field_meta_tags:
+    -
+      value: '{"description":"Six short principles members ask of each other, written to be read before a hard meeting, with where to turn when you are not sure."}'

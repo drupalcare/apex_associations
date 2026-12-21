@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 67bf9d00-44aa-5d20-b90d-7081c29cdfcf
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    2b45e65c-b7a0-594f-9e4a-6546c5160324: node
+    fa50583f-acc9-533e-876c-f7408cc6d06a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Harbor Cities Chapter named Chapter of the Year'
+  created:
+    -
+      value: 1796137200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-harbor-cities-chapter-named-chapter-of-the-year
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Harbor Cities Chapter named Chapter of the Year"}'
+  fw_row_address:
+    -
+      title: 'Harbor Cities Chapter named Chapter of the Year'
+      options: {  }
+      target_uuid: 2b45e65c-b7a0-594f-9e4a-6546c5160324
+      uri: 'internal:/news/harbor-cities-chapter-of-the-year'
+  fw_row_facet:
+    -
+      value: chapters
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'October 14, 2026'
+  fw_row_label:
+    -
+      value: Chapters
+  fw_row_list:
+    -
+      entity: fa50583f-acc9-533e-876c-f7408cc6d06a
+  fw_row_text:
+    -
+      value: '<p>The chapter that helped draft HB 412 is honored for its work on the seawall and the people behind it.</p>'
+      format: fw_basic

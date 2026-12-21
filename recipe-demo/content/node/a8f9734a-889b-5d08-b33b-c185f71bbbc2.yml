@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: a8f9734a-889b-5d08-b33b-c185f71bbbc2
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    8335632e-5f40-5334-94bf-3e0412bffb07: node
+    dfd3d1cd-008b-5081-83be-73f78da9fa2a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Riverbend chapter evening'
+  created:
+    -
+      value: 1795791600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-riverbend-chapter-evening-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Riverbend chapter evening'
+      options: {  }
+      target_uuid: 8335632e-5f40-5334-94bf-3e0412bffb07
+      uri: 'internal:/chapters/riverbend'
+  fw_row_kicker:
+    -
+      value: 'April 28, 2027, 6pm, Riverbend'
+  fw_row_list:
+    -
+      entity: dfd3d1cd-008b-5081-83be-73f78da9fa2a

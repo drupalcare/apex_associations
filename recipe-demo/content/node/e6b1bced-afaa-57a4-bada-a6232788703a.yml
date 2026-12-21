@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: e6b1bced-afaa-57a4-bada-a6232788703a
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    f087a9b8-cd76-52e8-a023-dd7a25f2d9bb: node
+    fa50583f-acc9-533e-876c-f7408cc6d06a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'HB 412 clears committee with our amendment intact'
+  created:
+    -
+      value: 1796130000
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-hb-412-clears-committee-with-our-amendment-intact
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"HB 412 clears committee with our amendment intact"}'
+  fw_row_address:
+    -
+      title: 'HB 412 clears committee with our amendment intact'
+      options: {  }
+      target_uuid: f087a9b8-cd76-52e8-a023-dd7a25f2d9bb
+      uri: 'internal:/news/hb-412-clears-committee'
+  fw_row_facet:
+    -
+      value: advocacy
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'August 3, 2026'
+  fw_row_label:
+    -
+      value: Advocacy
+  fw_row_list:
+    -
+      entity: fa50583f-acc9-533e-876c-f7408cc6d06a
+  fw_row_text:
+    -
+      value: '<p>The Housing Abundance Act leaves committee with the transit clause our members wrote. A vote of the house is next.</p>'
+      format: fw_basic

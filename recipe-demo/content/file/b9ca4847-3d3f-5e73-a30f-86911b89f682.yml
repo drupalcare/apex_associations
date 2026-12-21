@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: b9ca4847-3d3f-5e73-a30f-86911b89f682
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-seawall-walk-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-seawall-walk-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 15140
+  status:
+    -
+      value: true

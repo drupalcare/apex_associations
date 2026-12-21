@@ -1,0 +1,50 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 2272cf78-47bf-571b-892d-794ecc905cc0
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    eb502e68-f735-5417-9083-6d66106cff97: node
+    23f990bd-e94c-5c5d-ad8e-028d7ced366d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Nominations open for three seats on the board'
+  created:
+    -
+      value: 1795953600
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-nominations-open-for-three-seats-on-the-board-2
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_address:
+    -
+      title: 'Nominations open for three seats on the board'
+      options: {  }
+      target_uuid: eb502e68-f735-5417-9083-6d66106cff97
+      uri: 'internal:/news/board-nominations-open'
+  fw_row_kicker:
+    -
+      value: Governance
+  fw_row_list:
+    -
+      entity: 23f990bd-e94c-5c5d-ad8e-028d7ced366d

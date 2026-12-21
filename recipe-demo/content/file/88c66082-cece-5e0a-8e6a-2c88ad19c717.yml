@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 88c66082-cece-5e0a-8e6a-2c88ad19c717
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-region-coast-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-region-coast-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14940
+  status:
+    -
+      value: true

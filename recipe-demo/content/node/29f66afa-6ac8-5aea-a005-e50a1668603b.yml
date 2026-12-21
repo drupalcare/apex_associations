@@ -1,0 +1,58 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 29f66afa-6ac8-5aea-a005-e50a1668603b
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    46220f52-c7d3-58e8-a8d5-6ae0bbe7810c: file
+    0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: International
+  created:
+    -
+      value: 1795903200
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-international-140-a-year
+  path:
+    -
+      langcode: en
+      alias: null
+  fw_row_figure:
+    -
+      value: '$140 a year'
+  fw_row_image:
+    -
+      alt: 'International membership'
+      title: ''
+      width: 1600
+      height: 1200
+      entity: 46220f52-c7d3-58e8-a8d5-6ae0bbe7810c
+  fw_row_kicker:
+    -
+      value: 'Do you work outside the region?'
+  fw_row_list:
+    -
+      entity: 0ab42f18-1f4f-5b4c-ad01-fd6e7c944a9d
+  fw_row_text:
+    -
+      value: '<p>International, $140 a year</p><ul><li>Everything in Full except the legal helpline</li><li>The helpline covers local law only</li><li>Switch when you next renew</li><li>Pay in four parts if you like</li></ul>'
+      format: fw_basic

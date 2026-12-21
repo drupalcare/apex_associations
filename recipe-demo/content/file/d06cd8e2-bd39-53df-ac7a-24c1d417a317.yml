@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: d06cd8e2-bd39-53df-ac7a-24c1d417a317
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-grade-early-career-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-grade-early-career-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 14329
+  status:
+    -
+      value: true

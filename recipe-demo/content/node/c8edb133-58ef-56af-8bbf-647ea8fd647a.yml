@@ -1,0 +1,472 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: c8edb133-58ef-56af-8bbf-647ea8fd647a
+  bundle: apex_event
+  default_langcode: en
+  depends:
+    b9ca4847-3d3f-5e73-a30f-86911b89f682: file
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Estuary flood defense site walk'
+  created:
+    -
+      value: 1797815529
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-page-event
+  path:
+    -
+      alias: /events/site-walks
+      langcode: en
+  apex_event_attendance_mode:
+    -
+      value: offline
+  apex_event_end:
+    -
+      value: '2027-01-13T19:00:00'
+  apex_event_start:
+    -
+      value: '2027-01-13T16:00:00'
+  apex_event_status:
+    -
+      value: scheduled
+  apex_event_type:
+    -
+      value: workshop
+  apex_featured_image:
+    -
+      alt: 'Four people in hard hats walk along the top of a seawall'
+      title: ''
+      width: 1600
+      height: 1067
+      entity: b9ca4847-3d3f-5e73-a30f-86911b89f682
+  apex_sections:
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 057b4c23-fe10-59e8-a5a8-00420201faa0
+          bundle: two_columns_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_left_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 837e5c84-4df3-5088-b916-e0650d131519
+                  bundle: hero_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Walk the new Harbor Cities seawall with the engineers and planners who argued over its height. It takes three hours, and there are no slides.</p>'
+                      format: fw_basic
+                  pb_content_svg_hero:
+                    -
+                      value: 'apex_associations:associations-seawall-walk-3794ba'
+                  pb_content_title:
+                    -
+                      value: 'Estuary flood defense site walk'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h1
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-hero-walk-i1
+                  pb_display_hero:
+                    -
+                      value: pb__ds_bottom_left
+          pb_content_right_column:
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: c73aeb86-737e-5de9-911f-15a68e031ccc
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Wednesday, January 13, 2027, 10am to 1pm</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: When
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-hero-walk-i2
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: d2698e46-61c0-5f1f-b7b8-93578385e773
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>The harbor steps, Quay Street, Harbor Cities</p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: Where
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-hero-walk-i3
+            -
+              entity:
+                _meta:
+                  version: '1.0'
+                  entity_type: paragraph
+                  uuid: 60e0e5b9-d331-5e40-812f-fa40612c1e17
+                  bundle: simple_bundle
+                  default_langcode: en
+                default:
+                  status:
+                    -
+                      value: true
+                  behavior_settings:
+                    -
+                      value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
+                  pb_content_body:
+                    -
+                      value: '<p>Planners at any stage, from any chapter. <a href="/events-calendar">See all events</a></p>'
+                      format: fw_basic
+                  pb_content_title:
+                    -
+                      value: 'Who it is for'
+                  pb_content_title_alignment:
+                    -
+                      value: left
+                  pb_content_title_tag:
+                    -
+                      value: h2
+                  pb_display_bg_opacity:
+                    -
+                      value: 100
+                  pb_display_css_classes:
+                    -
+                      value: hx-it-content-page-event-hero-walk-i4
+          pb_display_2c_anim:
+            -
+              value: slide
+          pb_display_2c_anim_ms:
+            -
+              value: 300
+          pb_display_2c_expand:
+            -
+              value: true
+          pb_display_2c_icn:
+            -
+              value: chevron
+          pb_display_2c_icn_pos:
+            -
+              value: edge
+          pb_display_2c_l_def:
+            -
+              value: open
+          pb_display_2c_l_stk:
+            -
+              value: false
+          pb_display_2c_l_tgl:
+            -
+              value: false
+          pb_display_2c_r_def:
+            -
+              value: open
+          pb_display_2c_r_stk:
+            -
+              value: false
+          pb_display_2c_r_tgl:
+            -
+              value: false
+          pb_display_2c_stk_top:
+            -
+              value: 0
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-two-col pb-sl-two-col--hero-text hx-sc-features-two-columns-hero-text'
+          pb_display_layout_breakpoints:
+            -
+              value: pb__992
+          pb_display_two_columns:
+            -
+              value: l8_l4
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: c142de09-7395-5c05-9477-838f3c8979f1
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<h2>The morning, stop by stop</h2>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 735fa29c-efbc-5260-86c0-d10039b9b582
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Wednesday, January 13, 2027</p><ol><li><strong>10 am</strong> Meet at the harbor steps</li><li><strong>10:30 am</strong> Walk the old wall</li><li><strong>11:30 am</strong> The Quay Street floodgate</li><li><strong>12:30 pm</strong> Questions at the pump house</li></ol><p>We finish back at the harbor steps at 1pm.</p>'
+              format: fw_basic
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 732a996e-fdca-589e-8ba7-a6397e172f2a
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Harbor Cities spent nine years arguing about one number: how high the wall should be. On this walk you stand on the answer. The wall protects the old port and the homes behind it. The engineers wanted it taller. The neighbors wanted to see the water. The planners had to write down a height that both could live with, and three of them will be there to say how.</p><p>We start at the harbor steps, where the old wall still stands, so you can see what the new one replaced. From there the path follows the top of the wall for a mile and a half. We stop at the floodgate that closes across Quay Street, at the bench that hides a pump, and at the one garden whose owner said no until the last meeting. Each stop takes fifteen minutes. It begins with the person who made the decision telling you what they would do differently.</p><ul><li><strong>Wear boots</strong> The path is flat but wet, and the wind comes straight off the water.</li><li><strong>Bring a question</strong> Above all if your town is about to draw its first flood map.</li><li><strong>Read first</strong> <a href="/resources/flood-risk-practice-note-12">Practice Note 12: Flood Risk</a> explains the standard the wall was built to.</li><li><strong>Stay for lunch</strong> The <a href="/chapters/harbor-cities">Harbor Cities Chapter</a> knows a good place on the quay.</li></ul>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Nine years, one number'
+          pb_content_title_alignment:
+            -
+              value: left
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-text pb-sl-text--brief hx-sc-intro-simple-brief'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 66c905c2-73e0-59fa-aa03-36a03b2ebc96
+          bundle: simple_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_body:
+            -
+              value: '<p>Tell us who is coming, so nobody is left behind at the steps.</p>'
+              format: fw_basic
+          pb_content_title:
+            -
+              value: 'Register for the walk'
+          pb_content_title_tag:
+            -
+              value: h2
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-prose-simple
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: 6cf43ae5-9dbc-5f78-8071-ee638b144394
+          bundle: webform_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_webform:
+            -
+              target_id: fw_register_site_walks
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: 'pb-sl-form pb-sl-form--panel hx-sc-form-panel'
+    -
+      entity:
+        _meta:
+          version: '1.0'
+          entity_type: paragraph
+          uuid: d8003c4e-3771-58bf-827d-27e70448773d
+          bundle: image_bundle
+          default_langcode: en
+        default:
+          status:
+            -
+              value: true
+          behavior_settings:
+            -
+              value: {  }
+          revision_translation_affected:
+            -
+              value: true
+          pb_content_svg_image:
+            -
+              value: 'apex_associations:associations-site-walk-0f7f94'
+          pb_content_title_position:
+            -
+              value: above
+          pb_display_bg_opacity:
+            -
+              value: 100
+          pb_display_css_classes:
+            -
+              value: hx-sc-band-image
+  apex_summary:
+    -
+      value: 'Walk the new Harbor Cities seawall with the engineers and planners who argued over its height. It takes three hours, and there are no slides.'
+  field_meta_tags:
+    -
+      value: '{"description":"Walk the new Harbor Cities seawall with the engineers and planners who argued over its height. January 13, 2027, 10am to 1pm."}'

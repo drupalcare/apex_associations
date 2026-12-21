@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 906cf879-58bb-5ec0-86cd-cbe55f4c3165
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-staff-sarah-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-staff-sarah-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 17306
+  status:
+    -
+      value: true

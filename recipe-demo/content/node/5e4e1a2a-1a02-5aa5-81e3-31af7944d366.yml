@@ -1,0 +1,65 @@
+_meta:
+  version: '1.0'
+  entity_type: node
+  uuid: 5e4e1a2a-1a02-5aa5-81e3-31af7944d366
+  bundle: fw_list_row
+  default_langcode: en
+  depends:
+    054bd4b5-736f-588f-8e75-be425acee508: node
+    fa50583f-acc9-533e-876c-f7408cc6d06a: taxonomy_term
+default:
+  status:
+    -
+      value: true
+  uid:
+    -
+      target_id: 1
+  title:
+    -
+      value: 'Practice advice line now answers until 6pm on weekdays'
+  created:
+    -
+      value: 1796140800
+  promote:
+    -
+      value: false
+  sticky:
+    -
+      value: false
+  revision_translation_affected:
+    -
+      value: true
+  apex_css_class:
+    -
+      value: hx-pg-record-practice-advice-line-now-answers-until-6pm-on-weekdays
+  path:
+    -
+      langcode: en
+      alias: null
+  field_meta_tags:
+    -
+      value: '{"title":"Practice advice line now answers until 6pm on weekdays"}'
+  fw_row_address:
+    -
+      title: 'Practice advice line now answers until 6pm on weekdays'
+      options: {  }
+      target_uuid: 054bd4b5-736f-588f-8e75-be425acee508
+      uri: 'internal:/news/advice-line-hours'
+  fw_row_facet:
+    -
+      value: member-services
+    -
+      value: '2026'
+  fw_row_kicker:
+    -
+      value: 'November 9, 2026'
+  fw_row_label:
+    -
+      value: 'Member services'
+  fw_row_list:
+    -
+      entity: fa50583f-acc9-533e-876c-f7408cc6d06a
+  fw_row_text:
+    -
+      value: '<p>A call about a report, a hearing or a hard conversation now reaches a planner until the end of the working day.</p>'
+      format: fw_basic

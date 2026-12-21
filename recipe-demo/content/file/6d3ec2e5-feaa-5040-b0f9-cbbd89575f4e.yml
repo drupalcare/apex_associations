@@ -1,0 +1,24 @@
+_meta:
+  version: '1.0'
+  entity_type: file
+  uuid: 6d3ec2e5-feaa-5040-b0f9-cbbd89575f4e
+  default_langcode: en
+default:
+  uid:
+    -
+      target_id: 1
+  filename:
+    -
+      value: associations-benefit-career-art.png
+  uri:
+    -
+      value: 'public://hatchout/associations-benefit-career-art.png'
+  filemime:
+    -
+      value: image/png
+  filesize:
+    -
+      value: 26545
+  status:
+    -
+      value: true
