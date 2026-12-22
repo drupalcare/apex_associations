@@ -2865,8 +2865,10 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
 
 @media (min-width: 62rem) {
   body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .hero-bundle-inner {
+    --pb-pattern-keyline-inset: 0;
+
     min-block-size: 694px;
-    padding: 48px 78px 48px 26px;
+    padding: 0 0 0 26px;
   }
 
   body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-hero-keyline.hx-sc-hero-keyline.hx-sc-hero-keyline .hero-bundle-inner > .pb-ui-row:not(.pb-hero__text-wrapper) {
@@ -2889,7 +2891,7 @@ body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles.paragraphs-bun
     align-content: center;
     inline-size: 100%;
     max-inline-size: none;
-    padding: 26px;
+    padding: 74px 26px;
   }
 
   /* Openings without a picture: the first words at the right of the title. */
