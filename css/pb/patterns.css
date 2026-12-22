@@ -66,7 +66,7 @@ body.hx-pg-about .apex-main .pb-sl-carousel--image:is(.hx-sc-gallery-carousel-im
   }
 }
 
-body:is(.hx-pg-about, .hx-pg-project-case-study) .apex-main .pb-sl-two-col--broadsheet:is(.hx-sc-features-two-columns-broadsheet, .hx-sc-features-two-columns-broadsheet *) {
+body:is(.hx-pg-about, .hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-main .pb-sl-two-col--broadsheet:is(.hx-sc-features-two-columns-broadsheet, .hx-sc-features-two-columns-broadsheet *) {
   padding-inline: 0;
 }
 
@@ -96,32 +96,32 @@ body:is(.hx-pg-landing-campaign, .hx-pg-landing-certification, .hx-pg-landing-co
   border-radius: 6px;
 }
 
-body.hx-pg-project-case-study .apex-main .pb-u-image-full:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-svg {
+body:is(.hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-main .pb-u-image-full:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-svg {
   display: block;
   height: 100%;
 }
 
 @media (min-width: 62rem) {
-  body.hx-pg-project-case-study .apex-main .pb-hero:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-hero__text-inner.pb-hero__text-inner {
+  body:is(.hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-main .pb-hero:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-hero__text-inner.pb-hero__text-inner {
     max-width: 34rem;
   }
 }
 
 @media (max-width: 47.99rem) {
-  body.hx-pg-project-case-study .apex-main :is(.pb-hero, .hero-bundle-inner):is(.hx-sc-hero-caption, .hx-sc-hero-caption *) {
+  body:is(.hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-main :is(.pb-hero, .hero-bundle-inner):is(.hx-sc-hero-caption, .hx-sc-hero-caption *) {
     display: block;
     height: auto;
     max-height: none;
     min-block-size: 0;
   }
 
-  body.hx-pg-project-case-study .apex-main .pb-hero:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-u-image-full.pb-u-image-full {
+  body:is(.hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-main .pb-hero:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-u-image-full.pb-u-image-full {
     position: static;
     height: 230px;
   }
 
-  body.hx-pg-project-case-study .apex-main .pb-hero:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-hero__text-wrapper.pb-hero__text-wrapper,
-  body.hx-pg-project-case-study .apex-main .pb-hero:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-hero__text-inner.pb-hero__text-inner {
+  body:is(.hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-main .pb-hero:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-hero__text-wrapper.pb-hero__text-wrapper,
+  body:is(.hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-main .pb-hero:is(.hx-sc-hero-caption, .hx-sc-hero-caption *) .pb-hero__text-inner.pb-hero__text-inner {
     position: static;
     width: auto;
     max-width: none;
@@ -296,7 +296,7 @@ body.hx-pg-listing-faq .apex-main .pb-sl:is(.hx-sc-features-two-columns-layout, 
   padding: 0;
 }
 
-body.hx-pg-contact-join .apex-main .pb-svg:is(.hx-sc-features-two-columns-signup, .hx-sc-features-two-columns-signup *) {
+body:is(.hx-pg-contact-join, .hx-pg-page-get-volunteer, .hx-pg-page-planner-registration, .hx-pg-page-renew-your-membership) .apex-main .pb-svg:is(.hx-sc-features-two-columns-signup, .hx-sc-features-two-columns-signup *) {
   overflow: hidden;
   border-radius: 6px;
 }
@@ -351,12 +351,12 @@ body.hx-pg-page-dues .apex-main .vvj-pattern.vvj-pattern.vvj-pattern:is(.hx-sc-r
   }
 }
 
-body.hx-pg-article-ethics .apex-main .pb-col-left:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) .pb-layout-col__content {
+body:is(.hx-pg-article-ethics, .hx-pg-page-about-this-design, .hx-pg-page-annual-financials, .hx-pg-page-cannot-afford-dues, .hx-pg-page-careers-association) .apex-main .pb-col-left:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) .pb-layout-col__content {
   display: grid;
   gap: 16px;
 }
 
-body.hx-pg-article-ethics .apex-main .pb-image__wrapper:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) {
+body:is(.hx-pg-article-ethics, .hx-pg-page-about-this-design, .hx-pg-page-annual-financials, .hx-pg-page-cannot-afford-dues, .hx-pg-page-careers-association) .apex-main .pb-image__wrapper:is(.hx-sc-features-two-columns-sticky-aside, .hx-sc-features-two-columns-sticky-aside *) {
   overflow: hidden;
   border-radius: 6px;
 }

@@ -58,6 +58,11 @@
   background-color: var(--r-button-background-hover);
 }
 
+/* The label span takes APEX's menu text color (var(--r-menu-text)); it follows the button's own color instead. */
+.hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]) .apex-menu__url-title {
+  color: inherit;
+}
+
 /* Directory quick-find label (css/regions/directory-find.css) in the box titles' color. */
 .apex-associations-directory__find-label {
   color: var(--r-heading);
@@ -252,7 +257,7 @@ body:is(.hx-pg-error-page, .hx-pg-landing-join, .hx-pg-page-dues, .hx-pg-page-si
 }
 
 body:is(.hx-pg-error-page, .hx-pg-landing-join, .hx-pg-page-sitemap) .apex-main .vvj-pattern:is(.hx-sc-rows-vvjf-plans, .hx-sc-rows-vvjf-plans *) .vvj-media {
-  background: url("images/associations-grade-international.svg") center/cover;
+  background: url("../../images/pb-svg-icons/associations-grade-international.svg") center/cover;
 }
 
 body:is(.hx-pg-error-page, .hx-pg-landing-join, .hx-pg-page-sitemap) .apex-main .vvjf.vvj-pattern--vvjf-plans:is(.hx-sc-rows-vvjf-plans, .hx-sc-rows-vvjf-plans *) .flipbox-front .vvj-title {
@@ -274,7 +279,7 @@ body:is(.hx-pg-landing-advocacy, .hx-pg-landing-certification, .hx-pg-landing-he
 }
 
 body.hx-pg-home .apex-main .vvj-pattern.vvjt.vvj-pattern--vvjt-contents:is(.hx-sc-rows-vvjt-contents, .hx-sc-rows-vvjt-contents *) .vvj-media {
-  background: url("images/associations-grade-international.svg") center/cover;
+  background: url("../../images/pb-svg-icons/associations-grade-international.svg") center/cover;
 }
 
 body.hx-pg-about-leadership .apex-main .pb-sl-alert--bulletin .pb-alert__state-icon svg {
@@ -376,12 +381,12 @@ body.hx-pg-landing-help .apex-page .apex-main .node__content.node__content > :nt
 }
 
 /* Resource page: the first link is the main button. */
-.hx-pg-page-resource .apex-page .apex-main .hx-sc-features-two-columns-picture-text .pb-col-right .field--name-pb-content-body > p:has(> a + a) > a:first-child {
+:is(.hx-pg-page-resource, .hx-pg-page-model-ordinance, .hx-pg-page-parking-toolkit, .hx-pg-page-staff-templates) .apex-page .apex-main .hx-sc-features-two-columns-picture-text .pb-col-right .field--name-pb-content-body > p:has(> a + a) > a:first-child {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
 }
 
-.hx-pg-page-resource .apex-page .apex-main .hx-sc-features-two-columns-picture-text .pb-col-right .field--name-pb-content-body > p:has(> a + a) > a:first-child:is(:hover, :focus-visible) {
+:is(.hx-pg-page-resource, .hx-pg-page-model-ordinance, .hx-pg-page-parking-toolkit, .hx-pg-page-staff-templates) .apex-page .apex-main .hx-sc-features-two-columns-picture-text .pb-col-right .field--name-pb-content-body > p:has(> a + a) > a:first-child:is(:hover, :focus-visible) {
   color: var(--r-button-text-hover);
   background-color: var(--r-button-background-hover);
 }
@@ -411,6 +416,8 @@ body.hx-pg-landing-help .apex-page .apex-main .node__content.node__content > :nt
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
+  /* Font icons take PB's button text color (white); on a bare card they take the svg icons' green. */
+  --r-button-text: #3e6f4a;
 
   border-color: transparent;
   box-shadow: none;
@@ -426,14 +433,14 @@ body.hx-pg-landing-help .apex-page .apex-main .node__content.node__content > :nt
 }
 
 /* Inner pages, round 36: the colors of the cards and openings. */
-body .apex-page .apex-main :is(.hx-pg-landing-campaign, .hx-pg-landing-conference, .hx-pg-landing-certification, .hx-pg-contact-join) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
+body .apex-page .apex-main :is(.hx-pg-landing-campaign, .hx-pg-landing-conference, .hx-pg-landing-certification, .hx-pg-contact-join, .hx-pg-page-get-volunteer, .hx-pg-page-planner-registration, .hx-pg-page-renew-your-membership) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
 body .apex-page .apex-main .hx-pg-listing-faq .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
 body .apex-page .apex-main .hx-pg-landing-join .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:last-child,
 body .apex-page .apex-main .hx-pg-page-dues .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
   background-color: transparent;
 }
 
-body .apex-page .apex-main :is(.hx-pg-landing-campaign, .hx-pg-landing-conference, .hx-pg-landing-certification, .hx-pg-contact-join) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup > .pb-ui-inner > .pb-content__full > .pb-two-columns > :is(.pb-col-left, .pb-col-right),
+body .apex-page .apex-main :is(.hx-pg-landing-campaign, .hx-pg-landing-conference, .hx-pg-landing-certification, .hx-pg-contact-join, .hx-pg-page-get-volunteer, .hx-pg-page-planner-registration, .hx-pg-page-renew-your-membership) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup > .pb-ui-inner > .pb-content__full > .pb-two-columns > :is(.pb-col-left, .pb-col-right),
 body .apex-page .apex-main .hx-pg-listing-faq .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout > .pb-ui-inner > .pb-content__full > .pb-two-columns > :is(.pb-col-left, .pb-col-right),
 body .apex-page .apex-main .hx-pg-landing-join .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:last-child > .pb-ui-inner > .pb-content__full > .pb-two-columns > :is(.pb-col-left, .pb-col-right),
 body .apex-page .apex-main .hx-pg-page-dues .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout > .pb-ui-inner > .pb-content__full > .pb-two-columns > :is(.pb-col-left, .pb-col-right) {
@@ -491,6 +498,9 @@ body .apex-page .apex-main .hx-pg-listing-planners .paragraphs-bundles.paragraph
 }
 
 body .apex-page .apex-main .hx-pg-listing-planners .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset > .pb-ui-inner.pb-ui-inner {
+  /* The green link is 3.71:1 on this panel; one step darker reads 5.02:1. */
+  --r-link: #2f5a39;
+
   background-color: #dec9c6;
 }
 
