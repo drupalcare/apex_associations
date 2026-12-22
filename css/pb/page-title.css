@@ -1,59 +1,50 @@
 /* cspell:ignore coverline keyline */
 /**
  * @file
- * APEX Associations: the page heading (h1) where a Paragraphs Bundles pattern sets its own size, drawn as in the mockup.
- *
- * Source: the approved mockup, mockups/view/associations/v001: conference.html `.as-cover { --apex-display-md }`,
- * newsroom.html `.apex-main .pb-sl-listing--gazette h1.pb-content__title`, chapter-detail.html
- * `.apex-main .pb-sl-two-col--hero-text h1.pb-content__title`, person-detail.html `.as-res h1`, and the system pages'
- * `.sys h1.sys__title` (the same on all 12 sites).
- * Outside any cascade layer: the apex_patterns rules these replace are outside any layer too (pb-sl-hero--coverline.css,
- * pb-sl-two-col.css at 0,5,0, the gazette listing), so the general title size in css/regions/page-title.css loses to them.
+ * APEX Associations: the page heading where a Paragraphs Bundles pattern sets its own size.
+ * Outside any cascade layer: the apex_patterns title rules sit outside any layer, so a layered title size loses to them.
  */
 
-/* Conference cover: 30px on a phone growing to 42px. */
+/* Conference cover. */
 .paragraphs-bundles.pb-sl.hx-sc-hero-coverline {
   --apex-display-md: clamp(1.875rem, 1.2rem + 2vw, 2.625rem);
 }
 
-/* Newsroom head (gazette listing). */
+/* Newsroom head. */
 .apex-main .paragraphs-bundles.hx-sc-rows-views-gazette h1.pb-content__title {
   margin-block-end: 20px;
   font-size: clamp(2.125rem, 1.4rem + 2.6vw, 3.375rem);
   line-height: 1.12;
 }
 
-/* Chapter and event heads (picture beside the text). */
+/* Chapter and event heads. */
 .apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col--hero-text h1.pb-content__title.pb-content__title {
   font-size: clamp(2rem, 1.3rem + 2vw, 2.875rem);
   line-height: 1.12;
 }
 
-/* Person and resource heads (portrait or cover beside the text; the heading sits in the text field there). */
+/* Person and resource heads. */
 .apex-main .paragraphs-bundles.pb-sl.pb-sl-two-col--picture-text :is(h1.pb-content__title.pb-content__title, .field--name-pb-content-body h1) {
   margin-block-end: 14px;
   font-size: clamp(2.125rem, 1.4rem + 2.2vw, 3.125rem);
   line-height: 1.12;
 }
 
-/* Caption hero head (case study detail): mockup `.as-cap h1.pb-content__title`, 2rem to 2.875rem on a 1.12 line. */
 .apex-main .paragraphs-bundles.pb-sl-hero.hx-sc-hero-caption .pb-hero__text-inner h1.pb-content__title.pb-content__title {
   font-size: clamp(2rem, 1.3rem + 2vw, 2.875rem);
   line-height: 1.12;
 }
 
-/* Keyline hero head (help): mockup `.as-keyline ... .pb-content__title { font-weight: 700 }`. */
 .apex-main .paragraphs-bundles.pb-hero.pb-pattern--hero-keyline .pb-hero__text-inner h1.pb-content__title.pb-content__title {
   font-weight: 700;
 }
 
-/* Article head (Essay pattern): mockup `.as-article .pb-sl-text--essay h1.pb-content__title`, 2.125rem to 3.375rem. */
 .paragraphs-bundles.pb-sl.pb-sl-text--essay h1.pb-content__title.pb-content__title {
   font-size: clamp(2.125rem, 1.4rem + 2.6vw, 3.375rem);
   line-height: 1.12;
 }
 
-/* The system pages (page not found, site map). */
+/* The system pages. */
 :is(.hx-pg-error-page, .hx-pg-page-sitemap, .hx-pg-page-not-found) .paragraphs-bundles.pb-sl.hx-sc-intro-simple-intro h1.pb-content__title {
   font-size: clamp(2.1rem, 1.6rem + 2vw, 3.2rem);
   line-height: 1.1;

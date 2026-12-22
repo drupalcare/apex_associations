@@ -1,14 +1,10 @@
 /**
  * @file
- * APEX Associations: the page title (first h1) on inner pages, type only.
- * Values from the mockup's own title rule (hatchout_eggs/mockups/view/associations/v001, .hero h1: 2.125rem growing to 3.375rem
- * on a 1.12 line, bold), measured against the site at 1440 and 390 on 2026-12-13.
+ * APEX Associations: the page title on inner pages, type only.
  */
 
 @layer apex.subtheme {
-  /* APEX sizes every h1 from --apex-h1-font-size (apex-typography-base.css) and the block title h1.title-text from
-     --apex-title-sm (below 62rem) and --apex-title-lg, the latter with a rule outside any cascade layer, so the size is
-     set through the three values on the page's main and title regions, never by fighting the rule. */
+  /* Size comes from three custom properties because APEX sets the title size in a rule outside any cascade layer. */
   .apex-main {
     --apex-h1-font-size: clamp(2.125rem, 1.4rem + 2.6vw, 3.375rem);
   }
@@ -18,7 +14,7 @@
     --apex-title-lg: clamp(2.125rem, 1.4rem + 2.6vw, 3.375rem);
   }
 
-  /* A 1.12 line on the title, as in the mockup (.hero h1). */
+  /* A 1.12 line on the title. */
   .apex-main h1,
   .apex-title h1.title-text {
     line-height: 1.12;

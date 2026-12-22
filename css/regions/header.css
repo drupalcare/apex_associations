@@ -2,18 +2,10 @@
 /**
  * @file
  * APEX Associations: the header region, layout and type only.
- *
- * Source: the approved mockup, mockups/view/associations/v001/home.html (.apex-header).
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * Verdicts (CSS-10): SUB, Associations' own look; APEX has no setting for the
- * logo size, the search box shape or a row of links above the logo; APEX's header
- * presets only center the logo, so the two rows are laid out here as a grid
- * (grid rows, not the presets' order rules). The fonts and the site name size are
- * APEX settings, written by mockup-to-spec.py.
  */
 
 @layer apex.subtheme {
-  /* Logo 64px high, as in the mockup. */
+  /* Logo. */
   .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
     inline-size: auto;
     block-size: calc(var(--apex-px48) + var(--apex-px16));
@@ -28,8 +20,7 @@
     margin: 0;
   }
 
-  /* The search box: one rounded field, 300px wide; its button row (Drupal's form
-     actions wrapper, which the block has no class of its own for) is kept for screen readers only. */
+  /* The search box; its button row stays for screen readers only. */
   .hx-sc-search .apex-search-box__input {
     inline-size: calc(var(--apex-px48) * 6 + var(--apex-px12));
     border-radius: var(--apex-radius-full);
@@ -44,7 +35,7 @@
     white-space: nowrap;
   }
 
-  /* Two rows, as in the mockup: the account links and search above; the logo on the left and the Directory button on the right below (css/regions/directory.css). */
+  /* Two rows: account links and search above; logo and Directory button below. */
   .apex-header__inner:has(> .hx-sc-menu-block-useraccountmenu) {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -53,7 +44,6 @@
     padding-block: 0 var(--apex-px12);
   }
 
-  /* The utility row: at least 50px high with a 1px line under it in the border role, the search 24px after the links, as in the mockup (.util, .util__row). */
   .hx-sc-menu-block-useraccountmenu,
   .hx-sc-search {
     display: flex;
@@ -67,18 +57,17 @@
     padding-inline-start: var(--apex-px24);
   }
 
-  /* The search form keeps no margins of its own, so the row stays 50px. */
+  /* The search form keeps no margins of its own. */
   .hx-sc-search :where(form, .form-item) {
     margin: 0;
   }
 
-  /* 22px between the utility links, as in the mockup (.util ul). */
   .hx-sc-menu-block-useraccountmenu .apex-menu__menubar {
     flex: 1 1 auto;
     gap: calc(var(--apex-px20) + var(--apex-px2));
   }
 
-  /* The menu fills the row so Log in, Renew and Join can sit at its end. */
+  /* The menu fills the row so the utility links sit at its end. */
   .hx-sc-menu-block-useraccountmenu .apex-menu__inner {
     display: flex;
     flex: 1 1 auto;
@@ -109,7 +98,6 @@
     justify-self: end;
   }
 
-  /* Help, Job Board and Contact on the left; Log in, Renew and Join on the right, in that order, as in the mockup. */
   :where(.hx-sc-menu-block-useraccountmenu) .apex-menu__item:has(> [href="/user/login"]) {
     order: 1;
     margin-inline-start: auto;
@@ -123,13 +111,12 @@
     order: 3;
   }
 
-  /* "Join": a bold pill, as in the mockup (colors: css/scheme/apex_associations-scheme.css). */
   .hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]) {
     border-radius: var(--apex-radius-full);
     font-weight: var(--apex-font-bold);
   }
 
-  /* The utility links: 16px, no padding, 32px high, 22px apart, as in the mockup (.util). The variables are the APEX menu's own (apex_menu/css/base/apex-menu-variables.css:46-49,122), set on the menu. */
+  /* The utility links. */
   .hx-sc-menu-block-useraccountmenu.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
@@ -141,20 +128,18 @@
     min-block-size: var(--apex-px32);
   }
 
-  /* "Join": 4px by 16px inside, as the mockup's pill. */
   .hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]) {
     padding-block: var(--apex-px4);
     padding-inline: var(--apex-px16);
   }
 
-  /* The search field: 38px high, 16px inside, as in the mockup (.search input). */
+  /* The search field. */
   .hx-sc-search .apex-search-box__input {
     min-block-size: calc(var(--apex-px32) + var(--apex-px4) + var(--apex-px2));
     padding-block: 0;
     padding-inline: var(--apex-px16);
   }
 
-  /* Below 75rem the mockup shows only the logo and the Directory button: the utility links and the search are hidden (.util is display:none until 75rem). */
   @media (max-width: 74.99rem) {
     .hx-sc-menu-block-useraccountmenu,
     .hx-sc-search {
@@ -167,7 +152,6 @@
     }
   }
 
-  /* Phone: a 72px row, the logo 44px high (52px wide), the row 14px above and below it, as in the mockup (.crest min-height 72px; .crest .brand img 52px). */
   @media (max-width: 47.99rem) {
     .apex-header__inner:has(> .hx-sc-menu-block-useraccountmenu) {
       min-block-size: calc(var(--apex-px48) + var(--apex-px24));
@@ -178,7 +162,7 @@
       block-size: calc(var(--apex-px32) + var(--apex-px12));
     }
 
-    /* The slogan is left out on a phone, as in the mockup (.brand .brand__slogan: display none). */
+    /* The slogan is left out on a phone. */
     .hx-sc-site-logo .site-slogan {
       display: none;
     }

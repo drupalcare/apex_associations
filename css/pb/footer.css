@@ -1,15 +1,9 @@
 /**
  * @file
  * APEX Associations: the footer's Paragraphs Bundles content, social links and footer menus.
- *
- * Source: the approved mockup, mockups/view/associations/v001/home.html (.foot, .base).
- * Colors are not here: the scheme sets them per region (CSS-98, CSS-87).
- * In css/pb/ because Paragraphs Bundles sizes its icons and links outside any layer
- * (website rule CSS-88); every selector names the footer block class.
+ * Outside any cascade layer so it beats Paragraphs Bundles and apex_patterns rules.
  */
 
-/* The logo on its chip: 57x48 with 8px all round, 8px corners, the footer's light form ground (mockup .chip). It shares
- * the first row with the brand name, which is set in 12px past the chip (mockup .brand gap 12px). */
 .apex-footer .hx-sc-footer-block > .hx-sc-band-image {
   grid-row: 1;
   grid-column: 1;
@@ -41,8 +35,6 @@
   padding: 0;
 }
 
-/* Brand name from the first line of the brand paragraph: 26px bold heading font, line 1.15, centered on the 64px chip
- * (mockup .brand__name). */
 .apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles p:first-child {
   display: flex;
   align-items: center;
@@ -59,13 +51,13 @@
   color: var(--r-heading);
 }
 
-/* Text under the name: 14px below it, 34 characters wide (mockup .foot__brand p). */
+/* Text under the name. */
 .apex-footer .hx-sc-footer-block > .hx-sc-band-image + .paragraphs-bundles p:not(:first-child) {
   margin: 14px 0 0;
   max-inline-size: 34ch;
 }
 
-/* Heading paragraph and contact lines carry no extra space (mockup .foot h2 has 8px below, set in footer.css). */
+/* Heading paragraph and contact lines. */
 .apex-footer .hx-sc-footer-block .pb-simple__inner,
 .apex-footer .hx-sc-footer-block .pb-icon__inner {
   margin: 0;
@@ -76,12 +68,12 @@
   margin: 0;
 }
 
-/* Contact lines start at the column's edge (Paragraphs Bundles centers icon paragraphs). */
+/* Contact lines start at the column's edge. */
 .apex-footer .hx-sc-footer-block .pb-icon .pb-icon__inner {
   justify-content: flex-start;
 }
 
-/* Contact line: icon then words in one 36px row, 7.65px between (mockup .foot li a, [data-icon]::before 1.125em, .45em). */
+/* Contact line: icon, then words. */
 .apex-footer .hx-sc-footer-block .pb-icon .pb-content__full {
   display: flex;
   align-items: center;
@@ -98,7 +90,7 @@
   padding: 0;
 }
 
-/* Icon 19px (mockup 1.125em of 17px) in both the contact lines and the menus. */
+/* Contact and menu icons. */
 .apex-footer .hx-sc-footer-block .pb-icon .icon-wrapper span,
 .apex-footer .hx-sc-footer-block .pb-icon .pb-svg,
 .apex-footer .hx-sc-footer-block .pb-icon .pb-svg svg,
@@ -113,7 +105,6 @@
   margin-inline-end: 0.4781rem;
 }
 
-/* Social links: plain icon beside its name, no ring, 36px rows, 24px apart (mockup .social ul, .foot li a). */
 .apex-footer .hx-sc-social-links {
   margin-block-start: 14px;
 }
@@ -149,7 +140,7 @@
   font-size: inherit;
 }
 
-/* Footer menu row icons: 19px, 7.65px before the words (mockup .base a). */
+/* Footer menu row icons. */
 .apex-nav-footer .apex-menu__icon,
 .apex-nav-footer .apex-menu__icon svg {
   inline-size: 1.1953rem;
@@ -160,7 +151,6 @@
   margin-inline-end: 0.4781rem;
 }
 
-/* Desktop: the wide first column splits in two, logo, brand and text left with the social links under them, "Visit or call" and its lines right (mockup .foot__brand two columns, 24px apart). */
 @media (min-width: 62rem) {
   .apex-region--footer-first:has(> .hx-sc-footer-block) {
     display: grid;
@@ -173,7 +163,6 @@
     display: contents;
   }
 
-  /* The logo lies over the brand name's first row, out of the grid, so it does not make the "Visit or call" row taller. */
   .apex-region--footer-first:has(> .hx-sc-footer-block) {
     position: relative;
   }
@@ -203,7 +192,7 @@
   }
 }
 
-/* Phone: the two parts of the brand block stack 24px apart (mockup .foot__brand gap). */
+/* Phone: the brand block stacks. */
 @media (max-width: 61.99rem) {
   .apex-footer .hx-sc-footer-block {
     display: grid;

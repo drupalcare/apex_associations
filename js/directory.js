@@ -1,11 +1,6 @@
 /**
  * @file
- * APEX Associations: closes the header Directory the way people expect.
- *
- * The Directory is a native details element, so it opens and closes without
- * this file. This adds three things the browser does not do: Escape closes it
- * and puts focus back on the "Directory" button, a click outside closes it,
- * and moving keyboard focus out of it closes it.
+ * APEX Associations: closes the header Directory on Escape, outside click and focus-out.
  *
  * @param {object} Drupal
  *   The Drupal global.

@@ -2,26 +2,13 @@
  * @file
  * APEX Associations: a "Find a page" field at the top of the header Directory.
  *
- * Typing narrows the Directory to the pages whose name matches, ignoring case
- * and accents. A section with no matching page is hidden. One polite live line
- * says how many pages match. Hidden items use the hidden attribute, so they
- * also leave the tab order. Without this script there is no field and the full
- * Directory shows, as before.
+ * Typing hides non-matching pages with the hidden attribute, so they also leave
+ * the tab order; one polite live line says how many match. Without this script
+ * the full Directory shows.
  *
- * Escape: js/directory.js closes the Directory on an Escape keydown that
- * reaches the details element. When the field holds text, this file's own
- * keydown listener on the field clears it and stops the event there, so the
- * first Escape clears and the next one (field empty) closes, as before.
- *
- * No match: when the page carries the site search form (form[role="search"]
- * with a search field and a submit button; APEX's header search block), a
- * "Search the whole site for ..." button appears under the live line. It puts
- * the term into that form's own field and submits that form, so the results
- * page and the query name stay owned by the form: it posts to "/" and
- * redirects to the results view with the term (apex_search
- * ApexSearchBlockForm::submitForm()). A plain link cannot be built from the
- * markup, because the results path is not in it. Without that form, only
- * "No pages match." shows.
+ * Escape clears the field first and closes the Directory on the next press.
+ * When nothing matches, a button submits the term through the site search form
+ * (its results path is not in the markup, so a plain link cannot be built).
  *
  * @param {object} Drupal
  *   The Drupal global.
@@ -76,7 +63,7 @@
           return;
         }
 
-        // Each box with its pages and each page's folded name, read once.
+        // Each box with its pages and their folded names, read once.
         const sections = boxes.map((box) => ({
           box,
           pages: Array.from(

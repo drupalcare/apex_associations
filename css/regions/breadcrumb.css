@@ -1,11 +1,9 @@
 /**
  * @file
  * APEX Associations: the breadcrumb row on inner pages, layout and type only.
- * Values from the mockup's own breadcrumb rules (hatchout_eggs/mockups/sites/a/associations/_work, every inner page).
  */
 
 @layer apex.subtheme {
-  /* 16px text on a 1.55 line at every width, no ground of its own, as in the mockup. */
   .apex-breadcrumb {
     background: transparent;
   }
@@ -19,7 +17,6 @@
     line-height: 1.55;
   }
 
-  /* The row is as tall as its links: no padding above or below, as in the mockup. */
   .apex-breadcrumb > .apex-container__inner {
     padding-block: 0;
   }

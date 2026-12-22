@@ -1,13 +1,8 @@
 /**
  * @file
- * APEX Associations: color declarations of the theme's own CSS (website rule CSS-87).
- *
- * Only the scheme's own variables are read here; no color value and no new
- * color variable (CSS-98). Attached last, as the apex_associations/scheme
- * library.
+ * APEX Associations: color declarations of the theme's own CSS.
  */
 
-/* "Directory": heading-colored ring and words; filled when open. */
 .apex-associations-directory__toggle {
   color: var(--r-heading);
   border-color: var(--r-heading);
@@ -18,7 +13,6 @@
   background-color: var(--r-heading);
 }
 
-/* The panel: the region's background, heading-colored rules, a soft shadow. */
 .apex-associations-directory__panel {
   --apex-shadow-y: var(--apex-shadow-lg-y);
   --apex-shadow-blur: var(--apex-shadow-lg-blur);
@@ -47,7 +41,6 @@
   color: var(--r-link-hover);
 }
 
-/* "Join" in the utility row: the region's button colors, as the mockup's pill (the menu link has no class of its own, so its path names it). */
 .hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]) {
   color: var(--r-button-text);
   background-color: var(--r-button-background);
@@ -58,22 +51,20 @@
   background-color: var(--r-button-background-hover);
 }
 
-/* The label span takes APEX's menu text color (var(--r-menu-text)); it follows the button's own color instead. */
 .hx-sc-menu-block-useraccountmenu :is(.hx-sc-menu-call, [href="/why-join"]) .apex-menu__url-title {
   color: inherit;
 }
 
-/* Directory quick-find label (css/regions/directory-find.css) in the box titles' color. */
+/* Directory quick-find label in the box titles' color. */
 .apex-associations-directory__find-label {
   color: var(--r-heading);
 }
 
-/* Current page bar in the Directory (css/regions/directory.css sets its width): the link color. */
+/* Current page bar in the Directory: the link color. */
 .apex-associations-directory__page--current > .apex-associations-directory__link {
   border-inline-start-color: var(--r-link);
 }
 
-/* Content sections (css/pb/sections.css): panel rules, accent and type in the content region's roles. */
 .hx-sc-callout-alert-standing,
 .hx-sc-features-two-columns-media-row-reverse,
 .hx-sc-features-grid-figures,
@@ -82,7 +73,7 @@
   background-color: var(--r-background);
 }
 
-/* The callout's border colors are read by css/pb/sections.css (the pattern's own border rule is stronger). */
+/* css/pb/sections.css reads these; the pattern's own border rule is stronger. */
 .hx-sc-callout-alert-standing {
   --hx-edge: var(--r-border);
   --hx-accent: var(--r-button-background);
@@ -92,15 +83,11 @@
   color: var(--r-heading);
 }
 
-/* The pattern colors these paragraphs with var(--r-text) at a stronger selector; on the paragraph itself
-   --r-text is set to the heading role, which that rule then reads. */
 .hx-it-content-home-hero-campaign-i1 :where(p):first-of-type,
 .hx-sc-features-grid-figures :where(p):first-child {
   --r-text: var(--r-heading);
 }
 
-/* Paragraphs Bundles sets `color: inherit` on headings at the same weight (paragraphs-bundles-custom.css:119),
-   so these tie and win by loading later. */
 .hx-sc-features-two-columns-media-row-reverse .pb-ui-inner :where(h1),
 .hx-sc-features-three-columns-layout .pb-ui-inner :where(h2) {
   color: var(--r-heading);
@@ -110,13 +97,10 @@
   border-inline-start-color: var(--r-border);
 }
 
-/* Listing row rules in the three-column panels: the content region's border role (mockup --r-border),
-   not the pattern's own line (a 14% mix of the text role, apex_patterns css/pb-sl-base.css:22). */
 .hx-sc-features-three-columns-layout .paragraphs-bundles.pb-sl-listing--latest {
   --pb-sl-line: var(--r-border);
 }
 
-/* Hero primary and callout buttons: filled; the hero's second link: outlined (.btn--line). */
 .hx-it-content-home-hero-campaign-i1 [href],
 .hx-it-content-home-callout-renewals-i1 [href] {
   color: var(--r-button-text);
@@ -147,9 +131,7 @@
   background-color: var(--r-heading);
 }
 
-/* Shared look (round 19): VVJ accordion and tab controls. apex_form's apex-form-pb-button-revert.css gives every .button
-   inside a Paragraphs Bundles paragraph the theme's button surface (0,4,0, outside the layers), which also painted these
-   controls solid. Each rule below restores what the pattern's own stylesheet sets. */
+/* APEX's button reset paints these controls solid, so each rule restores the pattern's own look. */
 .apex-page .paragraphs-bundles .vvj-pattern .vvja-button.vvja-button {
   color: inherit;
   background-color: transparent;
@@ -179,30 +161,27 @@
   }
 }
 
-/* A heading's own field wrapper takes the heading's color; the bridge file gives a section's text color to every div. */
 .apex-page .paragraphs-bundles.paragraphs-bundles :is(h1, h2, h3, h4) :where(.apex-field, .field, .field__item) {
   color: inherit;
 }
 
-/* Section headings take the heading role, as in the mockups; Paragraphs Bundles sets them to the text color. */
 .apex-page .apex-main .paragraphs-bundles .pb-ui-inner :where(h2, h3, h4) {
   color: var(--r-heading);
 }
 
-/* Shared look of the inner pages (round 20): the tiles. The content regions' --r-background is the tile color (the mockups' .panel),
-   so the page ground around the tiles has no role and is declared here once, as the mockups' .apex-main ground. */
+/* Shared look of the inner pages: the tiles. */
 .apex-page .apex-main.apex-main,
 .apex-page .apex-main .apex-main__slot--content.apex-main__slot--content {
   background-color: #e6d3d0;
 }
 
-/* Every section of a page is a tile: the tile color and its rule. Sections with a ground of their own (dark bands) keep it. */
+/* Every section is a tile. */
 body:not(.hx-pg-page-sitemap) .apex-main :is(.node__content, :where(article.apex-ct-sections:not(:has(> .node__content)))) > * {
   border-color: var(--r-border);
   background-color: var(--r-background);
 }
 
-/* Heading row: the 4px rule above, title left, link right with an arrow. */
+/* Heading row. */
 body:not(.hx-pg-page-sitemap) .apex-main :is(.node__content, :where(article.apex-ct-sections:not(:has(> .node__content)))) > .hx-sc-prose-simple:not(:has(p, ul, ol, dl, img, figure, table)) .pb-content__full {
   border-top-color: var(--r-heading);
 }
@@ -211,18 +190,14 @@ body:not(.hx-pg-page-sitemap) .apex-main :is(.node__content, :where(article.apex
   color: var(--r-link);
 }
 
-/* The three-column section is a row of tiles, not a tile: the column panels carry the tile color. */
 body:not(.hx-pg-page-sitemap) .apex-main :is(.node__content, :where(article.apex-ct-sections:not(:has(> .node__content)))) > .hx-sc-features-three-columns-layout {
   background-color: transparent;
 }
 
-/* Flip card figures take the pattern's own color for its dark ground, not the page's text color. */
 .apex-page .vvj-pattern.vvj-pattern.vvjf.vvj-pattern--vvjf-figures :is(.flipbox-front, .flipbox-back, .vvj-count) {
   color: var(--vvj-stage-color);
 }
 
-/* Dark tiles: the figures row and the slideshow band are the heading color (mockup .as-band). The roles inside are swapped on
-   the inner wrapper, so the tile itself still reads the heading role from the section. */
 body:not(.hx-pg-page-sitemap) .apex-main :is(.node__content, :where(article.apex-ct-sections:not(:has(> .node__content)))) > :is(.pb-sl-grid--stats, .hx-sc-features-grid-figures, .pb-sl-slideshow--index) {
   border-color: var(--r-heading);
   background-color: var(--r-heading);
@@ -240,18 +215,16 @@ body:not(.hx-pg-page-sitemap) .apex-main :is(.node__content, :where(article.apex
   background-color: transparent;
 }
 
-/* The signal tabs: the dark box sits inside its tile (mockup .as-days). */
+/* The signal tabs: the dark box sits inside its tile. */
 body:not(.hx-pg-page-sitemap) .apex-main :is(.node__content, :where(article.apex-ct-sections:not(:has(> .node__content)))) > .pb-sl-tabs--signal > .pb-tabs__inner {
   background-color: var(--r-heading);
 }
 
-/* Text on the burgundy bands (round 22): the heading role is burgundy too, so titles and figures there take the light ink. */
 .apex-page .apex-main .paragraphs-bundles:is(.hx-sc-band-carousel-dockrail, .hx-sc-band-carousel-switchboard) .pb-ui-inner .pb-content__title,
 .apex-page .hx-pg-landing-conference .paragraphs-bundles.hx-sc-features-grid-icon-stats .pb-ui-inner :is(p, h3) {
   color: var(--apex-scheme-ink-light);
 }
 
-/* Pattern colors of the inner pages (round 21), ported from the mockups by lead_port2.py. */
 body:is(.hx-pg-error-page, .hx-pg-landing-join, .hx-pg-page-dues, .hx-pg-page-sitemap) .apex-main .vvjf:is(.hx-sc-rows-vvjf-plans, .hx-sc-rows-vvjf-plans *) .vvj-back-text li {
   border-bottom-color: currentColor;
 }
@@ -304,7 +277,6 @@ body.hx-pg-listing-resources .apex-main .pb-sl-grid--flip:is(.hx-sc-features-gri
 body.hx-pg-landing-advocacy .apex-main .pb-sl-grid--tasks.pb-sl-grid--tasks .icon-wrapper svg {
   fill: var(--r-link);
 }
-/* End of the ported pattern colors. */
 
 /* Footer icons follow the footer text color. */
 .apex-page .apex-footer .pb-icon .pb-svg svg,
@@ -312,14 +284,11 @@ body.hx-pg-landing-advocacy .apex-main .pb-sl-grid--tasks.pb-sl-grid--tasks .ico
   color: var(--r-text);
 }
 
-/* Round 22, home page by its mockup (home.html) */
-
-/* Links on the light ground: a darker green, 4.5:1 on the red-tinted ground. */
 .apex-page .apex-main {
   --r-link: color-mix(in srgb, #3e6f4a 78%, #000);
 }
 
-/* Six divisions: the dark green tile, full tile. */
+/* Six divisions: the dark tile. */
 .apex-page .apex-main .hx-pg-home .node__content > .hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail.hx-sc-band-carousel-dockrail {
   background-color: color-mix(in srgb, #3e6f4a 70%, #000);
 }
@@ -335,7 +304,7 @@ body.hx-pg-landing-advocacy .apex-main .pb-sl-grid--tasks.pb-sl-grid--tasks .ico
   --apex-social-youtube: #fff;
 }
 
-/* Member account and Plan Review tiles, home page by its mockup. */
+/* Member account and Plan Review tiles. */
 .hx-pg-home .apex-page:not(.hx-pg-page-sitemap) .apex-main .node__content > .hx-sc-features-two-columns-layout:has(.hx-it-content-home-quote-member-i1) {
   background-color: transparent;
 }
@@ -359,7 +328,7 @@ body.hx-pg-landing-help .apex-page .apex-main .node__content.node__content > :nt
   background-color: var(--r-button-background-hover);
 }
 
-/* Action band: dark ground, light words, gold button (the mockups). */
+/* Action band: dark ground, light words, gold button. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-prose-simple-action-band.hx-sc-prose-simple-action-band > .pb-simple__inner {
   color: #fff;
   background-color: var(--r-heading);
@@ -402,7 +371,7 @@ body.hx-pg-landing-help .apex-page .apex-main .node__content.node__content > :nt
   background-color: var(--r-button-background-hover);
 }
 
-/* Icons stand bare on the card, as the mockups draw them; layout in css/pb/sections.css. */
+/* Icons stand bare on the card. */
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats.hx-sc-features-grid-icon-stats .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
 
@@ -416,7 +385,6 @@ body.hx-pg-landing-help .apex-page .apex-main .node__content.node__content > :nt
 
 .apex-page .apex-main .paragraphs-bundles.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks.hx-sc-features-grid-tasks .pb-icon__header .icon-wrapper {
   --apex-icon-ground: transparent;
-  /* Font icons take PB's button text color (white); on a bare card they take the svg icons' green. */
   --r-button-text: #3e6f4a;
 
   border-color: transparent;
@@ -427,12 +395,12 @@ body.hx-pg-landing-help .apex-page .apex-main .node__content.node__content > :nt
   color: #3e6f4a;
 }
 
-/* Line icons keep their open shapes.  The base paints every icon shape. */
+/* Line icons keep their open shapes. */
 .apex-page .apex-main .paragraphs-bundles.pb-icon .icon-wrapper svg[fill="none"] :is(path, rect, circle, line, polyline, polygon, ellipse) {
   fill: none;
 }
 
-/* Inner pages, round 36: the colors of the cards and openings. */
+/* Inner pages: the colors of the cards and openings. */
 body .apex-page .apex-main :is(.hx-pg-landing-campaign, .hx-pg-landing-conference, .hx-pg-landing-certification, .hx-pg-contact-join, .hx-pg-page-get-volunteer, .hx-pg-page-planner-registration, .hx-pg-page-renew-your-membership) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup.hx-sc-features-two-columns-signup,
 body .apex-page .apex-main .hx-pg-listing-faq .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout,
 body .apex-page .apex-main .hx-pg-landing-join .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout:last-child,
@@ -498,13 +466,13 @@ body .apex-page .apex-main .hx-pg-listing-planners .paragraphs-bundles.paragraph
 }
 
 body .apex-page .apex-main .hx-pg-listing-planners .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset > .pb-ui-inner.pb-ui-inner {
-  /* The green link is 3.71:1 on this panel; one step darker reads 5.02:1. */
+  /* The green link is too light on this panel (3.71:1); one step darker reads 5.02:1. */
   --r-link: #2f5a39;
 
   background-color: #dec9c6;
 }
 
-/* Log in, round 32: the panel wears the heading color, its words the page ground. */
+/* Log in: the panel uses the heading color. */
 body.path-user-login.path-user-login .apex-page .apex-main .apex-region--content.apex-region--content {
   border-color: var(--r-border);
 }
@@ -541,16 +509,12 @@ body.page-view-apex-search.page-view-apex-search .apex-page .view-apex-search .a
   color: var(--r-link);
 }
 
-/* End of log in. */
-
-/* Last details, round 37. */
-/* The open entry's mark on the line is filled, not the color of the page. */
 body .apex-page .apex-main .paragraphs-bundles.paragraphs-bundles .vvj-pattern.vvja.vvj-pattern--vvja-agenda .vvja-item.opened::after {
   border-color: var(--r-heading);
   background: var(--r-heading);
 }
 
-/* Round 46, campaign page: the Take action list links are dark. */
+/* The Take action list links are dark. */
 .apex-page .apex-main .hx-pg-landing-campaign .hx-sc-features-two-columns-signup .pb-col-left .field--name-pb-content-body > ul a[href] {
   color: var(--r-heading);
 }

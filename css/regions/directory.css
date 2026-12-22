@@ -1,11 +1,6 @@
 /**
  * @file
  * APEX Associations: the header "Directory" button and its panel.
- *
- * Source: the approved mockup, mockups/view/associations/v001/home.html
- * (.directory, .dir). Markup: templates/navigation/menu--main.html.twig.
- * Layout and type only; colors are in css/scheme/apex_associations-scheme.css
- * (CSS-87).
  */
 
 @layer apex.subtheme {
@@ -14,7 +9,6 @@
     position: relative;
   }
 
-  /* "Directory": a 44px pill with a 2px ring and a chevron that turns when open. */
   .apex-associations-directory__toggle {
     display: inline-flex;
     align-items: center;
@@ -42,7 +36,7 @@
     inset-inline: 0;
     inset-block-start: 100%;
 
-    /* Above the sticky member-tasks band under the header (APEX nav-primary layer, 310). */
+    /* Above the sticky member-tasks band under the header. */
     z-index: var(--apex-z-offcanvas);
     max-block-size: 80vh;
     overflow: auto;
@@ -52,7 +46,6 @@
     border-block-style: solid;
   }
 
-  /* One box per section: one column on a phone, two from 48rem, four from 75rem, as in the mockup (.dir). */
   .apex-associations-directory__boxes {
     display: grid;
     grid-template-columns: minmax(0, 1fr);
@@ -74,14 +67,12 @@
     gap: var(--apex-px8);
     text-decoration: none;
     font-family: var(--apex-font-heading, inherit);
-
-    /* 20px section titles and 17px pages at every width, as in the mockup (.dir h3, .dir a); APEX's fluid sizes drop to 16px and 14px on phones. */
     font-size: 1.25rem;
     font-weight: var(--apex-font-bold);
     line-height: var(--apex-leading-tight);
   }
 
-  /* A list down the box (the header's nav lists are rows). */
+  /* A list down the box. */
   .apex-associations-directory__links {
     display: block;
     margin: var(--apex-px6) 0 0;
@@ -104,8 +95,6 @@
     text-decoration: underline;
   }
 
-  /* "You are here": the section holds the page (heavier, underlined title) and
-     the page itself has a bar and bold words. Not color alone. */
   .apex-associations-directory__box--current > .apex-associations-directory__title {
     text-decoration: underline;
     text-decoration-thickness: var(--apex-px2);
@@ -119,7 +108,6 @@
     font-weight: var(--apex-font-bold);
   }
 
-  /* The panel's sides follow the header's: 16px, 24px from 48rem, 32px from 75rem, as in the mockup (.wrap). */
   @media (min-width: 48rem) {
     .apex-associations-directory__panel {
       padding-inline: var(--apex-px24);

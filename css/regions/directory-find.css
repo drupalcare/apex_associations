@@ -1,15 +1,10 @@
 /**
  * @file
  * APEX Associations: the "Find a page" field at the top of the header Directory.
- *
- * Markup: added by js/directory-find.js inside .apex-associations-directory__panel
- * (templates/navigation/menu--main.html.twig). Layout and type only; the
- * field's colors, border and focus ring come from APEX's form rules, and any
- * color of the theme's own is in css/scheme/apex_associations-scheme.css (CSS-87).
  */
 
 @layer apex.subtheme {
-  /* Label, field and live line in one row that wraps on a phone. */
+  /* Label, field and live line share one row that wraps on a phone. */
   .apex-associations-directory__find {
     display: flex;
     flex-wrap: wrap;
@@ -22,7 +17,6 @@
     font-weight: var(--apex-font-bold);
   }
 
-  /* A 44px field, wide enough for a short query, never wider than the panel. */
   .apex-associations-directory__find-field {
     flex: 1 1 14rem;
     max-inline-size: 28rem;
@@ -37,8 +31,6 @@
     line-height: var(--apex-leading-snug);
   }
 
-  /* "Search the whole site for ..." under the live line, shown only on no
-     match; colors from APEX's .apex-button rules, 44px tall. */
   .apex-associations-directory__find-site {
     min-block-size: calc(var(--apex-px32) + var(--apex-px12));
     overflow-wrap: anywhere;
@@ -48,7 +40,6 @@
     display: none;
   }
 
-  /* Pages and sections hidden by the filter leave the layout and tab order. */
   .apex-associations-directory__box[hidden],
   .apex-associations-directory__page[hidden] {
     display: none;

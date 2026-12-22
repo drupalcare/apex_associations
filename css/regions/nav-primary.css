@@ -1,22 +1,14 @@
 /**
  * @file
- * APEX Associations: the member tasks menu in the primary navigation bar, type
- * and spacing only.
- *
- * Source: the approved mockup, mockups/view/associations/v001/home.html (.apex-nav-primary).
- * Verdicts (CSS-10): SUB; the spacing uses the variable apex_menu reads (CSS-94);
- * no APEX setting gives the label weight. The bar's colors are the scheme's
- * nav_primary region; the menu's start alignment is the block setting
- * menu__alignment, written by mockup_frame.py.
+ * APEX Associations: the member tasks menu in the primary navigation bar.
  */
 
 @layer apex.subtheme {
-  /* Bold labels, as in the mockup. */
+  /* Bold labels. */
   .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
     font-weight: var(--apex-font-bold);
   }
 
-  /* Task bar links: no padding, 48px high, 32px apart, as in the mockup (.tasks); the variables are the APEX menu's own (apex_menu/css/base/apex-menu-variables.css:46-49). */
   .hx-sc-menu-block-nav-member-tasks.apex-menu {
     --apex-menu-padding-block: 0;
     --apex-menu-padding-inline: 0;
@@ -27,7 +19,6 @@
     min-block-size: var(--apex-px48);
   }
 
-  /* 16px labels on a 1.2 line at every width, 32px between links, the row from the left, as in the mockup (.tasks a, .tasks ul). */
   .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
     font-size: 1rem;
     line-height: 1.2;
@@ -42,7 +33,6 @@
     gap: 0 var(--apex-px32);
   }
 
-  /* Phone: two columns 12px apart with 6px above and below, a last odd link across both, as in the mockup (max-width 47.99rem). */
   @media (max-width: 47.99rem) {
     .hx-sc-menu-block-nav-member-tasks .apex-menu__menubar {
       display: grid;
@@ -60,7 +50,6 @@
     }
   }
 
-  /* Tablet: six tracks, three links on the first row and two wider ones on the second, 16px apart, as in the mockup (48rem to 74.99rem). */
   @media (min-width: 48rem) and (max-width: 74.99rem) {
     .hx-sc-menu-block-nav-member-tasks .apex-menu__menubar {
       display: grid;

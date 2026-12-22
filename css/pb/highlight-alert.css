@@ -1,11 +1,7 @@
 /**
  * @file
- * APEX Associations: the demo notice in the highlight region (an alert holding an accordion).
- *
- * Colors: only the highlight region's own --r-* variables (website rule CSS-98).
- * The scheme sets them from the approved mockup (scheme-regions.yml, build step B3).
- * In css/pb/ because it overrides Paragraphs Bundles' own outside any layer styles
- * (website rule CSS-88); every selector names a Paragraphs Bundles class.
+ * APEX Associations: the demo notice in the highlight region.
+ * Outside any cascade layer so it beats Paragraphs Bundles and apex_patterns rules.
  */
 
 /* The region's background runs edge to edge. */
@@ -14,7 +10,6 @@
   background-color: var(--r-background);
 }
 
-/* Paragraphs Bundles colors its inner text with --pb-tx; nested bundles inherit it. */
 .apex-highlight .paragraphs-bundles {
   --pb-tx: var(--r-text);
 }
@@ -26,7 +21,7 @@
   background-color: var(--r-background);
 }
 
-/* The mockup draws the notice without the alert's state icon. */
+/* The notice has no alert state icon. */
 .apex-highlight .paragraphs-bundles.pb-alert[data-alert-state] > .pb-ui-inner > .pb-alert--top > .pb-alert__state-icon {
   display: none;
 }
@@ -54,13 +49,11 @@
   color: var(--r-link-hover);
 }
 
-/* No space above or below the 38px row (Paragraphs Bundles pads the alert box 6px). */
+/* No space above or below the row. */
 .apex-highlight .paragraphs-bundles.pb-alert > .pb-ui-inner {
   padding-block: 0;
 }
 
-/* The notice row runs the full frame width with no inner inset: the text starts at the page gutter and the arrow ends
- * at it, as in the mockup (its summary: full width, 38px high, 16px semibold, one line). */
 .apex-highlight .paragraphs-bundles.pb-alert > .pb-ui-inner,
 .apex-highlight .paragraphs-bundles.pb-alert .pb-ui-inner {
   max-inline-size: none;
@@ -74,15 +67,12 @@
   line-height: 1;
 }
 
-/* One line at every width; a long title ends in an ellipsis on a phone, as the mockup keeps the row at 38px. */
 .apex-highlight .paragraphs-bundles.pb-accordion .pb-accordion__button > span:first-child {
   overflow: hidden;
   white-space: nowrap;
   text-overflow: ellipsis;
 }
 
-/* The row's side space follows the mockup's frame (clamp(1.25rem, 4vw, 4rem): 57px at 1440, 20px on a phone), and the
- * accordion inside the notice fills it so the arrow ends at the gutter. */
 .apex-highlight .apex-container__inner {
   padding-inline: clamp(1.25rem, 4vw, 4rem);
 }

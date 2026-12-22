@@ -3,27 +3,12 @@
  * @file
  * APEX Associations: the header "Directory", a button that opens every section.
  *
- * The main menu, placed in the header as a core menu block two levels deep with
- * every item expanded (hatchout_associations block apex_associations_offcanvas,
- * class hx-sc-directory).
+ * A native details and summary disclosure, so it works without script;
+ * js/directory.js adds Escape, outside-click and focus-out closing. Icons are
+ * decorative and come from apex_menu_icon (item.icon).
  *
- * A native disclosure (details and summary): the "Directory" button opens and
- * closes the panel with a mouse, a keyboard or a screen reader, with no script.
- * js/directory.js adds what the browser does not: Escape closes it and returns
- * focus to the button, and a click or focus outside closes it. Each section is
- * a box with its title and its pages, all open. Icons come from
- * apex_menu_icon's preprocess (item.icon) and are decorative.
- *
- * Available variables:
- * - menu_name: The machine name of the menu.
- * - items: A nested list of menu items. Each item contains:
- *   - attributes: HTML attributes for the menu item.
- *   - below: The menu item child items.
- *   - title: The menu link title.
- *   - url: The menu link URL, instance of \Drupal\Core\Url.
- *   - in_active_trail: TRUE when the item is the current page or holds it; adds
- *     the --current modifier (the link itself gets aria-current="page" from core).
- *   - icon: Optional icon data (svg, width, height, color).
+ * Available variables: menu_name, items (nested menu items with attributes,
+ * below, title, url, in_active_trail, icon).
  */
 #}
 {{ attach_library('apex_associations/directory') }}
