@@ -27,6 +27,7 @@
     font-weight: var(--apex-font-bold);
     line-height: 1.55;
   }
+
   :where(.hx-sc-menu-block-nav-association, .hx-sc-menu-block-nav-read) .apex-menu__menubar {
     flex-direction: column;
     align-items: flex-start;
