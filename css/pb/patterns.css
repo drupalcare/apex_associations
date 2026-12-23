@@ -377,7 +377,7 @@ body.hx-pg-listing-resources .apex-main .pb-sl-grid--flip:is(.hx-sc-features-gri
   position: static;
 }
 
-body.hx-pg-landing-advocacy .apex-main .pb-slideshow:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) .pb-ui-inner .pb-slideshow__stage > .pb-slideshow__nav .pb-nav__play.pb-nav__play {
+body:is(.hx-pg-landing-advocacy, .hx-pg-landing-take-action-center) .apex-main .pb-slideshow:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) .pb-ui-inner .pb-slideshow__stage > .pb-slideshow__nav .pb-nav__play.pb-nav__play {
   position: absolute;
   inset: 1rem 7.25rem auto auto;
   margin: 0;
@@ -385,22 +385,22 @@ body.hx-pg-landing-advocacy .apex-main .pb-slideshow:is(.hx-sc-gallery-slideshow
   translate: none;
 }
 
-body.hx-pg-landing-advocacy .apex-main .pb-slideshow:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) .pb-col-right .pb-simple__inner {
+body:is(.hx-pg-landing-advocacy, .hx-pg-landing-take-action-center) .apex-main .pb-slideshow:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) .pb-col-right .pb-simple__inner {
   padding: 24px 24px 56px;
 }
 
 @media (min-width: 62rem) {
-  body.hx-pg-landing-advocacy .apex-main .pb-slideshow:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) .pb-col-right .pb-simple__inner {
+  body:is(.hx-pg-landing-advocacy, .hx-pg-landing-take-action-center) .apex-main .pb-slideshow:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) .pb-col-right .pb-simple__inner {
     padding: 72px 40px 56px;
   }
 
-  body.hx-pg-landing-advocacy .apex-main .pb-col-right:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) .pb-layout-col__content {
+  body:is(.hx-pg-landing-advocacy, .hx-pg-landing-take-action-center) .apex-main .pb-col-right:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) .pb-layout-col__content {
     display: grid;
     align-content: center;
     height: 100%;
   }
 
-  body.hx-pg-landing-advocacy .apex-main .pb-col-left:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) :is(.pb-layout-col__content, .pb-image, .pb-image__inner, .pb-image__wrapper, .pb-svg, img) {
+  body:is(.hx-pg-landing-advocacy, .hx-pg-landing-take-action-center) .apex-main .pb-col-left:is(.hx-sc-gallery-slideshow-progress, .hx-sc-gallery-slideshow-progress *) :is(.pb-layout-col__content, .pb-image, .pb-image__inner, .pb-image__wrapper, .pb-svg, img) {
     display: block;
     height: 100%;
   }
