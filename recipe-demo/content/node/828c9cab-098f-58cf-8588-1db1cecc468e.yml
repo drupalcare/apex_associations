@@ -49,9 +49,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>About</p><h1>About this design</h1><p>This site is a demo of APEX Associations, a free theme on Drupal.org. The association, its people, prices and results are invented.</p>'
@@ -77,9 +74,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -96,9 +90,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li><a href="#what-is-real">What is real</a></li><li><a href="#what-is-invented">What is invented</a></li><li><a href="#forms">Forms</a></li><li><a href="#who-made-it">Who made it</a></li></ul>'
@@ -133,9 +124,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_associations:associations-join-hall-da38d9'
@@ -163,9 +151,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li><a href="/">Home</a></li><li><a href="/why-join">Why join</a></li><li><a href="/contact">Contact</a></li><li><a href="/faq">Common questions</a></li><li><a href="/sitemap">Sitemap</a></li></ul>'
@@ -201,9 +186,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2 id="what-is-real">What is real</h2><p>The theme and the Drupal parts that build each page. You can download APEX Associations from Drupal.org.</p><h2 id="what-is-invented">What is invented</h2><p>The association, its members, staff, events, prices and results. A person marked Sample is not a real person. Nothing here is an offer.</p><h2 id="forms">Forms</h2><p>No form here sends or keeps your data.</p><h2 id="who-made-it">Who made it</h2><p>Flash Web Center builds Drupal sites like this. If you want one, contact them through their own site.</p><p>Every page marks sample material as Sample.</p>'
@@ -264,4 +246,4 @@ default:
               value: l3_l9
   field_meta_tags:
     -
-      value: '{"description":"APEX Associations is a theme demo with an invented association. Nothing here is an offer, and no form sends or keeps your data."}'
+      value: '{"description":"APEX Associations is a theme demo with an invented association. Nothing here is an offer, and no form sends or keeps your data.","robots":"index, follow"}'
