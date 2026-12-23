@@ -1,0 +1,205 @@
+/**
+ * @file
+ * APEX Associations: Listing pages: a list of records.
+ */
+
+/* Heading rows on the inner pages. */
+.apex-page .hx-pg-listing-newsroom.hx-pg-listing-newsroom .paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-content__full > .field--name-pb-content-body > h2 {
+  font-size: 1.875rem;
+}
+/* Inner pages: cards, rows and openings. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-faq .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles .pb-layout-col__content > .paragraph--type--simple-bundle:first-child > .pb-ui-inner > .pb-content__full.pb-content__full.pb-content__full {
+    display: flex;
+    flex-flow: row wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-block-start: 12px;
+    border-block-start: 4px solid var(--r-heading);
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-faq .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-layout-col__content > .paragraph--type--simple-bundle:first-child .pb-content__full h2 {
+    padding: 0;
+    border: 0;
+  }
+}
+
+/* Openings with facts beside the picture: each fact in its own box. */
+body .apex-page .apex-main .hx-pg-listing-faq .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text {
+  padding-block-start: 26px;
+}
+
+body .apex-page .apex-main .hx-pg-listing-faq .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text > .pb-ui-inner {
+  padding-block-start: 0;
+}
+
+/* FAQ, planners, resources: the search belongs to the opening. */
+body .apex-page .apex-main :is(.hx-pg-listing-faq, .hx-pg-listing-planners, .hx-pg-listing-resources) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns {
+  margin-block-end: calc(-1 * var(--hx-tile-gap) - 1px);
+  border-block-end-color: transparent;
+  border-end-start-radius: 0;
+  border-end-end-radius: 0;
+}
+
+body .apex-page .apex-main :is(.hx-pg-listing-faq, .hx-pg-listing-planners, .hx-pg-listing-resources) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-facts-widget-search.hx-sc-facts-widget-search.hx-sc-facts-widget-search {
+  padding-block-start: 0;
+  border-block-start-color: transparent;
+  border-start-start-radius: 0;
+  border-start-end-radius: 0;
+}
+/* Rows in the cards: the name on its own line, the words under it. */
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-listing-chapters .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 24px;
+    align-items: center;
+  }
+
+  body .apex-page .apex-main :is(.hx-pg-listing-chapters, .hx-pg-listing-newsroom) .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-col-left :is(.paragraphs-bundles, .pb-simple__inner, .pb-content__full) {
+    block-size: auto;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-chapters .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) {
+    margin-block-end: calc(-1 * var(--hx-tile-gap) - 1px);
+    padding-block-end: 0;
+    border-block-end-color: transparent;
+    border-end-start-radius: 0;
+    border-end-end-radius: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-chapters .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) > .pb-ui-inner > .pb-content__full {
+    display: flex;
+    gap: 12px;
+    align-items: baseline;
+    justify-content: space-between;
+    padding-block-start: 12px;
+    border-block-start: 4px solid var(--r-heading);
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-chapters .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple:has(+ .hx-sc-features-grid-flip-boxes) > .pb-ui-inner > .pb-content__full :is(h2, p, .field--name-pb-content-body, .field--name-pb-content-link) {
+    flex: 0 0 auto;
+    inline-size: auto;
+    max-inline-size: none;
+    margin: 0;
+    padding: 0;
+    border: 0;
+  }
+
+  body .apex-page .apex-main .hx-pg-listing-chapters .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes {
+    padding-block-start: 14px;
+    border-block-start-color: transparent;
+    border-start-start-radius: 0;
+    border-start-end-radius: 0;
+  }
+
+  /* Newsroom awards: the words in the middle, the card at the right. */
+  body .apex-page .apex-main .hx-pg-listing-newsroom .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-two-columns {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+    gap: 24px;
+    align-items: center;
+  }
+}
+
+/* Rows in the cards: the name on its own line, the words under it. */
+body .apex-page .apex-main .hx-pg-listing-newsroom .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout {
+  padding-block-start: 26px;
+}
+
+body .apex-page .apex-main .hx-pg-listing-newsroom .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .field--name-pb-content-link a {
+  display: inline-block;
+  padding: 9px 24px;
+  text-decoration: none;
+  border-radius: 999px;
+}
+
+/* Planner names in the heading type. */
+body .apex-page .apex-main .hx-pg-listing-planners .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset {
+  padding: 0;
+  border-color: transparent;
+  border-radius: 0;
+}
+
+body .apex-page .apex-main .hx-pg-listing-planners .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset.hx-sc-intro-simple-inset > .pb-ui-inner.pb-ui-inner {
+  padding: 26px 36px;
+  border-inline-start: 5px solid var(--r-heading);
+  border-radius: 0;
+}
+
+body .apex-page .apex-main .hx-pg-listing-newsroom .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-3d-flip-box__front .field--name-pb-content-body > p:first-child {
+  letter-spacing: normal;
+  text-transform: none;
+  font-weight: 400;
+}
+
+body .apex-page .apex-main .hx-pg-listing-newsroom .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-3d-flip-box__front > * {
+  inline-size: auto;
+  margin-inline: 20px;
+}
+/* Phones and tablets. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-listing-newsroom .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-3d-flip-box__front > * {
+    margin-inline: 8px;
+  }
+}
+
+/* Phones and tablets. */
+.apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-accordion__heading {
+  margin-block-end: 0;
+}
+
+.apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-accordion__button.pb-accordion__button {
+  font-size: 1.25rem;
+  padding-block: 1.5rem;
+}
+
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 313 / 195;
+}
+
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper .pb-svg {
+  block-size: 100%;
+  display: block;
+}
+
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__wrapper svg {
+  block-size: auto;
+  inline-size: 100%;
+  inset-block-start: 50%;
+  max-inline-size: none;
+  position: absolute;
+  translate: 0 -50%;
+}
+
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc h3,
+.apex-page .apex-main .hx-pg-listing-planners .hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards.hx-sc-features-grid-media-cards .pb-image__desc h3 a {
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-right > .pb-layout-col__content {
+    display: grid;
+    gap: 1rem;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text.hx-sc-features-two-columns-hero-text .pb-col-right .apex-field--text-format > p {
+    margin-block: 0;
+  }
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-listing-faq .hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout.hx-sc-features-two-columns-layout .pb-accordion__button.pb-accordion__button {
+    padding-block: 19.5px;
+  }
+
+  .apex-page .apex-main .hx-pg-listing-faq .pb-simple__inner:has(.pb-content__title) .apex-field > p {
+    margin-block: 0;
+  }
+}
+
+/* FAQ page by its design. */
+.apex-page .apex-main .hx-pg-listing-faq .hx-sc-band-two-columns.hx-sc-band-two-columns.hx-sc-band-two-columns .pb-col-left .apex-field > p:first-child {
+  margin-block-start: 0;
+}

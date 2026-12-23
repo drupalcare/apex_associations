@@ -1,0 +1,15 @@
+/**
+ * @file
+ * APEX Associations: Projects and case studies.
+ */
+
+/* Article and case study: the words keep the tile's side room. */
+:is(.hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-page .apex-main .hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper .field--name-pb-content-body.field--name-pb-content-body > p {
+  margin: 0;
+  text-align: start;
+}
+
+:is(.hx-pg-project-case-study, .hx-pg-project-flood-standard, .hx-pg-project-parking-minimums) .apex-page .apex-main .hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper .field--name-pb-content-body.field--name-pb-content-body > p:first-child {
+  font-size: 2.5rem;
+  line-height: 1.2;
+}

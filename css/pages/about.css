@@ -1,0 +1,158 @@
+/**
+ * @file
+ * APEX Associations: About pages.
+ */
+
+/* About: the years side by side under one line. */
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol {
+  display: grid;
+  gap: 16px 20px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+  margin: 0;
+  padding-block-start: 14px;
+  border-block-start: 2px dashed var(--r-button-background);
+  font-size: 1.25rem;
+  font-weight: 700;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+  margin: 4px 0 0;
+  font-size: 1rem;
+  font-weight: 400;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet > .pb-ui-inner {
+  padding-inline: 0;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet {
+  padding-inline: 20px;
+}
+
+@media (min-width: 62rem) {
+  body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol {
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+
+  body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet {
+    padding-inline: 26px;
+  }
+
+  body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes.hx-sc-features-grid-flip-boxes .pb-grid__wrapper.pb-grid__wrapper {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+
+/* Nominations notice: one line of color, no inner box. */
+body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-callout-alert-bulletin.hx-sc-callout-alert-bulletin.hx-sc-callout-alert-bulletin {
+  padding-block: 26px;
+}
+
+body .apex-page .apex-main .hx-pg-about-leadership .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-callout-alert-bulletin.hx-sc-callout-alert-bulletin.hx-sc-callout-alert-bulletin > .pb-ui-inner {
+  margin: 0;
+  border: 0;
+  box-shadow: none;
+}
+
+/* Staff row: the arrows at the right. */
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row .pb-carousel__options-bar {
+  justify-content: flex-end;
+  inline-size: 100%;
+}
+
+/* FAQ page by its design. */
+.apex-page .apex-main .hx-pg-about .hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row .pb-image__desc p {
+  margin-block: 0;
+}
+
+@media (max-width: 47.9375rem) {
+  .apex-page .apex-main .hx-pg-about .hx-sc-features-grid-figures.hx-sc-features-grid-figures .pb-grid__wrapper .pb-simple__inner {
+    padding-block: 0;
+  }
+}
+
+/* About page, wide: the staff carousel sits 12px closer to its heading. */
+@media (min-width: 62rem) {
+  .apex-page .apex-main .hx-pg-about .hx-sc-gallery-carousel-image-row.hx-sc-gallery-carousel-image-row {
+    padding-block-start: 2px;
+  }
+}
+
+@media (max-width: 61.99rem) {
+  .apex-page .apex-main .hx-pg-about .hx-sc-features-two-columns-broadsheet .pb-image__wrapper {
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 3 / 2;
+  }
+
+  .apex-page .apex-main .hx-pg-about .hx-sc-features-two-columns-broadsheet .pb-image__wrapper .pb-svg--art {
+    position: absolute;
+    inset: 0;
+    display: block;
+  }
+
+  .apex-page .apex-main .hx-pg-about .hx-sc-features-two-columns-broadsheet .pb-image__wrapper .pb-svg--art > svg {
+    position: absolute;
+    inset-block-start: 50%;
+    inset-inline: 0;
+    inline-size: 100%;
+    block-size: auto;
+    min-block-size: 100%;
+    transform: translateY(-50%);
+  }
+}
+
+/* About page, wide: the staff carousel sits 12px closer to its heading. */
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol {
+  gap: 0;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-block-start: 12px;
+  padding-inline-end: 16px;
+  border-block-start: 2px dashed var(--r-border);
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.55;
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li:last-child {
+  padding-inline-end: 0;
+  border-block-start-style: solid;
+  border-block-start-color: var(--r-link);
+}
+
+body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li > p {
+  margin: 0;
+  font-size: inherit;
+  font-weight: 400;
+  line-height: inherit;
+}
+/* About, phone: the rule runs down the left edge and joins up. */
+@media (max-width: 61.99rem) {
+  body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li {
+    padding-block: 0 13px;
+    padding-inline: 13px 0;
+    border-block-start: 0;
+    border-inline-start: 2px dashed var(--r-border);
+  }
+
+  body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.paragraphs-bundles.hx-sc-prose-simple.hx-sc-prose-simple.hx-sc-prose-simple .field--name-pb-content-body > ol > li:last-child {
+    padding-block-end: 0;
+    border-inline-start-style: solid;
+    border-inline-start-color: var(--r-link);
+  }
+}
+
+/* About, phone: the rule runs down the left edge and joins up. */
+.apex-page .apex-main .hx-pg-about .hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet .pb-col-right .pb-simple__inner h3 {
+  font-size: 1rem;
+}
