@@ -48,7 +48,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"A professional association for planners: advocacy, courses, certification and 22 chapters. A fictional demo site for the APEX Associations theme.","robots":"index, follow"}'
+      value: '{"description":"A professional association for planners: advocacy, courses, certification and 22 chapters. A fictional demo site for the APEX Associations theme."}'
   pb_content_type_body:
     -
       entity:

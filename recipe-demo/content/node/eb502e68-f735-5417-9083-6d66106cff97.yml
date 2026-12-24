@@ -80,9 +80,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Three seats come free this spring. Here is what the job involves and who can stand.</p><p><strong>Governance</strong></p><p>November 30, 2026</p><p>By Sarah Lindqvist, Director of Membership</p>'
@@ -117,9 +114,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_svg_image:
             -
               value: 'apex_associations:associations-boardroom-937b6e'
@@ -147,9 +141,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -166,9 +157,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li>Seats open: three</li><li>Who can stand: Full members in good standing</li><li>Term: three years</li></ul>'
@@ -203,9 +191,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Nominations%20open%20for%20three%20seats%20on%20the%20board">Email</a></li></ul>'
@@ -240,9 +225,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li><a href="/leadership-and-governance">Leadership and Governance</a></li><li><a href="/apex-testimonials">Member voices</a></li><li><a href="/get-involved-volunteer">Get involved</a></li></ul><p><a href="/newsroom">More news</a></p>'
@@ -277,9 +259,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>How the board works</h2><p>See who sits on the board now, and what each committee does.</p>'
@@ -311,9 +290,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_associations:associations-bylaws-4b8ffb'
@@ -342,9 +318,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>What the job involves</h2><p>The board agrees the budget, sets our positions on state law and hires the chief executive.</p><h2>Who can stand</h2><p>Full members in good standing can put their names forward now. The Nominations Committee also looks for people willing to stand, and will talk to you first if you are not sure.</p><h2>How the vote works</h2><p>Members vote. The nominations notice sent with the ballot gives the dates.</p>'
@@ -408,4 +381,4 @@ default:
       value: 'Three seats come free this spring. See what the job involves and who can stand.'
   field_meta_tags:
     -
-      value: '{"description":"Three seats on the board come free this spring. Read what the job involves, who can stand and when members vote."}'
+      value: '{"description":"Three seats on the board come free this spring. Read what the job involves, who can stand and when members vote.","title":"Nominations open for three seats on the board"}'

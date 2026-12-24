@@ -246,4 +246,4 @@ default:
               value: l3_l9
   field_meta_tags:
     -
-      value: '{"description":"APEX Associations is a theme demo with an invented association. Nothing here is an offer, and no form sends or keeps your data.","robots":"index, follow"}'
+      value: '{"description":"APEX Associations is a theme demo with an invented association. Nothing here is an offer, and no form sends or keeps your data."}'

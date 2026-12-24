@@ -72,9 +72,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>What happened when a fixed cap met a decade of growth, and what the cities tried next.</p><p><strong>Infrastructure</strong></p><p>October 28, 2026</p><p>By a member planner (Sample)</p>'
@@ -109,9 +106,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_svg_image:
             -
               value: 'apex_associations:associations-growing-town-786667'
@@ -139,9 +133,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -158,9 +149,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li>Article: Infrastructure</li><li>Published: October 28, 2026</li><li>About five minutes to read</li><li>A sample article, written for this demo</li></ul>'
@@ -195,9 +183,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=The%20levy%20cap%20that%20broke%20three%20growing%20cities">Email</a></li></ul>'
@@ -232,9 +217,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li><a href="/plan-review/who-pays-for-infrastructure">Who Pays for Infrastructure?</a></li><li><a href="/apex-articles">Articles</a></li><li><a href="/resource-library">Resource Library</a></li></ul><p><a href="/newsroom">More news</a></p>'
@@ -269,9 +251,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>Read the cover story</h2><p>Plan Review asks who should pay for the pipes under a growing town.</p>'
@@ -303,9 +282,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_associations:associations-report-pages-a2bc39'
@@ -334,9 +310,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h2>The cap</h2><p>A fixed cap on what a town may levy is easy to explain and easy to defend. It says the same thing in a quiet year and in a year when a new street needs water, sewer and a school.</p><h2>What happened</h2><p>In three growing cities the cap stayed where it was while the towns did not. New streets still needed pipes, and the money for them fell short of the need. The planners in each city were asked to approve growth the budget could not carry.</p><h2>What the cities weighed next</h2><p>The options were the ones every growing town weighs: impact fees, levies, borrowing and waiting. Each shifts the cost to someone else, and each has a price the others do not. The cover story in Plan Review sets them side by side.</p>'
@@ -400,4 +373,4 @@ default:
       value: 'What happened when a fixed cap met a decade of growth, and what the cities tried next.'
   field_meta_tags:
     -
-      value: '{"description":"What happened when a fixed cap on what a town may levy met a decade of growth, and what the cities weighed next. A sample article."}'
+      value: '{"description":"What happened when a fixed cap on what a town may levy met a decade of growth, and what the cities weighed next. A sample article.","title":"The levy cap that broke three growing cities"}'

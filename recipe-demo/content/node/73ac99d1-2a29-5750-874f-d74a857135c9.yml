@@ -73,9 +73,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -92,9 +89,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<p>Build a recommendation that still stands when the applicant's attorney reads it aloud. Bring a report you are working on.</p>"
@@ -139,9 +133,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Wednesday, January 27, 2027</p>'
@@ -176,9 +167,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Online</p>'
@@ -213,9 +201,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Planners who write staff reports</p><p><a href="/apex-events">See all events</a></p>'
@@ -298,9 +283,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>The details</h2><dl><dt>Date</dt><dd>Wednesday, January 27, 2027</dd><dt>Time</dt><dd>12 noon to 1pm</dd><dt>Place</dt><dd>Online. The link comes with your registration.</dd><dt>Credits</dt><dd>2 learning credits</dd></dl>'
@@ -326,9 +308,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>We start from a real staff report with the names taken out and read it the way an attorney would, line by line.</p><p>Then we rewrite the weak sentences together: where a finding needs its evidence beside it, where an opinion is dressed as a fact and where the recommendation has drifted from the code.</p><p>The Staff Report Template Pack is the companion to this session. It is for members, and you can open it before you come.</p>'
@@ -363,9 +342,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<h2>Register for the webinar</h2>'
@@ -391,9 +367,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_webform:
             -
               target_id: fw_register_site_walks
@@ -408,4 +381,4 @@ default:
       value: "Build a recommendation that still stands when the applicant's attorney reads it aloud. Bring a report you are working on."
   field_meta_tags:
     -
-      value: '{"description":"Online on January 27, 2027, two learning credits. Build a recommendation that still stands when the applicant\u0027s attorney reads it aloud."}'
+      value: '{"description":"Online on January 27, 2027, two learning credits. Build a recommendation that still stands when the applicant\u0027s attorney reads it aloud.","title":"Webinar: Writing a Defensible Staff Report"}'
