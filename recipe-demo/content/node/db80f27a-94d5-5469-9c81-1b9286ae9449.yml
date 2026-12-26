@@ -16,10 +16,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'The 500-year flood standard'
+      value: 'The 500-year flood standard (Sample)'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -59,9 +59,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Coastal planners stopped planning for the last flood and started planning for the next one.</p>'
@@ -105,9 +102,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -124,9 +118,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>500-year</p><p>the flood a site plan must now allow for</p>'
@@ -152,9 +143,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Nov 18, 2026</p><p>when Practice Note 12 was published</p>'
@@ -180,9 +168,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>1963</p><p>the storm that took out a seafront and made Harbor Cities our first chapter</p>'
@@ -229,9 +214,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -248,9 +230,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>The case, start to finish</h3>'
@@ -276,9 +255,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_associations:associations-seawall-walk-3794ba'
@@ -307,9 +283,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>The problem</h3><p>Flood maps looked backward. A site that stayed dry in the last storm was called safe, even where the land was lower than the wall beside it. Planners in the Harbor Cities Chapter kept being asked to approve homes on that assumption.</p><h3>What we did</h3><p>Members walked the seawall with engineers and wrote the standard down: plan to the 500-year flood, and show your working. Practice Note 12 turns it into a checklist for site plans and a page you can hand to the applicant.</p><h3>What changed</h3><p>A planner can now point to a published standard when she refuses a site, as Sofia Reyes, one of our sample members, did. The Estuary site walk shows the wall the standard was written around.</p>'
@@ -383,9 +356,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>The case study on HB 412 and homes near transit and the one on parking minimums in 14 cities.</p><ul><li><a href="/case-studies/hb-412-transit">HB 412 and homes near transit</a></li><li><a href="/case-studies/parking-minimums">Parking minimums in 14 cities</a></li></ul>'

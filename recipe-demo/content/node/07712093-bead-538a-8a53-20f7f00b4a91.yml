@@ -16,10 +16,10 @@ default:
       target_id: 1
   title:
     -
-      value: 'Parking minimums in 14 cities'
+      value: 'Parking minimums in 14 cities (Sample)'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -59,9 +59,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>Fourteen cities took one line out of the code, and the lots filled with homes.</p>'
@@ -105,9 +102,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_grid_body:
             -
               entity:
@@ -124,9 +118,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>14 cities</p><p>have dropped the parking minimum</p>'
@@ -152,9 +143,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>1 line</p><p>taken out of each zoning code</p>'
@@ -180,9 +168,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<p>Jun 24, 2026</p><p>when the Parking Reform Toolkit was published</p>'
@@ -229,9 +214,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_left_column:
             -
               entity:
@@ -248,9 +230,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: '<h3>The case, start to finish</h3>'
@@ -276,9 +255,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_associations:associations-public-meeting-685ba8'
@@ -307,9 +283,6 @@ default:
                   behavior_settings:
                     -
                       value: {  }
-                  revision_translation_affected:
-                    -
-                      value: true
                   pb_content_body:
                     -
                       value: "<h3>The problem</h3><p>Most codes made every new building supply a set number of parking spaces, whatever the site, so small lots could not be built on at all. Neighbors feared the street would fill with cars.</p><h3>What we did</h3><p>Members in each city used the Parking Reform Toolkit: slides, a public notice, a sample staff report and plain answers to what neighbors ask at the hearing.</p><h3>What changed</h3><p>In fourteen cities the line is gone and the choice is the builder's. We do not claim it is right for every town. The toolkit helps you see whether it is right for yours.</p>"
@@ -383,9 +356,6 @@ default:
           behavior_settings:
             -
               value: {  }
-          revision_translation_affected:
-            -
-              value: true
           pb_content_body:
             -
               value: '<p>The case study on HB 412 and homes near transit and the one on the 500-year flood standard.</p><ul><li><a href="/case-studies/hb-412-transit">HB 412 and homes near transit</a></li><li><a href="/case-studies/flood-standard">The 500-year flood standard</a></li></ul>'

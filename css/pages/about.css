@@ -153,6 +153,6 @@ body .apex-page .apex-main .hx-pg-about .paragraphs-bundles.paragraphs-bundles.p
 }
 
 /* About, phone: the rule runs down the left edge and joins up. */
-.apex-page .apex-main .hx-pg-about .hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet .pb-col-right .pb-simple__inner h3 {
+.apex-page .apex-main .hx-pg-about .hx-sc-features-two-columns-broadsheet.hx-sc-features-two-columns-broadsheet .pb-col-right .pb-simple__inner :is(h2, h3) {
   font-size: 1rem;
 }

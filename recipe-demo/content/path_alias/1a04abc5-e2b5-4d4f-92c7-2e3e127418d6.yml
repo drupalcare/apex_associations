@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 1a04abc5-e2b5-4d4f-92c7-2e3e127418d6
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_chapter/drafts
+  alias:
+    -
+      value: /form/fw-chapter/drafts
+  status:
+    -
+      value: true

@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: d326a065-185a-44f1-9e31-3c81d3cf7c21
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_join/drafts
+  alias:
+    -
+      value: /form/fw-join/drafts
+  status:
+    -
+      value: true

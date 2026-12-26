@@ -76,6 +76,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>More planning desks are empty than at any time since 2017. Our State of the Profession survey asked who is leaving, who is hiring and what would keep them.</p><p><strong>Research</strong></p><p>September 9, 2026</p><p>By Leila Nasser, Editor, Plan Review</p>'
@@ -110,6 +113,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_svg_image:
             -
               value: 'apex_associations:associations-empty-desks-81df61'
@@ -137,6 +143,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -153,6 +162,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li>Survey: State of the Profession 2026</li><li>Published: September 9, 2026</li><li>Finding: vacancies at a nine-year high</li><li>Summary free, full tables for members</li></ul>'
@@ -187,6 +199,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li><a href="https://www.linkedin.com/">LinkedIn</a></li><li><a href="https://www.facebook.com/">Facebook</a></li><li><a href="mailto:?subject=Planner%20vacancies%20reach%20a%20nine-year%20high%2C%20our%202026%20survey%20finds">Email</a></li></ul>'
@@ -221,6 +236,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<ul><li><a href="/resources/state-of-the-profession-2026">State of the Profession Survey 2026</a></li><li><a href="/job-board">Job Board</a></li><li><a href="/chapters-and-regions">Chapters</a></li></ul><p><a href="/newsroom">More news</a></p>'
@@ -255,6 +273,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2>Looking for a post?</h2><p>The Job Board lists planning jobs, newest first.</p>'
@@ -286,6 +307,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_associations:associations-benefit-career-c4e682'
@@ -314,6 +338,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2>What the survey found</h2><p>Towns are advertising planning jobs and not filling them. Small towns feel it most, where one empty desk is the whole department. Members told us the work is not the problem. It is the pay, the hours of public meetings and the feeling of working alone.</p><h2>What seems to help</h2><p>Planners in towns with a chapter close by said they stayed longer. So did those with a mentor in their first year. Neither costs much, and both are things a chapter already does.</p><h2>What happens next</h2><p>The full tables go to members. A free summary is open to everyone. We will use both when we speak for planners at the statehouse.</p>'

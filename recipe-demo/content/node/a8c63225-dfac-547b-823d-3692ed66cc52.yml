@@ -18,7 +18,7 @@ default:
       value: 'Course Catalog'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -134,7 +134,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/events/defensible-staff-report">Writing a Defensible Staff Report</a></h3><p>Build a recommendation that still stands when the applicant''s attorney reads it aloud. 2 learning credits.</p><p>The profession</p>'
+                      value: '<h2><a href="/events/defensible-staff-report">Writing a Defensible Staff Report</a></h2><p>Build a recommendation that still stands when the applicant''s attorney reads it aloud. 2 learning credits.</p><p>The profession</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -168,7 +168,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/events/reading-a-flood-map">Reading a Flood Map</a></h3><p>What the lines mean, what they leave out and how to explain both at a public meeting.</p><p>Water</p>'
+                      value: '<h2><a href="/events/reading-a-flood-map">Reading a Flood Map</a></h2><p>What the lines mean, what they leave out and how to explain both at a public meeting.</p><p>Water</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -202,7 +202,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/resources/public-meeting-guide">Running a Public Meeting</a></h3><p>Room layout, speaking order and what to send afterwards, from the guide of the same name.</p><p>Public meetings</p>'
+                      value: '<h2><a href="/resources/public-meeting-guide">Running a Public Meeting</a></h2><p>Room layout, speaking order and what to send afterwards, from the guide of the same name.</p><p>Public meetings</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -236,7 +236,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/resources/parking-reform-toolkit">Parking Reform in Practice</a></h3><p>Take one line out of the code and answer the neighbors, with the toolkit as your text.</p><p>Streets</p>'
+                      value: '<h2><a href="/resources/parking-reform-toolkit">Parking Reform in Practice</a></h2><p>Take one line out of the code and answer the neighbors, with the toolkit as your text.</p><p>Streets</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -270,7 +270,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/certification">Getting Ready for Certification</a></h3><p>Look back over your work, pick a project and learn what the review will ask.</p><p>The profession</p>'
+                      value: '<h2><a href="/certification">Getting Ready for Certification</a></h2><p>Look back over your work, pick a project and learn what the review will ask.</p><p>The profession</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -

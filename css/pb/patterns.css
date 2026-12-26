@@ -74,7 +74,7 @@ body.hx-pg-about .apex-main .pb-image__inner:is(.hx-sc-gallery-carousel-image-ro
   padding-block: 0 12px;
 }
 
-body.hx-pg-about .apex-main .pb-sl.pb-sl-two-col--broadsheet .pb-col-left .field--name-pb-content-body.field--name-pb-content-body h3 {
+body.hx-pg-about .apex-main .pb-sl.pb-sl-two-col--broadsheet .pb-col-left .field--name-pb-content-body.field--name-pb-content-body :is(h2, h3) {
   font-size: clamp(1.625rem, 1.2rem + 1.4vw, 2.25rem);
 }
 

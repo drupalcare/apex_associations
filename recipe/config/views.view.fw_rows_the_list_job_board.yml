@@ -65,7 +65,7 @@ display:
           plugin_id: field
           label: ''
           exclude: false
-          element_type: h3
+          element_type: h2
           element_label_colon: false
           element_default_classes: true
           type: string

@@ -22,7 +22,7 @@ default:
       value: About
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -82,7 +82,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>Since 1948</p><h3>One front door, 22 chapters</h3><p>41,200 planners belong to us. The door is on Founders Street in Northgate.</p>'
+                      value: '<p>Since 1948</p><h2>One front door, 22 chapters</h2><p>41,200 planners belong to us. The door is on Founders Street in Northgate.</p>'
                       format: fw_basic
                   pb_display_bg_opacity:
                     -
@@ -169,7 +169,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<p>A planner’s job is to think about a place for longer than anyone else in the room. Where the water will go in forty years. Which corner the school bus has to turn. Who will live in the homes that nobody has drawn yet. It is careful work, and it is often done alone, late, by the one person in the building who has read the whole code. This association began because a few of those people wanted to compare notes. It still works that way. Most of what we know, one member learned the hard way and told the rest of us.</p><h3>What we do all day</h3><p>We answer the phone. When a planner is asked to change a report they believe is right, our advice line gives them someone to talk to who has been in the same chair. We teach: 340 courses, written by people who still practice. We publish model ordinances and practice notes so that a town with one planner can start from the same page as a city with fifty. And we turn up at the statehouse when a bill would change how places are built, with the text already drafted and the members who will have to use it.</p><h3>Who runs the place</h3><p>Members do. A board they elect sets the direction, and three of its seats are open to nominations now. Twenty-two chapters decide what their own region needs, whether that is a seawall walk or a quiet evening for people new to the job. Six divisions look after the specialties, from small towns to open water. A staff in Northgate keeps it all moving and answers to the board. Our accounts are published every year, and our code of ethics applies to the people who wrote it.</p>'
+                      value: '<p>A planner’s job is to think about a place for longer than anyone else in the room. Where the water will go in forty years. Which corner the school bus has to turn. Who will live in the homes that nobody has drawn yet. It is careful work, and it is often done alone, late, by the one person in the building who has read the whole code. This association began because a few of those people wanted to compare notes. It still works that way. Most of what we know, one member learned the hard way and told the rest of us.</p><h2>What we do all day</h2><p>We answer the phone. When a planner is asked to change a report they believe is right, our advice line gives them someone to talk to who has been in the same chair. We teach: 340 courses, written by people who still practice. We publish model ordinances and practice notes so that a town with one planner can start from the same page as a city with fifty. And we turn up at the statehouse when a bill would change how places are built, with the text already drafted and the members who will have to use it.</p><h2>Who runs the place</h2><p>Members do. A board they elect sets the direction, and three of its seats are open to nominations now. Twenty-two chapters decide what their own region needs, whether that is a seawall walk or a quiet evening for people new to the job. Six divisions look after the specialties, from small towns to open water. A staff in Northgate keeps it all moving and answers to the board. Our accounts are published every year, and our code of ethics applies to the people who wrote it.</p>'
                       format: fw_basic
                   pb_display_bg_opacity:
                     -

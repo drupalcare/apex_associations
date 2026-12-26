@@ -24,7 +24,7 @@ default:
       value: 'Member Voices'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -441,6 +441,9 @@ default:
           pb_display_width:
             -
               value: pb__pmw_500
+          pb_display_3d_play_stop:
+            -
+              value: null
     -
       entity:
         _meta:

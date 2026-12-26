@@ -20,7 +20,7 @@ default:
       value: Certification
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -501,6 +501,9 @@ default:
           pb_display_slide_prev_next:
             -
               value: true
+          pb_display_slide_play_stop:
+            -
+              value: null
     -
       entity:
         _meta:

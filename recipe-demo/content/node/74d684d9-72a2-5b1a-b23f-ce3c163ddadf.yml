@@ -18,7 +18,7 @@ default:
       value: 'All Chapters'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -134,7 +134,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/chapters/harbor-cities">Harbor Cities Chapter</a></h3><p>Our first chapter, and the 2026 Chapter of the Year. Seawalls, harbors and site walks.</p><p>The Coast</p>'
+                      value: '<h2><a href="/chapters/harbor-cities">Harbor Cities Chapter</a></h2><p>Our first chapter, and the 2026 Chapter of the Year. Seawalls, harbors and site walks.</p><p>The Coast</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -168,7 +168,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/chapters/northgate">Northgate Chapter</a></h3><p>The chapter beside our hall. Tall buildings, transit lines and the lawmakers we talk to most.</p><p>The Capital</p>'
+                      value: '<h2><a href="/chapters/northgate">Northgate Chapter</a></h2><p>The chapter beside our hall. Tall buildings, transit lines and the lawmakers we talk to most.</p><p>The Capital</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -202,7 +202,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/chapters/riverbend">Riverbend Chapter</a></h3><p>Mill towns and orchards along the river, with an evening meeting for newcomers.</p><p>The River Valley</p>'
+                      value: '<h2><a href="/chapters/riverbend">Riverbend Chapter</a></h2><p>Mill towns and orchards along the river, with an evening meeting for newcomers.</p><p>The River Valley</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -236,7 +236,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/chapters-and-regions">High Plains Chapter</a></h3><p>Small towns, long roads and planners who do every job themselves.</p><p>The Prairie</p>'
+                      value: '<h2><a href="/chapters-and-regions">High Plains Chapter</a></h2><p>Small towns, long roads and planners who do every job themselves.</p><p>The Prairie</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -

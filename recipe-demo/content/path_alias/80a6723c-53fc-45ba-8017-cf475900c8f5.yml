@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 80a6723c-53fc-45ba-8017-cf475900c8f5
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_certification/submissions
+  alias:
+    -
+      value: /form/fw-certification/submissions
+  status:
+    -
+      value: true

@@ -18,7 +18,7 @@ default:
       value: 'Plan Review Archive'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -134,7 +134,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/plan-review/who-pays-for-infrastructure">Volume 78, Issue 3: Who Pays for Infrastructure?</a></h3><p>Towns are growing faster than the pipes under them. The cover story asks who should pay.</p><p>2026</p>'
+                      value: '<h2><a href="/plan-review/who-pays-for-infrastructure">Volume 78, Issue 3: Who Pays for Infrastructure?</a></h2><p>Towns are growing faster than the pipes under them. The cover story asks who should pay.</p><p>2026</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -168,7 +168,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/plan-review/who-pays-for-infrastructure">Volume 78, Issue 2: The Wall and the Walk</a></h3><p>The Harbor Cities seawall, and the people who argued over its height.</p><p>2026</p>'
+                      value: '<h2><a href="/plan-review/who-pays-for-infrastructure">Volume 78, Issue 2: The Wall and the Walk</a></h2><p>The Harbor Cities seawall, and the people who argued over its height.</p><p>2026</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -202,7 +202,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/plan-review/who-pays-for-infrastructure">Volume 78, Issue 1: Counting the Empty Desks</a></h3><p>Early notes on the staffing survey, and what a one-planner town does.</p><p>2026</p>'
+                      value: '<h2><a href="/plan-review/who-pays-for-infrastructure">Volume 78, Issue 1: Counting the Empty Desks</a></h2><p>Early notes on the staffing survey, and what a one-planner town does.</p><p>2026</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -236,7 +236,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/plan-review/who-pays-for-infrastructure">Volume 77, Issue 4: Zoning in Plain Words</a></h3><p>How to read a code like a resident, and how to write one so they can.</p><p>2025</p>'
+                      value: '<h2><a href="/plan-review/who-pays-for-infrastructure">Volume 77, Issue 4: Zoning in Plain Words</a></h2><p>How to read a code like a resident, and how to write one so they can.</p><p>2025</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -

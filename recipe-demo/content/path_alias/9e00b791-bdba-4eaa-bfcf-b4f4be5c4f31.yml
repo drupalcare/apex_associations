@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 9e00b791-bdba-4eaa-bfcf-b4f4be5c4f31
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_get_involved_volunteer/confirmation
+  alias:
+    -
+      value: /form/fw-get-involved-volunteer/confirmation
+  status:
+    -
+      value: true

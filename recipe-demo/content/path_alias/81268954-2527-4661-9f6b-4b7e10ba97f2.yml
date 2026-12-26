@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: 81268954-2527-4661-9f6b-4b7e10ba97f2
+  default_langcode: en
+default:
+  path:
+    -
+      value: /webform/fw_join/submissions
+  alias:
+    -
+      value: /form/fw-join/submissions
+  status:
+    -
+      value: true

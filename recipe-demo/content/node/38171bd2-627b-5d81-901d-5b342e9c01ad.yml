@@ -18,7 +18,7 @@ default:
       value: 'Sponsors and Partners'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -134,7 +134,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/sponsors-partners-and-advertising">Northgate School of Planning</a></h3><p>A listed partner of the association.</p><p>Education</p>'
+                      value: '<h2><a href="/sponsors-partners-and-advertising">Northgate School of Planning</a></h2><p>A listed partner of the association.</p><p>Education</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -168,7 +168,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/sponsors-partners-and-advertising">Founders Street Liability Insurance</a></h3><p>A listed partner of the association.</p><p>Insurance</p>'
+                      value: '<h2><a href="/sponsors-partners-and-advertising">Founders Street Liability Insurance</a></h2><p>A listed partner of the association.</p><p>Insurance</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -202,7 +202,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/sponsors-partners-and-advertising">Northgate Map Room</a></h3><p>A listed partner of the association.</p><p>Maps</p>'
+                      value: '<h2><a href="/sponsors-partners-and-advertising">Northgate Map Room</a></h2><p>A listed partner of the association.</p><p>Maps</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -236,7 +236,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/sponsors-partners-and-advertising">Harbor Cities Land Use Law Clinic</a></h3><p>A listed partner of the association.</p><p>Law</p>'
+                      value: '<h2><a href="/sponsors-partners-and-advertising">Harbor Cities Land Use Law Clinic</a></h2><p>A listed partner of the association.</p><p>Law</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -270,7 +270,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/sponsors-partners-and-advertising">Prairie Gateway Public Meeting Software</a></h3><p>A listed partner of the association.</p><p>Software</p>'
+                      value: '<h2><a href="/sponsors-partners-and-advertising">Prairie Gateway Public Meeting Software</a></h2><p>A listed partner of the association.</p><p>Software</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -304,7 +304,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/sponsors-partners-and-advertising">Harbor Cities Regional Council</a></h3><p>A listed partner of the association.</p><p>Government</p>'
+                      value: '<h2><a href="/sponsors-partners-and-advertising">Harbor Cities Regional Council</a></h2><p>A listed partner of the association.</p><p>Government</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -

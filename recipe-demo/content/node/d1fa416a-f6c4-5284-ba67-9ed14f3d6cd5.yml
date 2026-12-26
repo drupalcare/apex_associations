@@ -29,7 +29,7 @@ default:
       value: 'APEX Associations'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -48,7 +48,7 @@ default:
       langcode: en
   field_meta_tags:
     -
-      value: '{"description":"A professional association for planners: advocacy, courses, certification and 22 chapters. A fictional demo site for the APEX Associations theme."}'
+      value: '{"description":"A professional association for planners: advocacy, courses, certification and 22 chapters. A fictional demo site for the APEX Associations theme.","robots":"noindex, follow"}'
   pb_content_type_body:
     -
       entity:
@@ -65,6 +65,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_alert_body:
             -
               entity:
@@ -81,6 +84,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p><strong>Is your membership about to end?</strong></p><p>Renew now to keep your legal helpline and your certification active. There is no grace period on liability coverage.</p>'
@@ -139,6 +145,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -155,6 +164,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Advocacy and Policy</p><h1>Parking minimums are gone in 14 cities.</h1><p>HB 412, the Housing Abundance Act we drafted with the Harbor Cities Chapter, cleared committee on August 3. It would legalize mid-rise housing within half a mile of frequent transit statewide. Our 41,200 members back this work.</p>'
@@ -193,6 +205,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_svg_image:
                     -
                       value: 'apex_associations:associations-homes-square'
@@ -268,6 +283,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_grid_body:
             -
               entity:
@@ -284,6 +302,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>41,200</p><p>members</p>'
@@ -309,6 +330,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>22</p><p>regional chapters</p>'
@@ -334,6 +358,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>6</p><p>special-interest divisions</p>'
@@ -359,6 +386,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>11,600</p><p>certified members</p>'
@@ -384,6 +414,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>31</p><p>countries</p>'
@@ -409,6 +442,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>1948</p><p>founded</p>'
@@ -449,6 +485,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -465,6 +504,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2>Latest news</h2>'
@@ -496,6 +538,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_views:
                     -
                       target_id: fw_rows_pbp_views_latest
@@ -523,6 +568,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2>What is coming up</h2>'
@@ -554,6 +602,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_views:
                     -
                       target_id: fw_rows_pbp_views_latest_home
@@ -581,6 +632,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p><a href="/resource-library">Library</a></p><ul><li><a href="/resources/model-upzoning-ordinance">Model Upzoning Ordinance, 2026 edition</a> Free to everyone</li><li><a href="/resources/staff-report-templates">Staff Report Template Pack</a> Members only</li><li><a href="/resources/state-of-the-profession-2026">State of the Profession Survey 2026</a> Summary free, full tables for members</li><li><a href="/resources/flood-risk-practice-note-12">Practice Note 12: Flood Risk</a> Members only</li><li><a href="/resources/parking-reform-toolkit">Parking Reform Toolkit</a> Free to everyone</li><li><a href="/resources/public-meeting-guide">Guide to Running a Public Meeting</a> Members only</li></ul>'
@@ -669,6 +723,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_slideshow_section:
             -
               entity:
@@ -685,6 +742,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -701,6 +761,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -717,6 +780,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Flood safety</p><h3>Plan for the next flood, not the last one.</h3><p>Practice Note 12 shows how to plan to the 500-year flood standard.</p>'
@@ -749,6 +815,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_associations:associations-flood-wall'
@@ -824,6 +893,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -840,6 +912,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -856,6 +931,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Staffing</p><h3>Planner vacancies are at a nine-year high.</h3><p>Our 2026 survey of the profession shows how many desks are empty.</p>'
@@ -888,6 +966,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_associations:associations-empty-desks'
@@ -963,6 +1044,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -979,6 +1063,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -995,6 +1082,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Independent advice</p><h3>A planner should be free to say no.</h3><p>When someone leans on your report, our advice line answers until 6pm on weekdays.</p>'
@@ -1027,6 +1117,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_associations:associations-advice-line'
@@ -1102,6 +1195,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_slideshow_body:
                     -
                       entity:
@@ -1118,6 +1214,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_left_column:
                             -
                               entity:
@@ -1134,6 +1233,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_body:
                                     -
                                       value: '<p>Public voice</p><h3>Every neighbor deserves a say.</h3><p>Our guide helps you run a public meeting people can follow and join.</p>'
@@ -1166,6 +1268,9 @@ default:
                                   behavior_settings:
                                     -
                                       value: {  }
+                                  revision_translation_affected:
+                                    -
+                                      value: true
                                   pb_content_svg_image:
                                     -
                                       value: 'apex_associations:associations-public-meeting'
@@ -1271,6 +1376,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<h2>Find the grade that fits you</h2>'
@@ -1302,6 +1410,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_views:
             -
               target_id: fw_tabs_grades
@@ -1328,6 +1439,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -1344,6 +1458,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p><a href="/apex-testimonials">All member voices</a></p><blockquote><p>I called the advice line on a Tuesday about a report I was being leaned on to change. By Thursday I had it in writing and my director backed off.</p></blockquote><p><strong>Rebecca Osei</strong>, Principal Planner, City of Prairie Gateway Sample</p>'
@@ -1376,6 +1493,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<h2>In this issue of Plan Review</h2>'
@@ -1407,6 +1527,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_3d_box_back:
                     -
                       entity:
@@ -1423,6 +1546,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<ul><li>The levy cap that broke three growing cities</li><li>A field guide to design review panels</li><li>14 pages of member notices</li></ul>'
@@ -1464,6 +1590,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_svg_image:
                             -
                               value: 'apex_associations:associations-growing-town'
@@ -1491,6 +1620,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Volume 78 Issue 3. Towns are growing faster than the pipes under them. Our cover story asks who should pay.</p>'
@@ -1585,6 +1717,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_body:
             -
               value: '<p>Each one meets online every month. Membership includes one.</p>'
@@ -1605,6 +1740,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Zoning, rent and the missing middle: how to get more homes approved.</p>'
@@ -1645,6 +1783,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Safer streets, better transit and parking rules that fit the town.</p>'
@@ -1685,6 +1826,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Seawalls, wetlands and where not to build next.</p>'
@@ -1725,6 +1869,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>For the planner who is the whole planning department.</p>'
@@ -1765,6 +1912,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Trails, ponds and shade within a ten-minute walk of every home.</p>'
@@ -1805,6 +1955,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p>Squares, blocks and street corners people want to use.</p>'
@@ -1893,6 +2046,9 @@ default:
           behavior_settings:
             -
               value: {  }
+          revision_translation_affected:
+            -
+              value: true
           pb_content_left_column:
             -
               entity:
@@ -1909,6 +2065,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_left_column:
                     -
                       entity:
@@ -1925,6 +2084,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<p>Every Thursday: the bills we are tracking, the public comment periods closing soon, and one practice note. Free to members, $12 a year for everyone else.</p>'
@@ -1950,6 +2112,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_webform:
                             -
                               target_id: fw_brief
@@ -1975,6 +2140,9 @@ default:
                           behavior_settings:
                             -
                               value: {  }
+                          revision_translation_affected:
+                            -
+                              value: true
                           pb_content_body:
                             -
                               value: '<ul><li>HB 412 heads to a floor vote</li><li>Comment closes on the state flood map update</li><li>Practice note: counting bike parking in a site plan</li><li>Three new openings on the Job Board</li></ul>'
@@ -2061,6 +2229,9 @@ default:
                   behavior_settings:
                     -
                       value: {  }
+                  revision_translation_affected:
+                    -
+                      value: true
                   pb_content_body:
                     -
                       value: '<p><a href="/sponsors-partners-and-advertising">All partners</a></p><ul><li>Northgate School of Planning</li><li>Founders Street Liability Insurance</li><li>Northgate Map Room</li><li>Harbor Cities Land Use Law Clinic</li><li>Prairie Gateway Public Meeting Software</li><li>Harbor Cities Regional Council</li></ul>'

@@ -18,7 +18,7 @@ default:
       value: 'Chapter Services'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -134,7 +134,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/events-calendar">Walk a place</a></h3><p>See a street, a seawall or a new square with the planner who worked on it.</p><p>Events</p>'
+                      value: '<h2><a href="/events-calendar">Walk a place</a></h2><p>See a street, a seawall or a new square with the planner who worked on it.</p><p>Events</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -168,7 +168,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/job-board">Hear about jobs</a></h3><p>Learn who is hiring nearby, and ask a member who already works there.</p><p>Careers</p>'
+                      value: '<h2><a href="/job-board">Hear about jobs</a></h2><p>Learn who is hiring nearby, and ask a member who already works there.</p><p>Careers</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -202,7 +202,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/learning-and-cpd-catalog">Keep learning</a></h3><p>Evening talks and short classes about your own state law and your own towns.</p><p>Learning</p>'
+                      value: '<h2><a href="/learning-and-cpd-catalog">Keep learning</a></h2><p>Evening talks and short classes about your own state law and your own towns.</p><p>Learning</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -
@@ -236,7 +236,7 @@ default:
                       value: true
                   pb_content_body:
                     -
-                      value: '<h3><a href="/take-action-action-center">Speak up together</a></h3><p>When a bill would change your town, your chapter answers it with one clear voice.</p><p>Advocacy</p>'
+                      value: '<h2><a href="/take-action-action-center">Speak up together</a></h2><p>When a bill would change your town, your chapter answers it with one clear voice.</p><p>Advocacy</p>'
                       format: fw_basic
                   pb_content_svg_image:
                     -

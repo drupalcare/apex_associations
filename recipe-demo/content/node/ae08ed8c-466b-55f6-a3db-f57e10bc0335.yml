@@ -20,7 +20,7 @@ default:
       value: 'APEX Planning Conference 2027'
   created:
     -
-      value: 1797815529
+      value: 1798173957
   promote:
     -
       value: false
@@ -1159,6 +1159,9 @@ default:
           pb_display_width:
             -
               value: pb__pmw_700
+          pb_display_3d_play_stop:
+            -
+              value: null
     -
       entity:
         _meta:

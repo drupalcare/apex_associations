@@ -1,0 +1,15 @@
+_meta:
+  version: '1.0'
+  entity_type: path_alias
+  uuid: bfea5d02-aeca-4c59-a4b2-1556f7018c48
+  default_langcode: und
+default:
+  path:
+    -
+      value: /webform/fw_get_involved_volunteer/submissions
+  alias:
+    -
+      value: /form/fw-get-involved-volunteer/submissions
+  status:
+    -
+      value: true
