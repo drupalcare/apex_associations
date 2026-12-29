@@ -2,7 +2,7 @@ langcode: en
 status: true
 dependencies: {  }
 id: apex_associations_scheme
-label: apex_associations_scheme
+label: 'APEX Associations'
 description: ''
 weight: 0
 created: 1797222740
