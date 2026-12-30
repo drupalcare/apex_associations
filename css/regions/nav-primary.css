@@ -11,12 +11,13 @@
 
   .hx-sc-menu-block-nav-member-tasks.apex-menu {
     --apex-menu-padding-block: 0;
-    --apex-menu-padding-inline: 0;
+    --apex-menu-padding-inline: var(--apex-px6);
     --apex-menu-gap: var(--apex-px32);
   }
 
   .hx-sc-menu-block-nav-member-tasks .apex-menu__link {
     min-block-size: var(--apex-px48);
+    margin-inline: calc(-1 * var(--apex-menu-padding-inline));
   }
 
   .hx-sc-menu-block-nav-member-tasks .apex-menu__link {

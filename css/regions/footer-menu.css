@@ -11,11 +11,12 @@
 
   .hx-sc-menu-block-footer-menu.apex-menu {
     --apex-menu-padding-block: 0;
-    --apex-menu-padding-inline: 0;
+    --apex-menu-padding-inline: var(--apex-px8);
   }
 
   .hx-sc-menu-block-footer-menu .apex-menu__link {
     min-block-size: calc(var(--apex-px32) + var(--apex-px4));
+    margin-inline: calc(-1 * var(--apex-menu-padding-inline));
     font-weight: var(--apex-font-normal);
   }
 
