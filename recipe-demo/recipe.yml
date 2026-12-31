@@ -32,6 +32,138 @@ install:
 config:
   strict: true
   actions:
+    block.block.apex_associations_page_title:
+      setProperties:
+        visibility:
+          request_path:
+            id: request_path
+            negate: true
+            pages: |-
+              <front>
+              /about-the-association
+              /about-this-design
+              /advocacy-and-policy
+              /annual-conference
+              /annual-report-and-financials
+              /apex-announcements
+              /apex-articles
+              /apex-articles/design-review-panels
+              /apex-articles/the-levy-cap
+              /apex-case-studies
+              /apex-events
+              /apex-locations
+              /apex-people
+              /apex-services
+              /apex-testimonials
+              /awards-and-honors
+              /campaigns/parking-minimums
+              /careers-at-the-association
+              /case-studies/flood-standard
+              /case-studies/hb-412-transit
+              /case-studies/parking-minimums
+              /certification
+              /certification-and-credentials
+              /chapters-and-regions
+              /chapters/harbor-cities
+              /chapters/northgate
+              /chapters/riverbend
+              /code-of-ethics-and-professional
+              /contact
+              /events-calendar
+              /events/bus-garage-to-homes
+              /events/defensible-staff-report
+              /events/practice-advice-clinic
+              /events/reading-a-flood-map
+              /events/site-walks
+              /faq
+              /faq/cannot-afford-dues
+              /get-involved-volunteer
+              /help-and-support
+              /job-board
+              /job-board/planning-officer-marsh-valley
+              /job-board/principal-planner-eastfield
+              /job-board/senior-planner-lowport
+              /job-board/student-placement-northgate
+              /join
+              /leadership-and-governance
+              /learning-and-cpd-catalog
+              /magazine-newsletter-archive
+              /member-benefits-directory
+              /member-directory-find-an-expert
+              /membership-types-and-dues
+              /news/advice-line-hours
+              /news/board-nominations-open
+              /news/harbor-cities-chapter-of-the-year
+              /news/hb-412-clears-committee
+              /news/vacancies-nine-year-high
+              /newsroom
+              /people/amara-diallo
+              /people/daniel-achebe
+              /people/sarah-lindqvist
+              /plan-review/who-pays-for-infrastructure
+              /planner-registration
+              /position-papers-and-submissions
+              /renew-your-membership
+              /research-and-industry-data
+              /resource-library
+              /resources/flood-risk-practice-note-12
+              /resources/model-upzoning-ordinance
+              /resources/parking-reform-toolkit
+              /resources/public-meeting-guide
+              /resources/staff-report-templates
+              /resources/state-of-the-profession-2026
+              /search
+              /sitemap
+              /sponsors-partners-and-advertising
+              /take-action-action-center
+              /user/login
+              /voices/andre-lambert
+              /voices/daniel-mwangi
+              /voices/ines-ferreira
+              /voices/leah-grant
+              /voices/mei-tanaka
+              /voices/priya-anand
+              /voices/rebecca-osei
+              /voices/sofia-reyes
+              /voices/walter-boyd
+              /why-join
+    metatag.metatag_defaults.front:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.title: 'Drupal Association Theme Demo | APEX Associations'
+    metatag.metatag_defaults.global:
+      setProperties:
+        tags.robots: 'noindex, follow'
+        tags.description: 'APEX Associations: an introduction to the site, its pages and how to get in touch.'
+        tags.og_image: '[site:url]themes/contrib/apex_associations/images/social-card.png'
+        tags.twitter_cards_image: '[site:url]themes/contrib/apex_associations/images/social-card.png'
+    simple_sitemap.bundle_settings.default.node.apex_announcement:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_case_study:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_event:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_faq:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_landing_page:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_location:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_person:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.apex_resource:
+      simpleConfigUpdate:
+        index: false
+    simple_sitemap.bundle_settings.default.node.pb_content:
+      simpleConfigUpdate:
+        index: false
     views.view.apex_vl_announcement:
       setProperties:
         display.page_card.display_options.display_extenders.metatag_display_extender.metatags.description: 'Announcement (card layout) on the APEX Associations site: browse the full list and open any entry to read it in full.'

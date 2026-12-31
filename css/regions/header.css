@@ -35,6 +35,32 @@
     white-space: nowrap;
   }
 
+  .hx-sc-search :where(form) {
+    position: relative;
+  }
+
+  /* A keyboard visitor sees the button, at the end of the field, while it has
+     focus. Nothing else moves. */
+  .hx-sc-search .form-actions:focus-within {
+    display: flex;
+    overflow: visible;
+    align-items: center;
+    margin: 0;
+    padding: 0;
+    inset-block: 0;
+    inset-inline-end: 0;
+    inline-size: auto;
+    block-size: auto;
+    clip-path: none;
+  }
+
+  .hx-sc-search .form-actions :is(input, button) {
+    min-block-size: 0;
+    margin: 0;
+    padding-block: var(--apex-px4);
+    border-radius: var(--apex-radius-full);
+  }
+
   /* Two rows: account links and search above; logo and Directory button below. */
   .apex-header__inner:has(> .hx-sc-menu-block-useraccountmenu) {
     display: grid;
@@ -141,9 +167,30 @@
   }
 
   @media (max-width: 74.99rem) {
-    .hx-sc-menu-block-useraccountmenu,
-    .hx-sc-search {
+    .apex-header__inner:has(> .hx-sc-menu-block-useraccountmenu) {
+      padding-block: var(--apex-px12);
+    }
+
+    .hx-sc-menu-block-useraccountmenu {
       display: none;
+    }
+
+    /* The search box takes its own row, so it is never out of reach. */
+    .hx-sc-search {
+      grid-row: 2;
+      grid-column: 1 / -1;
+      min-block-size: 0;
+      padding-inline-start: 0;
+      border-block-end: 0;
+    }
+
+    .hx-sc-search :where(form, .form-item) {
+      flex: 1 1 auto;
+      inline-size: 100%;
+    }
+
+    .hx-sc-search .apex-search-box__input {
+      inline-size: 100%;
     }
 
     .hx-sc-site-logo,
@@ -153,11 +200,6 @@
   }
 
   @media (max-width: 47.99rem) {
-    .apex-header__inner:has(> .hx-sc-menu-block-useraccountmenu) {
-      min-block-size: calc(var(--apex-px48) + var(--apex-px24));
-      padding-block: 0;
-    }
-
     .hx-sc-site-logo .apex-branding__logo-svg > :where(svg) {
       block-size: calc(var(--apex-px32) + var(--apex-px12));
     }
